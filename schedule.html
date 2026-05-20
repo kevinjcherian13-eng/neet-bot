@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Schedule | Partial Dropper</title>
+    <!-- Core stylesheets -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/schedule.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- SortableJS for drag‑and‑drop -->
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+
+    <!-- Inline schedule page enhancements -->
+    <style>
+        :root {
+            --priority-high: #ff3d7f;
+            --priority-medium: #ff9100;
+            --priority-low: #00e676;
+        }
+        /* ===== SCHEDULE PAGE LAYOUT ===== */
+        .schedule-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .schedule-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 20px;
+        }
+        .week-navigator {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .week-navigator button {
+            background: transparent;
+            border: 1px solid var(--border-glass);
+            color: var(--text-secondary);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .week-navigator button:hover {
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+        }
+        .week-label {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--accent-cyan);
+            min-width: 180px;
+            text-align: center;
+        }
+        /* ===== DAY TABS ===== */
+        .day-tabs {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            padding: 12px 20px;
+            overflow-x: auto;
+        }
+        .day-tab {
+            padding: 10px 20px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border-glass);
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s;
+            white-space: nowrap;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2px;
+        }
+        .day-tab .day-name {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            opacity: 0.7;
+        }
+        .day-tab .day-date {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        .day-tab.active {
+            background: var(--accent-cyan);
+            color: #000;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+        }
+        .day-tab.has-slots {
+            border-color: var(--accent-purple);
+        }
+        /* ===== TIME BLOCKS (visual schedule) ===== */
+        .time-blocks-container {
+            padding: 20px;
+            position: relative;
+        }
+        .time-blocks {
+            position: relative;
+            min-height: 400px;
+            padding-left: 60px;
+            border-left: 2px solid var(--border-glass);
+        }
+        .time-marker {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: rgba(255,255,255,0.05);
+        }
+        .time-label {
+            position: absolute;
+            left: -55px;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            transform: translateY(-50%);
+        }
+        .schedule-block {
+            position: absolute;
+            left: 0;
+            right: 10px;
+            border-radius: 10px;
+            padding: 10px 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+            overflow: hidden;
+            z-index: 1;
+            border: 1px solid transparent;
+        }
+        .schedule-block:hover {
+            transform: scale(1.02);
+            z-index: 2;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+        }
+        .schedule-block.priority-high {
+            background: rgba(255, 61, 127, 0.2);
+            border-color: var(--priority-high);
+        }
+        .schedule-block.priority-medium {
+            background: rgba(255, 145, 0, 0.2);
+            border-color: var(--priority-medium);
+        }
+        .schedule-block.priority-low {
+            background: rgba(0, 230, 118, 0.2);
+            border-color: var(--priority-low);
+        }
+        .block-subject {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .block-task {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+        .block-time {
+            font-size: 0.7rem;
+            opacity: 0.8;
+            margin-top: 4px;
+        }
+        /* ===== SLOT CARDS (traditional view) ===== */
+        .slot-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+            padding: 20px;
+            display: none; /* hidden by default, toggled */
+        }
+        .slot-cards-grid.visible {
+            display: grid;
+        }
+        .schedule-card {
+            padding: 18px;
+            background: rgba(255,255,255,0.04);
+            border-radius: 16px;
+            border: 1px solid var(--border-glass);
+            transition: all 0.3s;
+            position: relative;
+        }
+        .schedule-card:hover {
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.15);
+            transform: translateY(-2px);
+        }
+        .schedule-card.completed {
+            opacity: 0.6;
+            border-color: var(--accent-green);
+        }
+        .schedule-card.completed::after {
+            content: '✓';
+            position: absolute;
+            top: 10px;
+            right: 14px;
+            font-size: 1.5rem;
+            color: var(--accent-green);
+        }
+        .priority-badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        .priority-badge.high {
+            background: var(--priority-high);
+            color: white;
+        }
+        .priority-badge.medium {
+            background: var(--priority-medium);
+            color: #000;
+        }
+        .priority-badge.low {
+            background: var(--priority-low);
+            color: #000;
+        }
+        .card-input-row {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+        .card-input-row input,
+        .card-input-row select {
+            flex: 1;
+            padding: 8px 12px;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid var(--border-glass);
+            color: white;
+            border-radius: 8px;
+            font-size: 0.85rem;
+        }
+        .card-actions-row {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .btn-tiny {
+            padding: 4px 10px;
+            font-size: 0.75rem;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-complete {
+            background: var(--accent-green);
+            color: #000;
+        }
+        .btn-delete {
+            background: var(--accent-pink);
+            color: white;
+        }
+        .btn-move {
+            background: rgba(255,255,255,0.1);
+            color: var(--text-secondary);
+        }
+        /* ===== VIEW TOGGLE ===== */
+        .view-toggle {
+            display: flex;
+            gap: 4px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: 4px;
+        }
+        .view-toggle button {
+            padding: 8px 16px;
+            border-radius: 16px;
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+        }
+        .view-toggle button.active {
+            background: var(--accent-cyan);
+            color: #000;
+            font-weight: 600;
+        }
+        /* ===== QUICK ADD TEMPLATES ===== */
+        .template-chips {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .template-chip {
+            padding: 6px 14px;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border-glass);
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .template-chip:hover {
+            background: var(--accent-cyan);
+            color: #000;
+            border-color: var(--accent-cyan);
+        }
+        /* ===== STATS SUMMARY ===== */
+        .summary-row {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .summary-item {
+            flex: 1 1 140px;
+            padding: 14px;
+            text-align: center;
+            border-radius: 12px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid var(--border-glass);
+        }
+        .summary-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+        }
+        .summary-label {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Particle canvas background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="ring"><i></i><i></i><i></i></div>
+            <span>Preparing your schedule...</span>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="main-container" id="main-content" style="display:none;">
+
+        <!-- ========== NAVIGATION ========== -->
+        <nav class="navbar glass">
+            <div class="logo">
+                <i class="fas fa-atom atom-icon"></i>
+                <span>PARTIAL<span class="accent">DROPPER</span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="chatbot.html"><i class="fas fa-robot"></i> Chatbot</a>
+                <a href="schedule.html" class="active"><i class="fas fa-calendar-alt"></i> Schedule</a>
+                <a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a>
+                <a href="motivation.html"><i class="fas fa-fire"></i> Motivation</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        </nav>
+
+        <!-- ========== PAGE HEADER ========== -->
+        <div class="page-title">
+            <div>
+                <h2><i class="fas fa-calendar-alt"></i> Smart Study Scheduler</h2>
+                <p style="color:var(--text-secondary); margin:0;">Plan your week, stay on track, crush your goals</p>
+            </div>
+            <div class="title-actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button class="btn-primary" id="addSlotBtn"><i class="fas fa-plus"></i> Add Slot</button>
+                <button class="btn-secondary" id="quickAddTemplateBtn"><i class="fas fa-bolt"></i> Quick Add</button>
+                <button class="btn-secondary" id="exportSlotsBtn"><i class="fas fa-file-export"></i> Export</button>
+            </div>
+        </div>
+
+        <!-- ========== CONTROLS BAR ========== -->
+        <div class="schedule-controls glass">
+            <div class="week-navigator">
+                <button id="prevWeekBtn"><i class="fas fa-chevron-left"></i></button>
+                <span class="week-label" id="weekLabel">This Week</span>
+                <button id="nextWeekBtn"><i class="fas fa-chevron-right"></i></button>
+                <button id="todayBtn" class="btn-tiny" style="margin-left:8px;">Today</button>
+            </div>
+            <div class="view-toggle" id="viewToggle">
+                <button class="active" data-view="blocks"><i class="fas fa-th-large"></i> Blocks</button>
+                <button data-view="cards"><i class="fas fa-list"></i> Cards</button>
+            </div>
+        </div>
+
+        <!-- ========== DAY TABS ========== -->
+        <div class="day-tabs glass" id="dayTabs">
+            <!-- Dynamically filled with 7 days -->
+        </div>
+
+        <!-- ========== TIME BLOCKS VIEW ========== -->
+        <div class="time-blocks-container glass" id="timeBlocksView">
+            <h4 style="padding:12px 20px 0; color:var(--text-secondary);">
+                <i class="fas fa-clock"></i> <span id="currentDayLabel">Monday</span>'s Schedule
+            </h4>
+            <div class="time-blocks" id="timeBlocks">
+                <!-- Time markers & blocks dynamically filled -->
+            </div>
+        </div>
+
+        <!-- ========== SLOT CARDS VIEW ========== -->
+        <div class="slot-cards-grid" id="slotCardsView">
+            <!-- Dynamically filled -->
+        </div>
+
+        <!-- ========== EMPTY STATE ========== -->
+        <div class="glass" id="emptyState" style="text-align:center; padding:50px; display:none;">
+            <i class="fas fa-calendar-plus" style="font-size:4rem; color:var(--text-secondary); margin-bottom:16px;"></i>
+            <h3>No study slots yet</h3>
+            <p style="color:var(--text-secondary);">Click "Add Slot" or use "Quick Add" to start planning!</p>
+            <button class="btn-primary" id="emptyAddBtn" style="margin-top:12px;">
+                <i class="fas fa-plus"></i> Create First Slot
+            </button>
+        </div>
+
+        <!-- ========== QUICK ADD TEMPLATES PANEL ========== -->
+        <div class="glass" id="templatePanel" style="padding:20px; display:none;">
+            <h4 style="margin-bottom:12px;"><i class="fas fa-bolt"></i> Quick Add Templates</h4>
+            <div class="template-chips">
+                <span class="template-chip" data-subject="Physics" data-start="09:00" data-end="10:30" data-priority="high">
+                    ⚡ Physics Morning
+                </span>
+                <span class="template-chip" data-subject="Chemistry" data-start="11:00" data-end="12:30" data-priority="medium">
+                    🧪 Chemistry Midday
+                </span>
+                <span class="template-chip" data-subject="Biology" data-start="14:00" data-end="15:30" data-priority="low">
+                    🧬 Biology Afternoon
+                </span>
+                <span class="template-chip" data-subject="Mathematics" data-start="16:00" data-end="17:30" data-priority="high">
+                    📐 Math Practice
+                </span>
+                <span class="template-chip" data-subject="Revision" data-start="19:00" data-end="20:30" data-priority="medium">
+                    📝 Evening Revision
+                </span>
+                <span class="template-chip" data-subject="Self-Test" data-start="21:00" data-end="22:00" data-priority="high">
+                    📋 Night Self-Test
+                </span>
+            </div>
+        </div>
+
+        <!-- ========== DAILY STATS SUMMARY ========== -->
+        <div class="glass" style="padding:20px;">
+            <h4 style="margin-bottom:14px;"><i class="fas fa-chart-bar"></i> Daily Summary</h4>
+            <div class="summary-row">
+                <div class="summary-item">
+                    <div class="summary-value" id="totalHoursStat">0h</div>
+                    <div class="summary-label">Total Planned</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-value" id="completedStat">0</div>
+                    <div class="summary-label">Completed</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-value" id="remainingStat">0</div>
+                    <div class="summary-label">Remaining</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-value" id="subjectsStat">0</div>
+                    <div class="summary-label">Subjects</div>
+                </div>
+                <div class="summary-item">
+                    <div class="summary-value" id="priorityStat">--</div>
+                    <div class="summary-label">Top Priority</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== FOOTER ========== -->
+        <footer class="footer glass" style="margin-top:40px;">
+            <p>© 2025 Partial Dropper. Plan smart, study hard, succeed always. 📅</p>
+        </footer>
+
+    </div><!-- end main-content -->
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/schedule.js"></script>
+
+    <!-- Inline script for enhanced schedule functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // ========== DAY TABS SETUP ==========
+            const dayNames = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+            const dayShorts = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+            let currentDayIndex = new Date().getDay() - 1; // Monday = 0
+            if (currentDayIndex < 0) currentDayIndex = 0;
+            let currentView = 'blocks';
+
+            const dayTabsEl = document.getElementById('dayTabs');
+            function renderDayTabs() {
+                dayTabsEl.innerHTML = '';
+                dayNames.forEach((name, i) => {
+                    const tab = document.createElement('span');
+                    tab.className = 'day-tab';
+                    if (i === currentDayIndex) tab.classList.add('active');
+                    const daySlots = getSlotsForDay(name.toLowerCase());
+                    if (daySlots.length > 0) tab.classList.add('has-slots');
+                    tab.innerHTML = `<span class="day-name">${dayShorts[i]}</span><span class="day-date">${name.substring(0,3)}</span>`;
+                    tab.addEventListener('click', () => {
+                        currentDayIndex = i;
+                        renderDayTabs();
+                        refreshAllViews();
+                    });
+                    dayTabsEl.appendChild(tab);
+                });
+            }
+
+            // ========== SLOT MANAGEMENT ==========
+            function getAllSlots() {
+                return JSON.parse(localStorage.getItem('studySlots')) || [];
+            }
+            function saveSlots(slots) {
+                localStorage.setItem('studySlots', JSON.stringify(slots));
+            }
+            function getSlotsForDay(day) {
+                return getAllSlots().filter(s => (s.day || 'monday') === day);
+            }
+
+            // ========== TIME BLOCKS VIEW ==========
+            function renderTimeBlocks() {
+                const timeBlocksEl = document.getElementById('timeBlocks');
+                const currentDay = dayNames[currentDayIndex].toLowerCase();
+                const daySlots = getSlotsForDay(currentDay);
+                document.getElementById('currentDayLabel').textContent = dayNames[currentDayIndex];
+
+                // Clear & add time markers
+                timeBlocksEl.innerHTML = '';
+                const startHour = 6;
+                const endHour = 24;
+                const totalMinutes = (endHour - startHour) * 60;
+                const containerHeight = Math.max(600, daySlots.length * 100 + 100);
+                timeBlocksEl.style.height = containerHeight + 'px';
+
+                // Hour markers
+                for (let h = startHour; h <= endHour; h++) {
+                    const marker = document.createElement('div');
+                    marker.className = 'time-marker';
+                    const topPercent = ((h - startHour) / (endHour - startHour)) * 100;
+                    marker.style.top = topPercent + '%';
+                    timeBlocksEl.appendChild(marker);
+
+                    const label = document.createElement('span');
+                    label.className = 'time-label';
+                    label.style.top = topPercent + '%';
+                    label.textContent = h + ':00';
+                    timeBlocksEl.appendChild(label);
+                }
+
+                // Schedule blocks
+                daySlots.forEach(slot => {
+                    const block = document.createElement('div');
+                    block.className = 'schedule-block priority-' + (slot.priority || 'medium');
+                    const [sh, sm] = (slot.startTime || '09:00').split(':').map(Number);
+                    const [eh, em] = (slot.endTime || '10:00').split(':').map(Number);
+                    const startMins = sh * 60 + sm;
+                    const endMins = eh * 60 + em;
+                    const topPercent = ((startMins - startHour * 60) / totalMinutes) * 100;
+                    const heightPercent = ((endMins - startMins) / totalMinutes) * 100;
+                    block.style.top = Math.max(0, topPercent) + '%';
+                    block.style.height = Math.max(3, heightPercent) + '%';
+                    if (slot.completed) block.style.opacity = '0.5';
+                    block.innerHTML = `
+                        <div class="block-subject">${slot.subject || 'Untitled'}</div>
+                        <div class="block-task">${slot.task || ''}</div>
+                        <div class="block-time">${slot.startTime || '--'} → ${slot.endTime || '--'}</div>
+                    `;
+                    block.addEventListener('click', () => {
+                        slot.completed = !slot.completed;
+                        const allSlots = getAllSlots();
+                        const idx = allSlots.findIndex(s => s.id === slot.id);
+                        if (idx >= 0) { allSlots[idx] = slot; saveSlots(allSlots); }
+                        refreshAllViews();
+                    });
+                    timeBlocksEl.appendChild(block);
+                });
+
+                // Current time indicator
+                const now = new Date();
+                if (dayNames[currentDayIndex].toLowerCase() === dayNames[(new Date().getDay() + 6) % 7].toLowerCase()) {
+                    const currentMins = now.getHours() * 60 + now.getMinutes();
+                    if (currentMins >= startHour * 60 && currentMins <= endHour * 60) {
+                        const nowTop = ((currentMins - startHour * 60) / totalMinutes) * 100;
+                        const nowLine = document.createElement('div');
+                        nowLine.style.cssText = `
+                            position: absolute; left: 0; width: 100%; height: 2px;
+                            background: var(--accent-pink); top: ${nowTop}%;
+                            z-index: 3; box-shadow: 0 0 10px var(--accent-pink);
+                        `;
+                        timeBlocksEl.appendChild(nowLine);
+                    }
+                }
+            }
+
+            // ========== CARDS VIEW ==========
+            function renderCardView() {
+                const cardsView = document.getElementById('slotCardsView');
+                const currentDay = dayNames[currentDayIndex].toLowerCase();
+                const daySlots = getSlotsForDay(currentDay);
+                cardsView.innerHTML = '';
+
+                if (daySlots.length === 0) {
+                    cardsView.innerHTML = '<div style="text-align:center; padding:40px; color:var(--text-secondary);">No slots for this day</div>';
+                    return;
+                }
+
+                daySlots.forEach(slot => {
+                    const card = document.createElement('div');
+                    card.className = 'schedule-card';
+                    if (slot.completed) card.classList.add('completed');
+                    card.innerHTML = `
+                        <span class="priority-badge ${slot.priority || 'medium'}">${slot.priority || 'medium'}</span>
+                        <h4 style="margin:8px 0;">
+                            <input type="text" value="${slot.subject || ''}" placeholder="Subject" class="card-input" data-field="subject" data-id="${slot.id}" style="font-weight:600;">
+                        </h4>
+                        <div class="card-input-row">
+                            <input type="time" value="${slot.startTime || '09:00'}" class="card-input" data-field="startTime" data-id="${slot.id}">
+                            <span>→</span>
+                            <input type="time" value="${slot.endTime || '10:00'}" class="card-input" data-field="endTime" data-id="${slot.id}">
+                        </div>
+                        <div class="card-input-row" style="margin-top:6px;">
+                            <input type="text" value="${slot.task || ''}" placeholder="Task description" class="card-input" data-field="task" data-id="${slot.id}">
+                            <select class="card-input" data-field="priority" data-id="${slot.id}">
+                                <option value="high" ${slot.priority === 'high' ? 'selected' : ''}>High</option>
+                                <option value="medium" ${slot.priority === 'medium' ? 'selected' : ''}>Medium</option>
+                                <option value="low" ${slot.priority === 'low' ? 'selected' : ''}>Low</option>
+                            </select>
+                        </div>
+                        <div class="card-actions-row">
+                            <button class="btn-tiny btn-complete" data-action="complete" data-id="${slot.id}">
+                                <i class="fas fa-${slot.completed ? 'undo' : 'check'}"></i> ${slot.completed ? 'Undo' : 'Done'}
+                            </button>
+                            <button class="btn-tiny btn-move" data-action="move" data-id="${slot.id}">
+                                <i class="fas fa-arrow-right"></i> Move
+                            </button>
+                            <button class="btn-tiny btn-delete" data-action="delete" data-id="${slot.id}">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    `;
+                    cardsView.appendChild(card);
+                });
+
+                // Attach event listeners
+                cardsView.querySelectorAll('.card-input').forEach(input => {
+                    input.addEventListener('change', function() {
+                        const field = this.dataset.field;
+                        const id = parseInt(this.dataset.id);
+                        const allSlots = getAllSlots();
+                        const slot = allSlots.find(s => s.id === id);
+                        if (slot) {
+                            slot[field] = this.value;
+                            saveSlots(allSlots);
+                            refreshAllViews();
+                            updateStats();
+                        }
+                    });
+                });
+                cardsView.querySelectorAll('[data-action="complete"]').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const id = parseInt(this.dataset.id);
+                        const allSlots = getAllSlots();
+                        const slot = allSlots.find(s => s.id === id);
+                        if (slot) {
+                            slot.completed = !slot.completed;
+                            saveSlots(allSlots);
+                            refreshAllViews();
+                            updateStats();
+                            if (window.partialDropper) partialDropper.playSound(1000, 'sine', 0.08);
+                        }
+                    });
+                });
+                cardsView.querySelectorAll('[data-action="delete"]').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const id = parseInt(this.dataset.id);
+                        const allSlots = getAllSlots().filter(s => s.id !== id);
+                        saveSlots(allSlots);
+                        refreshAllViews();
+                        updateStats();
+                        if (window.partialDropper) partialDropper.playSound(300, 'triangle', 0.1);
+                    });
+                });
+                cardsView.querySelectorAll('[data-action="move"]').forEach(btn => {
+                    btn.addEventListener('click', function() {
+                        const id = parseInt(this.dataset.id);
+                        const newDay = prompt('Move to which day? (monday, tuesday, wednesday, thursday, friday, saturday, sunday)');
+                        if (newDay && dayNames.map(d => d.toLowerCase()).includes(newDay.toLowerCase())) {
+                            const allSlots = getAllSlots();
+                            const slot = allSlots.find(s => s.id === id);
+                            if (slot) {
+                                slot.day = newDay.toLowerCase();
+                                saveSlots(allSlots);
+                                refreshAllViews();
+                                updateStats();
+                            }
+                        }
+                    });
+                });
+            }
+
+            // ========== UPDATE STATS ==========
+            function updateStats() {
+                const currentDay = dayNames[currentDayIndex].toLowerCase();
+                const daySlots = getSlotsForDay(currentDay);
+                let totalMins = 0;
+                let completed = 0;
+                const subjects = new Set();
+                let topPriority = '--';
+
+                daySlots.forEach(s => {
+                    const [sh, sm] = (s.startTime || '00:00').split(':').map(Number);
+                    const [eh, em] = (s.endTime || '00:00').split(':').map(Number);
+                    totalMins += (eh * 60 + em) - (sh * 60 + sm);
+                    if (s.completed) completed++;
+                    if (s.subject) subjects.add(s.subject);
+                    if (s.priority === 'high' && topPriority === '--') topPriority = s.subject || 'High Priority';
+                });
+
+                document.getElementById('totalHoursStat').textContent = Math.floor(totalMins / 60) + 'h ' + (totalMins % 60) + 'm';
+                document.getElementById('completedStat').textContent = completed;
+                document.getElementById('remainingStat').textContent = daySlots.length - completed;
+                document.getElementById('subjectsStat').textContent = subjects.size;
+                document.getElementById('priorityStat').textContent = topPriority;
+
+                // Update empty state
+                document.getElementById('emptyState').style.display = daySlots.length === 0 ? 'block' : 'none';
+                document.getElementById('timeBlocksView').style.display = daySlots.length === 0 && currentView === 'blocks' ? 'none' : 'block';
+                document.getElementById('slotCardsView').style.display = daySlots.length === 0 && currentView === 'cards' ? 'none' : 'grid';
+            }
+
+            function refreshAllViews() {
+                renderTimeBlocks();
+                renderCardView();
+                updateStats();
+                renderDayTabs();
+                updateViewVisibility();
+            }
+
+            function updateViewVisibility() {
+                if (currentView === 'blocks') {
+                    document.getElementById('timeBlocksView').style.display = 'block';
+                    document.getElementById('slotCardsView').classList.remove('visible');
+                } else {
+                    document.getElementById('timeBlocksView').style.display = 'none';
+                    document.getElementById('slotCardsView').classList.add('visible');
+                }
+            }
+
+            // ========== VIEW TOGGLE ==========
+            document.getElementById('viewToggle').addEventListener('click', function(e) {
+                if (e.target.tagName === 'BUTTON') {
+                    document.querySelectorAll('#viewToggle button').forEach(b => b.classList.remove('active'));
+                    e.target.classList.add('active');
+                    currentView = e.target.dataset.view;
+                    updateViewVisibility();
+                    if (currentView === 'blocks') renderTimeBlocks();
+                    else renderCardView();
+                    updateStats();
+                }
+            });
+
+            // ========== ADD SLOT ==========
+            document.getElementById('addSlotBtn').addEventListener('click', () => {
+                const allSlots = getAllSlots();
+                const newSlot = {
+                    id: Date.now(),
+                    subject: '',
+                    startTime: '09:00',
+                    endTime: '10:00',
+                    task: '',
+                    completed: false,
+                    day: dayNames[currentDayIndex].toLowerCase(),
+                    priority: 'medium'
+                };
+                allSlots.push(newSlot);
+                saveSlots(allSlots);
+                refreshAllViews();
+                if (window.partialDropper) partialDropper.playSound(1200, 'sine', 0.1);
+            });
+            document.getElementById('emptyAddBtn')?.addEventListener('click', () => {
+                document.getElementById('addSlotBtn').click();
+            });
+
+            // ========== QUICK ADD TEMPLATES ==========
+            document.getElementById('quickAddTemplateBtn').addEventListener('click', () => {
+                const panel = document.getElementById('templatePanel');
+                panel.style.display = panel.style.display === 'none' ? 'block' : 'none';
+            });
+            document.querySelectorAll('.template-chip').forEach(chip => {
+                chip.addEventListener('click', function() {
+                    const allSlots = getAllSlots();
+                    const newSlot = {
+                        id: Date.now(),
+                        subject: this.dataset.subject,
+                        startTime: this.dataset.start,
+                        endTime: this.dataset.end,
+                        task: '',
+                        completed: false,
+                        day: dayNames[currentDayIndex].toLowerCase(),
+                        priority: this.dataset.priority
+                    };
+                    allSlots.push(newSlot);
+                    saveSlots(allSlots);
+                    refreshAllViews();
+                    if (window.partialDropper) partialDropper.playSound(900, 'sine', 0.08);
+                });
+            });
+
+            // ========== WEEK NAVIGATION ==========
+            document.getElementById('prevWeekBtn').addEventListener('click', () => {
+                currentDayIndex = Math.max(0, currentDayIndex - 1);
+                renderDayTabs();
+                refreshAllViews();
+            });
+            document.getElementById('nextWeekBtn').addEventListener('click', () => {
+                currentDayIndex = Math.min(6, currentDayIndex + 1);
+                renderDayTabs();
+                refreshAllViews();
+            });
+            document.getElementById('todayBtn').addEventListener('click', () => {
+                currentDayIndex = new Date().getDay() - 1;
+                if (currentDayIndex < 0) currentDayIndex = 0;
+                renderDayTabs();
+                refreshAllViews();
+            });
+
+            // ========== EXPORT ==========
+            document.getElementById('exportSlotsBtn').addEventListener('click', () => {
+                const allSlots = getAllSlots();
+                const text = allSlots.map(s =>
+                    `[${s.day || 'monday'}] ${s.subject} (${s.startTime}-${s.endTime}): ${s.task} [${s.priority}] ${s.completed ? '✓' : ''}`
+                ).join('\n');
+                const blob = new Blob([text], { type: 'text/plain' });
+                const a = document.createElement('a');
+                a.href = URL.createObjectURL(blob);
+                a.download = 'study_schedule.txt';
+                a.click();
+            });
+
+            // ========== INITIAL RENDER ==========
+            renderDayTabs();
+            refreshAllViews();
+            console.log('📅 Schedule dashboard loaded! Day:', dayNames[currentDayIndex], '| View:', currentView);
+        });
+    </script>
+</body>
+</html>

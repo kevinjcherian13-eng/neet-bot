@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partial Dropper | NCERT Study Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Inline keyframe tweaks for extra animations (optional) -->
+  <style>
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0px); }
+    }
+    .float-animation { animation: float 4s ease-in-out infinite; }
+    .how-it-works-card:hover .step-number {
+      transform: scale(1.2) rotate(5deg);
+    }
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      background: var(--accent-cyan);
+      color: #000;
+      font-weight: 700;
+      font-size: 1.5rem;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      transition: transform 0.3s;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border-glass);
+      padding: 14px 0;
+    }
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.4s;
+      color: var(--text-secondary);
+    }
+    .faq-answer.open {
+      max-height: 150px;
+      padding-top: 10px;
+    }
+    .faq-answer p { margin: 0; }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border-glass);
+      border-radius: 10px;
+      color: white;
+    }
+    .contact-form textarea { min-height: 100px; }
+  </style>
+</head>
+<body>
+  <!-- Custom cursor elements -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Particle canvas background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Loading screen -->
+  <div id="loading-screen">
+    <div class="loader">
+      <div class="ring"><i></i><i></i><i></i></div>
+      <span>Loading Partial Dropper...</span>
+    </div>
+  </div>
+
+  <!-- Main container (hidden until loading finishes) -->
+  <div class="main-container" id="main-content" style="display:none;">
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar glass">
+      <div class="logo">
+        <i class="fas fa-atom atom-icon"></i>
+        <span>PARTIAL<span class="accent">DROPPER</span></span>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+        <a href="pages/chatbot.html"><i class="fas fa-robot"></i> Chatbot</a>
+        <a href="pages/schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+        <a href="pages/progress.html"><i class="fas fa-chart-line"></i> Progress</a>
+        <a href="pages/motivation.html"><i class="fas fa-fire"></i> Motivation</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <header class="hero">
+      <div class="hero-content">
+        <!-- Glitch text effect -->
+        <h1 class="glitch-text" data-text="PARTIAL DROPPER">PARTIAL DROPPER</h1>
+        <p class="subtitle typing-effect">Master NCERT Physics · Chemistry · Biology with AI</p>
+        <div class="cta-buttons">
+          <a href="pages/chatbot.html" class="btn-primary pulse"><i class="fas fa-comment-dots"></i> Ask the Bot</a>
+          <a href="pages/schedule.html" class="btn-secondary"><i class="fas fa-calendar-check"></i> Plan Study</a>
+        </div>
+      </div>
+      <!-- Floating subject icons with continuous animation -->
+      <div class="hero-visual">
+        <div class="floating-icons">
+          <i class="fas fa-atom icon-physics float-animation" style="animation-delay:0s; font-size:2.5rem; color:var(--accent-cyan); margin:0 12px;"></i>
+          <i class="fas fa-flask icon-chemistry float-animation" style="animation-delay:0.5s; font-size:2.5rem; color:var(--accent-purple); margin:0 12px;"></i>
+          <i class="fas fa-dna icon-biology float-animation" style="animation-delay:1s; font-size:2.5rem; color:var(--accent-pink); margin:0 12px;"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========== STATS GRID (animated counters) ========== -->
+    <section class="stats-grid">
+      <div class="stat-card glass" data-count="30">
+        <i class="fas fa-brain"></i>
+        <h3 class="counter">0</h3>
+        <p>NCERT Topics Covered</p>
+      </div>
+      <div class="stat-card glass" data-count="500">
+        <i class="fas fa-question-circle"></i>
+        <h3 class="counter">0</h3>
+        <p>Q&A Pairs in Database</p>
+      </div>
+      <div class="stat-card glass" data-count="24">
+        <i class="fas fa-bolt"></i>
+        <h3 class="counter">0</h3>
+        <p>Hours of AI Help / Day</p>
+      </div>
+      <div class="stat-card glass" data-count="98">
+        <i class="fas fa-trophy"></i>
+        <h3 class="counter">0</h3>
+        <p>% Student Satisfaction</p>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES GRID (extended) ========== -->
+    <section class="features">
+      <h2 class="section-title">🌟 Why Choose Partial Dropper?</h2>
+      <div class="feature-grid">
+        <div class="feature-card glass">
+          <i class="fas fa-robot feature-icon"></i>
+          <h3>NCERT Chatbot</h3>
+          <p>Instant answers for Physics, Chemistry &amp; Biology with fuzzy matching and voice input.</p>
+        </div>
+        <div class="feature-card glass">
+          <i class="fas fa-chart-pie feature-icon"></i>
+          <h3>Smart Progress</h3>
+          <p>Track XP, streaks, and subject mastery with live charts and confetti celebrations.</p>
+        </div>
+        <div class="feature-card glass">
+          <i class="fas fa-clock feature-icon"></i>
+          <h3>Pomodoro Timer</h3>
+          <p>Custom work/break cycles, ambient sounds, and session tracking for deep focus.</p>
+        </div>
+        <div class="feature-card glass">
+          <i class="fas fa-mobile-alt feature-icon"></i>
+          <h3>Fully Responsive</h3>
+          <p>Flawlessly adapts from 4K monitors to 320px phones – no compromise.</p>
+        </div>
+        <div class="feature-card glass">
+          <i class="fas fa-cloud-sun feature-icon"></i>
+          <h3>Motivation Station</h3>
+          <p>Daily quotes, challenges, and study sounds to keep your morale high.</p>
+        </div>
+        <div class="feature-card glass">
+          <i class="fas fa-file-export feature-icon"></i>
+          <h3>Export Everything</h3>
+          <p>Download chat logs, schedules, and progress reports with a single click.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS (step-by-step) ========== -->
+    <section class="how-it-works">
+      <h2 class="section-title">🚀 How to Get Started</h2>
+      <div class="feature-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+        <div class="feature-card glass how-it-works-card" style="text-align:center;">
+          <div class="step-number">1</div>
+          <h4>Pick a Subject</h4>
+          <p>Choose Physics, Chemistry, or Biology from the chatbot selector.</p>
+        </div>
+        <div class="feature-card glass how-it-works-card" style="text-align:center;">
+          <div class="step-number">2</div>
+          <h4>Ask Your Doubt</h4>
+          <p>Type or speak your NCERT question – the bot answers instantly.</p>
+        </div>
+        <div class="feature-card glass how-it-works-card" style="text-align:center;">
+          <div class="step-number">3</div>
+          <h4>Plan &amp; Track</h4>
+          <p>Create a study schedule, track your XP, and stay motivated.</p>
+        </div>
+        <div class="feature-card glass how-it-works-card" style="text-align:center;">
+          <div class="step-number">4</div>
+          <h4>Level Up!</h4>
+          <p>Earn badges and celebrate milestones as you progress.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SLIDER ========== -->
+    <section class="testimonials">
+      <h2 class="section-title">❤️ Success Stories from Students</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial glass active">
+          <p>"Partial Dropper helped me crack NEET physics! The chatbot answers are right out of NCERT."</p>
+          <span>– Riya, NEET Aspirant</span>
+        </div>
+        <div class="testimonial glass">
+          <p>"The drag-and-drop schedule kept me on track for boards. I love the progress charts!"</p>
+          <span>– Arjun, Class 12</span>
+        </div>
+        <div class="testimonial glass">
+          <p>"Motivation quotes and pomodoro timer make studying fun again. Highly recommended."</p>
+          <span>– Sneha, Biology Enthusiast</span>
+        </div>
+        <div class="testimonial glass">
+          <p>"My grades improved by 20% after using the progress tracker. The export feature is a lifesaver."</p>
+          <span>– Kabir, JEE Aspirant</span>
+        </div>
+      </div>
+      <div class="slider-dots"></div>
+    </section>
+
+    <!-- ========== FAQ ACCORDION ========== -->
+    <section class="faq-section">
+      <h2 class="section-title">❓ Frequently Asked Questions</h2>
+      <div class="glass" style="padding:24px;">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Is Partial Dropper free to use?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer"><p>Yes! Partial Dropper is completely free. Just run it locally or deploy it on your own server.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>How accurate is the NCERT chatbot?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer"><p>It uses fuzzy matching against a growing knowledge base of 30+ NCERT Q&A. It's designed for quick revision and concept clearing.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Can I use it without an internet connection?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer"><p>The chatbot requires the backend server, but the schedule, progress, and timer work offline using local storage.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Which NCERT classes are covered?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer"><p>The knowledge base covers topics from Class 9 to Class 12 NCERT syllabus for Physics, Chemistry, and Biology.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT / NEWSLETTER ========== -->
+    <section class="contact-section">
+      <h2 class="section-title">📬 Stay Connected</h2>
+      <div class="glass" style="padding:30px; display:flex; flex-wrap:wrap; gap:30px;">
+        <div style="flex:1 1 300px;">
+          <h3><i class="fas fa-paper-plane"></i> Get Study Tips</h3>
+          <p>Subscribe to our weekly NCERT digest.</p>
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input type="email" placeholder="your@email.com" required>
+            <button type="submit" class="btn-primary" style="width:100%;">Subscribe</button>
+          </form>
+        </div>
+        <div style="flex:1 1 300px;">
+          <h3><i class="fas fa-envelope"></i> Send Feedback</h3>
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks for your feedback!');">
+            <input type="text" placeholder="Your name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Your message..."></textarea>
+            <button type="submit" class="btn-primary" style="width:100%;">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER (multi‑column) ========== -->
+    <footer class="footer glass">
+      <div class="footer-grid">
+        <div>
+          <h4><i class="fas fa-atom"></i> Partial Dropper</h4>
+          <p style="color:var(--text-secondary);">Your AI‑powered NCERT companion. Built for students who demand excellence.</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <a href="pages/chatbot.html">Chatbot</a><br>
+          <a href="pages/schedule.html">Schedule</a><br>
+          <a href="pages/progress.html">Progress</a><br>
+          <a href="pages/motivation.html">Motivation</a>
+        </div>
+        <div>
+          <h5>Resources</h5>
+          <a href="#">NCERT Books</a><br>
+          <a href="#">Study Tips</a><br>
+          <a href="#">Blog</a><br>
+          <a href="#">API Docs</a>
+        </div>
+        <div>
+          <h5>Connect</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-discord"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Partial Dropper. All rights reserved. Made with ❤️ for NCERT learners.</p>
+      </div>
+    </footer>
+
+  </div><!-- end main-container -->
+
+  <!-- JavaScript files -->
+  <script src="js/main.js"></script>
+  <script>
+    // Small inline script for FAQ accordion toggle
+    function toggleFaq(element) {
+      const answer = element.nextElementSibling;
+      const icon = element.querySelector('i');
+      if (answer.classList.contains('open')) {
+        answer.classList.remove('open');
+        icon.classList.replace('fa-chevron-up','fa-chevron-down');
+      } else {
+        // Close all others (optional)
+        document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+        document.querySelectorAll('.faq-question i').forEach(i => i.classList.replace('fa-chevron-up','fa-chevron-down'));
+        answer.classList.add('open');
+        icon.classList.replace('fa-chevron-down','fa-chevron-up');
+      }
+    }
+    // Additional twist: dynamically adjust year in footer
+    document.querySelector('.footer-bottom p').innerHTML = `© ${new Date().getFullYear()} Partial Dropper. All rights reserved. Made with ❤️ for NCERT learners.`;
+  </script>
+</body>
+</html>

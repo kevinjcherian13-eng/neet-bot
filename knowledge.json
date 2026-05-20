@@ -1,0 +1,2576 @@
+[
+  {
+    "question": "What is physics?",
+    "answer": "Physics is the branch of science that deals with the study of matter, energy, and their interactions. It explains natural phenomena using fundamental laws and principles.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the SI unit of length?",
+    "answer": "The SI unit of length is meter (m). It is defined as the distance traveled by light in vacuum in 1/299,792,458 of a second.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the SI unit of mass?",
+    "answer": "The SI unit of mass is kilogram (kg). It is defined by taking the fixed numerical value of Planck's constant h = 6.62607015×10⁻³⁴ Js.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the SI unit of time?",
+    "answer": "The SI unit of time is second (s). It is defined as the duration of 9,192,631,770 periods of radiation corresponding to the transition between two hyperfine levels of cesium-133 atom.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is displacement?",
+    "answer": "Displacement is the shortest distance between initial and final position of an object. It is a vector quantity having both magnitude and direction. SI unit: meter (m).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is velocity?",
+    "answer": "Velocity is the rate of change of displacement with respect to time. It is a vector quantity. v = Δx/Δt. SI unit: meter per second (m/s).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is acceleration?",
+    "answer": "Acceleration is the rate of change of velocity with respect to time. a = Δv/Δt. It is a vector quantity. SI unit: meter per second squared (m/s²).",
+    "subject": "physics"
+  },
+  {
+    "question": "What are the equations of motion?",
+    "answer": "Three equations of motion for uniformly accelerated motion: (1) v = u + at, (2) s = ut + ½at², (3) v² = u² + 2as, where u=initial velocity, v=final velocity, a=acceleration, t=time, s=displacement.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Newton's first law of motion?",
+    "answer": "Newton's First Law (Law of Inertia): An object at rest stays at rest, and an object in motion stays in motion with the same speed and direction, unless acted upon by an external unbalanced force.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Newton's second law of motion?",
+    "answer": "Newton's Second Law: The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction of the force. F = ma, where F is force, m is mass, a is acceleration. SI unit of force is Newton (N).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Newton's third law of motion?",
+    "answer": "Newton's Third Law: For every action, there is an equal and opposite reaction. Forces always occur in pairs. If body A exerts force on body B, body B exerts equal and opposite force on body A.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is inertia?",
+    "answer": "Inertia is the property of a body to resist any change in its state of rest or uniform motion. It is directly proportional to mass. Types: Inertia of rest, inertia of motion, and inertia of direction.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is momentum?",
+    "answer": "Momentum (p) is the product of mass and velocity of an object: p = mv. It is a vector quantity. SI unit: kg·m/s. The law of conservation of momentum states that total momentum of an isolated system remains constant.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is force?",
+    "answer": "Force is a push or pull that changes or tends to change the state of rest or motion of an object. It is a vector quantity. SI unit: Newton (N). Types: Contact forces (friction, tension) and non-contact forces (gravitational, electromagnetic).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is friction?",
+    "answer": "Friction is the force that opposes relative motion between two surfaces in contact. Types: Static friction (fs ≤ μsN), Kinetic friction (fk = μkN), Rolling friction. It arises due to surface irregularities and molecular adhesion.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is work in physics?",
+    "answer": "Work is done when a force causes displacement in the direction of the force. W = F·s·cosθ. If θ=0°, W=Fs (maximum). If θ=90°, W=0. SI unit: Joule (J). 1 J = 1 N·m.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is energy?",
+    "answer": "Energy is the capacity to do work. It exists in various forms: Kinetic energy (KE=½mv²), Potential energy (PE=mgh), Mechanical, Thermal, Chemical, Electrical, Nuclear, Solar energy. SI unit: Joule (J).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is kinetic energy?",
+    "answer": "Kinetic energy is the energy possessed by a body due to its motion. KE = ½mv², where m=mass, v=velocity. It is always positive and depends on the frame of reference.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is potential energy?",
+    "answer": "Potential energy is the energy possessed by a body due to its position or configuration. Gravitational PE = mgh. Elastic PE = ½kx² (spring). SI unit: Joule (J).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the law of conservation of energy?",
+    "answer": "Energy can neither be created nor destroyed; it can only be transformed from one form to another. The total energy of an isolated system remains constant. Example: In a pendulum, PE↔KE but total mechanical energy is constant.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is power?",
+    "answer": "Power is the rate of doing work or rate of energy transfer. P = W/t. SI unit: Watt (W). 1 W = 1 J/s. Other units: Horsepower (1 hp = 746 W), Kilowatt-hour (1 kWh = 3.6×10⁶ J).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is gravitation?",
+    "answer": "Gravitation is the force of attraction between any two masses in the universe. Newton's Law of Gravitation: F = G(m₁m₂)/r². G = 6.67×10⁻¹¹ Nm²/kg² (universal gravitational constant).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is acceleration due to gravity?",
+    "answer": "Acceleration due to gravity (g) is the acceleration experienced by a freely falling body near Earth's surface. g = GM/R² ≈ 9.8 m/s². It varies with altitude, depth, latitude, and Earth's rotation.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is escape velocity?",
+    "answer": "Escape velocity is the minimum velocity required for an object to escape a planet's gravitational field. For Earth: ve = √(2gR) ≈ 11.2 km/s. It is independent of the mass of the object.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a satellite?",
+    "answer": "A satellite is an object that orbits a planet or star. Natural satellites (Moon) and artificial satellites (communication, weather, GPS). Orbital velocity: vo = √(GM/r). Geostationary satellites orbit at height ~35,786 km.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is stress in physics?",
+    "answer": "Stress is the internal restoring force per unit area developed in a body when deformed. Stress = F/A. SI unit: N/m² or Pascal (Pa). Types: Tensile, compressive, shear stress.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is strain?",
+    "answer": "Strain is the measure of deformation representing the displacement between particles in a material. Strain = ΔL/L (longitudinal). It is dimensionless. Types: Longitudinal, volumetric, shear strain.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Hooke's law?",
+    "answer": "Hooke's Law: Within elastic limit, stress is directly proportional to strain. Stress ∝ Strain. For spring: F = -kx, where k is spring constant (N/m). The negative sign indicates restoring force opposes displacement.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Young's modulus?",
+    "answer": "Young's modulus (Y) is the ratio of longitudinal stress to longitudinal strain. Y = (F/A)/(ΔL/L). SI unit: N/m² or Pa. It measures stiffness of a material. Steel has high Y, rubber has low Y.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is pressure?",
+    "answer": "Pressure is the force applied perpendicular to a surface per unit area. P = F/A. SI unit: Pascal (Pa). 1 Pa = 1 N/m². Atmospheric pressure at sea level ≈ 1.013×10⁵ Pa. Fluids exert pressure in all directions.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Pascal's law?",
+    "answer": "Pascal's Law: Pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid and to the walls of the container. Applications: Hydraulic lift, hydraulic brakes, hydraulic press.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Archimedes' principle?",
+    "answer": "Archimedes' Principle: When a body is fully or partially immersed in a fluid, it experiences an upward buoyant force equal to the weight of the fluid displaced. Applications: Ships, submarines, hydrometer, hot air balloons.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Bernoulli's principle?",
+    "answer": "Bernoulli's Principle: For an ideal fluid in streamline flow, the sum of pressure energy, kinetic energy per unit volume, and potential energy per unit volume remains constant. P + ½ρv² + ρgh = constant. Applications: Aeroplane lift, atomizer, venturimeter.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is surface tension?",
+    "answer": "Surface tension is the property of a liquid surface that makes it behave like a stretched elastic membrane. It arises due to cohesive forces between molecules. SI unit: N/m. Applications: Soap bubbles, capillary action, insects walking on water.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is viscosity?",
+    "answer": "Viscosity is the internal friction of a fluid that resists its flow. It is measured by coefficient of viscosity (η). SI unit: Pa·s or N·s/m². Liquids: viscosity decreases with temperature. Gases: viscosity increases with temperature.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is temperature?",
+    "answer": "Temperature is a measure of the average kinetic energy of particles in a substance. It determines the direction of heat flow (hot to cold). SI unit: Kelvin (K). Other scales: Celsius (°C), Fahrenheit (°F). K = °C + 273.15.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is heat?",
+    "answer": "Heat is the transfer of thermal energy between bodies due to temperature difference. It flows from higher to lower temperature. SI unit: Joule (J). Other unit: Calorie (1 cal = 4.186 J). Modes: Conduction, convection, radiation.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is specific heat capacity?",
+    "answer": "Specific heat capacity (c) is the amount of heat required to raise the temperature of 1 kg of a substance by 1°C or 1 K. Q = mcΔT. SI unit: J/(kg·K). Water has high specific heat (4186 J/kg·K).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is latent heat?",
+    "answer": "Latent heat is the heat energy absorbed or released during a phase change at constant temperature. Latent heat of fusion (solid↔liquid): 334 kJ/kg for water. Latent heat of vaporization (liquid↔gas): 2260 kJ/kg for water.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the first law of thermodynamics?",
+    "answer": "First Law of Thermodynamics: Energy can neither be created nor destroyed, only converted. ΔU = Q - W, where ΔU=change in internal energy, Q=heat added, W=work done by system. It is the law of conservation of energy for thermal systems.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the second law of thermodynamics?",
+    "answer": "Second Law of Thermodynamics: Heat cannot spontaneously flow from a colder body to a hotter body. Entropy of an isolated system always increases. No heat engine can be 100% efficient. Clausius and Kelvin-Planck statements.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a wave?",
+    "answer": "A wave is a disturbance that transfers energy through a medium or space without permanent displacement of particles. Types: Mechanical (sound, water) and Electromagnetic (light, radio). Transverse (perpendicular) and Longitudinal (parallel) waves.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is frequency?",
+    "answer": "Frequency (f or ν) is the number of oscillations or cycles per unit time. f = 1/T, where T is time period. SI unit: Hertz (Hz). 1 Hz = 1 cycle per second. Human hearing range: 20 Hz to 20,000 Hz.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is wavelength?",
+    "answer": "Wavelength (λ) is the distance between two consecutive crests or troughs in a wave. It is related to frequency and speed: v = fλ. SI unit: meter (m). Visible light wavelength: 400-700 nm.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the Doppler effect?",
+    "answer": "The Doppler effect is the apparent change in frequency of a wave when source and observer are in relative motion. Approaching: frequency increases (blue shift). Receding: frequency decreases (red shift). Applications: Radar, sonar, astronomy.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is sound?",
+    "answer": "Sound is a longitudinal mechanical wave that propagates through a medium by compressions and rarefactions. Speed in air: ~343 m/s at 20°C. Characteristics: Pitch (frequency), Loudness (amplitude), Timbre (waveform). Ultrasound: f > 20 kHz.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is light?",
+    "answer": "Light is electromagnetic radiation visible to human eye (λ = 400-700 nm). Speed in vacuum: c = 3×10⁸ m/s. Dual nature: Wave (reflection, refraction, diffraction, interference) and Particle (photons, photoelectric effect).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is reflection of light?",
+    "answer": "Reflection is the bouncing back of light when it strikes a surface. Laws: (1) Angle of incidence = Angle of reflection, (2) Incident ray, reflected ray, and normal lie in same plane. Types: Regular (mirror) and Diffuse (rough surface).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is refraction of light?",
+    "answer": "Refraction is the bending of light when it passes from one medium to another due to change in speed. Snell's Law: n₁sinθ₁ = n₂sinθ₂. Refractive index n = c/v. When light enters denser medium, it bends towards normal.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is total internal reflection?",
+    "answer": "Total Internal Reflection (TIR) occurs when light travels from denser to rarer medium at angle greater than critical angle (θc). sinθc = n₂/n₁. Applications: Optical fibers, mirage, diamond sparkle, endoscope.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a lens?",
+    "answer": "A lens is a transparent optical device that converges or diverges light by refraction. Types: Convex/converging (thick center, real image) and Concave/diverging (thin center, virtual image). Lens formula: 1/f = 1/v - 1/u. Power P = 1/f (diopters).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a mirror?",
+    "answer": "A mirror is a reflective surface. Plane mirror: virtual, erect, same size image. Spherical mirrors: Concave (converging, can form real image) and Convex (diverging, always virtual image). Mirror formula: 1/f = 1/v + 1/u. Magnification m = -v/u.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is electric charge?",
+    "answer": "Electric charge is a fundamental property of matter that causes it to experience force in electromagnetic field. Two types: Positive (proton) and Negative (electron). SI unit: Coulomb (C). e = 1.6×10⁻¹⁹ C. Like charges repel, unlike attract.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Coulomb's law?",
+    "answer": "Coulomb's Law: The electrostatic force between two point charges is directly proportional to product of charges and inversely proportional to square of distance. F = k(q₁q₂)/r², k = 9×10⁹ Nm²/C². Similar to Newton's gravitation law.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is electric field?",
+    "answer": "Electric field (E) is the region around a charge where it exerts force on other charges. E = F/q. SI unit: N/C or V/m. Electric field lines start from positive charge and end at negative charge. They never intersect.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is electric potential?",
+    "answer": "Electric potential (V) at a point is work done to bring unit positive charge from infinity to that point. V = W/q. SI unit: Volt (V). 1 V = 1 J/C. Potential difference drives current. Equipotential surfaces are perpendicular to field lines.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is electric current?",
+    "answer": "Electric current (I) is the rate of flow of electric charge. I = Q/t. SI unit: Ampere (A). 1 A = 1 C/s. Conventional current direction is opposite to electron flow. Measured by ammeter connected in series.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Ohm's law?",
+    "answer": "Ohm's Law: The current through a conductor is directly proportional to the potential difference across it, provided temperature remains constant. V = IR. R = resistance (Ohm, Ω). Materials obeying this are called ohmic conductors.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is resistance?",
+    "answer": "Resistance (R) is the opposition to the flow of electric current. R = ρL/A, where ρ=resistivity, L=length, A=cross-sectional area. SI unit: Ohm (Ω). Depends on material, length, area, temperature. R increases with temperature for conductors.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is resistivity?",
+    "answer": "Resistivity (ρ) is the intrinsic property of a material that measures how strongly it resists current flow. ρ = RA/L. SI unit: Ω·m. Conductors have low ρ (copper: 1.7×10⁻⁸ Ω·m), insulators have high ρ (glass: 10¹⁰-10¹⁴ Ω·m).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a capacitor?",
+    "answer": "A capacitor is a device that stores electrical energy in an electric field. Capacitance C = Q/V. SI unit: Farad (F). Parallel plate capacitor: C = ε₀A/d. Energy stored: U = ½CV². Used in filters, timing circuits, power supplies.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a magnet?",
+    "answer": "A magnet is an object that produces a magnetic field. It has two poles: North and South. Like poles repel, unlike poles attract. Earth itself is a giant magnet with magnetic field protecting us from solar wind.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is magnetic field?",
+    "answer": "Magnetic field (B) is the region around a magnet or current-carrying conductor where magnetic force can be experienced. SI unit: Tesla (T). 1 T = 1 N/(A·m). Represented by field lines from N to S pole.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is electromagnetic induction?",
+    "answer": "Electromagnetic induction is the production of induced EMF in a conductor due to changing magnetic flux. Faraday's Law: ε = -N(dΦ/dt). Lenz's Law: Induced current opposes the change causing it. Applications: Generator, transformer, induction cooktop.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is alternating current?",
+    "answer": "Alternating Current (AC) is current that periodically reverses direction. In India: 220V, 50 Hz. Represented as I = I₀sin(ωt). Advantages over DC: Can be stepped up/down using transformers, less power loss in transmission.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a transformer?",
+    "answer": "A transformer changes AC voltage level by electromagnetic induction. Step-up: Ns > Np, Vs > Vp. Step-down: Ns < Np, Vs < Vp. Vs/Vp = Ns/Np. Used in power transmission. Works only with AC, not DC.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is an atom?",
+    "answer": "An atom is the smallest unit of matter that retains chemical properties of an element. Consists of nucleus (protons + neutrons) surrounded by electrons. Atomic number (Z) = number of protons. Mass number (A) = protons + neutrons.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a molecule?",
+    "answer": "A molecule is a group of two or more atoms held together by chemical bonds. It is the smallest unit of a compound that can exist independently. Examples: H₂O, CO₂, C₆H₁₂O₆. Types: Homonuclear (O₂) and Heteronuclear (H₂O).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an element?",
+    "answer": "An element is a pure substance consisting of only one type of atom. 118 known elements (92 natural, 26 synthetic). Examples: Hydrogen (H), Oxygen (O), Carbon (C), Iron (Fe), Gold (Au). Organized in Periodic Table by atomic number.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a compound?",
+    "answer": "A compound is a substance formed when two or more elements combine chemically in fixed proportions. Properties differ from constituent elements. Examples: Water (H₂O), Salt (NaCl), Carbon dioxide (CO₂), Sulfuric acid (H₂SO₄).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a mixture?",
+    "answer": "A mixture contains two or more substances physically combined in variable proportions. Types: Homogeneous (uniform composition - salt water, air) and Heterogeneous (non-uniform - sand in water, oil and water). Can be separated by physical methods.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is atomic number?",
+    "answer": "Atomic number (Z) is the number of protons in the nucleus of an atom. It determines the element's identity and its position in the periodic table. All atoms of same element have same Z. Example: Carbon Z=6, Oxygen Z=8.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is mass number?",
+    "answer": "Mass number (A) is the total number of protons and neutrons in an atom's nucleus. A = Z + N (neutrons). Isotopes of an element have same Z but different A. Example: Carbon-12 (A=12), Carbon-14 (A=14).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What are isotopes?",
+    "answer": "Isotopes are atoms of the same element with same atomic number but different mass numbers (different neutrons). Same chemical properties, different physical properties. Examples: H-1 (Protium), H-2 (Deuterium), H-3 (Tritium); C-12, C-13, C-14.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What are isobars?",
+    "answer": "Isobars are atoms of different elements with same mass number but different atomic numbers. Example: ⁴⁰Ar (Z=18) and ⁴⁰Ca (Z=20) both have mass number 40. They have different chemical and physical properties.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the periodic table?",
+    "answer": "The modern periodic table arranges elements in order of increasing atomic number, with 7 periods (rows) and 18 groups (columns). Elements in same group have similar valence electron configuration and chemical properties. Developed by Mendeleev, modified by Moseley.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is electronegativity?",
+    "answer": "Electronegativity is the tendency of an atom to attract shared electrons towards itself in a covalent bond. Scale: Pauling scale (0.7 to 4.0). Fluorine is most electronegative (4.0). Increases across period, decreases down group.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is ionization energy?",
+    "answer": "Ionization energy is the minimum energy required to remove the most loosely bound electron from an isolated gaseous atom. First IE < Second IE < Third IE. Increases across period, decreases down group. Noble gases have highest IE.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is electron affinity?",
+    "answer": "Electron affinity is the energy released when an electron is added to a neutral gaseous atom. Chlorine has highest electron affinity. Generally increases across period, decreases down group. Measured in kJ/mol or eV.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a chemical bond?",
+    "answer": "A chemical bond is the attractive force that holds atoms together in molecules or compounds. Types: Ionic (electron transfer), Covalent (electron sharing), Metallic (electron sea), Hydrogen bonding, Van der Waals forces.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an ionic bond?",
+    "answer": "An ionic bond forms by complete transfer of valence electrons from metal (cation) to non-metal (anion). Electrostatic attraction holds ions together. Properties: High MP/BP, conduct electricity when molten/dissolved, crystalline solids. Example: NaCl, MgO.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a covalent bond?",
+    "answer": "A covalent bond forms by sharing of electron pairs between atoms. Types: Single (H-H), Double (O=O), Triple (N≡N), Polar (HCl), Non-polar (Cl-Cl). Properties: Low MP/BP, poor conductors, exist as molecules. Example: H₂O, CH₄, CO₂.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a metallic bond?",
+    "answer": "Metallic bond is the attraction between metal cations and delocalized sea of electrons. Explains properties: Electrical conductivity (mobile electrons), Malleability, Ductility, Luster, High MP/BP. Examples: Na, Cu, Fe, Al, Au.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is hydrogen bonding?",
+    "answer": "Hydrogen bond is a weak electrostatic attraction between H atom (bonded to F, O, or N) and lone pair on another electronegative atom. Responsible for water's high boiling point, DNA base pairing, protein structure. Strength: 5-30 kJ/mol.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is VSEPR theory?",
+    "answer": "VSEPR (Valence Shell Electron Pair Repulsion) theory predicts molecular geometry based on repulsion between electron pairs around central atom. Order of repulsion: lone pair-lone pair > lone pair-bond pair > bond pair-bond pair. Shapes: Linear, Trigonal, Tetrahedral, etc.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is hybridization?",
+    "answer": "Hybridization is mixing of atomic orbitals to form new hybrid orbitals for bonding. Types: sp (linear, 180°), sp² (trigonal planar, 120°), sp³ (tetrahedral, 109.5°), sp³d (trigonal bipyramidal), sp³d² (octahedral). Example: CH₄ is sp³ hybridized.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the mole concept?",
+    "answer": "One mole is the amount of substance containing exactly 6.022×10²³ (Avogadro's number) particles. Molar mass = mass of 1 mole in grams. Number of moles = Given mass/Molar mass = N/NA = Volume of gas at STP/22.4 L.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Avogadro's number?",
+    "answer": "Avogadro's number (NA) = 6.02214076×10²³ mol⁻¹. It is the number of atoms, molecules, or ions in one mole of any substance. Named after Amedeo Avogadro. One mole of any gas at STP occupies 22.4 L.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is stoichiometry?",
+    "answer": "Stoichiometry is the calculation of reactants and products in chemical reactions based on balanced equations. Uses mole ratios from coefficients. Helps determine limiting reagent, theoretical yield, percent yield. Based on law of conservation of mass.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a limiting reagent?",
+    "answer": "Limiting reagent is the reactant that gets completely consumed first in a chemical reaction, limiting the amount of product formed. The other reactant(s) remain in excess. Product amount is determined by the limiting reagent.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is molarity?",
+    "answer": "Molarity (M) is the number of moles of solute per liter of solution. M = n/V (L). SI unit: mol/L or M. Temperature dependent (volume changes with temperature). Most common concentration unit in chemistry.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is molality?",
+    "answer": "Molality (m) is the number of moles of solute per kilogram of solvent. m = n/mass of solvent (kg). SI unit: mol/kg. Temperature independent (mass doesn't change with temperature). Used in colligative properties.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the pH scale?",
+    "answer": "pH scale (0-14) measures acidity/basicity: pH = -log[H⁺]. pH<7 acidic, pH=7 neutral, pH>7 basic. pOH = -log[OH⁻]. pH + pOH = 14 at 25°C. Strong acids have low pH, strong bases have high pH. Indicator: Litmus, Phenolphthalein.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a buffer solution?",
+    "answer": "A buffer solution resists changes in pH when small amounts of acid or base are added. Types: Acidic buffer (weak acid + its salt, e.g., CH₃COOH/CH₃COONa) and Basic buffer (weak base + its salt, e.g., NH₄OH/NH₄Cl). Important in biological systems.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is oxidation?",
+    "answer": "Oxidation is the loss of electrons by a substance. Other definitions: Addition of oxygen, removal of hydrogen, increase in oxidation number. Oxidizing agent accepts electrons and gets reduced. Example: Fe → Fe²⁺ + 2e⁻ (iron oxidizes).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is reduction?",
+    "answer": "Reduction is the gain of electrons by a substance. Other definitions: Removal of oxygen, addition of hydrogen, decrease in oxidation number. Reducing agent donates electrons and gets oxidized. Example: Cu²⁺ + 2e⁻ → Cu (copper reduces).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a redox reaction?",
+    "answer": "A redox reaction involves simultaneous oxidation and reduction. One substance loses electrons (oxidized) while another gains electrons (reduced). Example: Zn + CuSO₄ → ZnSO₄ + Cu. Zn is oxidized, Cu²⁺ is reduced. Used in batteries, corrosion.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is electrolysis?",
+    "answer": "Electrolysis uses electrical energy to drive non-spontaneous chemical reactions. Requires electrolyte, electrodes, and DC power. At cathode: reduction. At anode: oxidation. Applications: Electroplating, metal refining, production of Al, Cl₂, NaOH.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a catalyst?",
+    "answer": "A catalyst increases reaction rate without being consumed by lowering activation energy. Provides alternative pathway. Types: Homogeneous (same phase) and Heterogeneous (different phase). Enzymes are biological catalysts. Example: MnO₂ in H₂O₂ decomposition.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is activation energy?",
+    "answer": "Activation energy (Ea) is the minimum energy that reacting molecules must possess for a reaction to occur. Lower Ea = faster reaction. Catalysts work by lowering Ea. Arrhenius equation: k = Ae^(-Ea/RT).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Le Chatelier's principle?",
+    "answer": "Le Chatelier's Principle: If a system at equilibrium is subjected to a change (concentration, temperature, pressure), the equilibrium shifts to counteract the change. Example: N₂ + 3H₂ ⇌ 2NH₃, increasing pressure favors NH₃ formation.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an exothermic reaction?",
+    "answer": "An exothermic reaction releases heat to surroundings (ΔH negative). Products have less energy than reactants. Examples: Combustion (CH₄ + 2O₂ → CO₂ + 2H₂O + heat), Respiration, Neutralization (acid+base), Thermite reaction.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an endothermic reaction?",
+    "answer": "An endothermic reaction absorbs heat from surroundings (ΔH positive). Products have more energy than reactants. Examples: Photosynthesis, Melting ice, Decomposition of CaCO₃ (CaCO₃ + heat → CaO + CO₂), Dissolving NH₄Cl in water.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is organic chemistry?",
+    "answer": "Organic chemistry is the study of carbon-containing compounds (except CO, CO₂, carbonates, etc.). Carbon can form 4 bonds, chains, rings. Includes hydrocarbons, alcohols, aldehydes, ketones, acids, amines, polymers, biomolecules.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a hydrocarbon?",
+    "answer": "Hydrocarbons are organic compounds containing only carbon and hydrogen. Types: Alkanes (single bonds, CnH₂n₊₂), Alkenes (double bonds, CnH₂n), Alkynes (triple bonds, CnH₂n₋₂), Aromatic (benzene ring). Main source: Petroleum and natural gas.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an alkane?",
+    "answer": "Alkanes are saturated hydrocarbons with single C-C bonds. General formula: CnH₂n₊₂. First four: Methane (CH₄), Ethane (C₂H₆), Propane (C₃H₈), Butane (C₄H₁₀). They undergo substitution reactions, combustion. Used as fuels.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an alkene?",
+    "answer": "Alkenes are unsaturated hydrocarbons with at least one C=C double bond. General formula: CnH₂n. Examples: Ethene (C₂H₄), Propene (C₃H₆). They undergo addition reactions, polymerization. Used to make plastics (polyethylene).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an alkyne?",
+    "answer": "Alkynes are unsaturated hydrocarbons with at least one C≡C triple bond. General formula: CnH₂n₋₂. Simplest: Ethyne/Acetylene (C₂H₂). Used in welding (oxy-acetylene torch), synthesis of other organic compounds.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a functional group?",
+    "answer": "A functional group is an atom or group of atoms that determines the characteristic chemical properties of organic compounds. Examples: -OH (alcohol), -CHO (aldehyde), -COOH (carboxylic acid), -NH₂ (amine), -CO- (ketone), -X (halide).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an alcohol?",
+    "answer": "Alcohols contain -OH (hydroxyl) functional group. General formula: R-OH. Examples: Methanol (CH₃OH), Ethanol (C₂H₅OH). Classification: Primary (1°), Secondary (2°), Tertiary (3°) based on carbon attached to -OH. Used as solvent, fuel, disinfectant.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is biology?",
+    "answer": "Biology is the scientific study of life and living organisms. Branches: Botany (plants), Zoology (animals), Microbiology, Genetics, Ecology, Molecular Biology, Biotechnology. Studies structure, function, growth, origin, evolution, and distribution of life.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a cell?",
+    "answer": "The cell is the basic structural and functional unit of all living organisms. Discovered by Robert Hooke in 1665. Two types: Prokaryotic (no nucleus, bacteria) and Eukaryotic (with nucleus, plants, animals). Contains organelles performing specific functions.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the cell theory?",
+    "answer": "Cell Theory: (1) All organisms are composed of cells. (2) Cell is the basic unit of structure and function. (3) All cells arise from pre-existing cells (Omnis cellula e cellula - Rudolf Virchow). Modern addition: Cells contain hereditary material (DNA).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a prokaryotic cell?",
+    "answer": "Prokaryotic cells lack a true nucleus and membrane-bound organelles. DNA is in nucleoid region. Smaller (1-10 µm). Examples: Bacteria (E. coli), Archaea. Have cell wall, plasma membrane, ribosomes (70S), flagella. Reproduce by binary fission.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a eukaryotic cell?",
+    "answer": "Eukaryotic cells have true nucleus enclosed by nuclear membrane and membrane-bound organelles. Larger (10-100 µm). Examples: Plant cells, Animal cells, Fungi, Protists. Contain mitochondria, ER, Golgi, lysosomes, ribosomes (80S).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the nucleus?",
+    "answer": "The nucleus is the control center of the cell, containing genetic material (DNA). Surrounded by nuclear envelope with pores. Contains nucleoplasm, chromatin, nucleolus (site of rRNA synthesis). Discovered by Robert Brown in 1831.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is mitochondria?",
+    "answer": "Mitochondria are double-membraned organelles, the powerhouse of the cell. Site of aerobic respiration (Krebs cycle, ETC) producing ATP. Has its own DNA and ribosomes (70S). Inner membrane folded into cristae. Number varies (more in active cells).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is chloroplast?",
+    "answer": "Chloroplasts are double-membraned organelles in plant cells, site of photosynthesis. Contains chlorophyll (green pigment) in thylakoid membranes (grana). Stroma contains enzymes for dark reaction. Has its own DNA and ribosomes (70S).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is endoplasmic reticulum?",
+    "answer": "Endoplasmic Reticulum (ER) is a network of membranous tubules. Rough ER: Has ribosomes, synthesizes proteins. Smooth ER: No ribosomes, synthesizes lipids, detoxifies. Connected to nuclear membrane. Extensive in secretory cells.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the Golgi apparatus?",
+    "answer": "Golgi apparatus is a stack of flattened membrane sacs (cisternae). Functions: Modifies, sorts, packages proteins and lipids for secretion or delivery to other organelles. Forms lysosomes. Discovered by Camillo Golgi in 1898.",
+    "subject": "biology"
+  },
+  {
+    "question": "What are lysosomes?",
+    "answer": "Lysosomes are membrane-bound vesicles containing digestive enzymes (hydrolases). Function: Intracellular digestion, autophagy (digest worn-out organelles), autolysis (cell death). Called 'suicide bags' of the cell. Work best at acidic pH (~5).",
+    "subject": "biology"
+  },
+  {
+    "question": "What are ribosomes?",
+    "answer": "Ribosomes are non-membranous organelles, site of protein synthesis (translation). Composed of rRNA and proteins. Types: 70S (prokaryotes, mitochondria, chloroplasts) and 80S (eukaryotes). Found free in cytoplasm or attached to Rough ER.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the cell membrane?",
+    "answer": "Cell membrane (plasma membrane) is a selectively permeable phospholipid bilayer with embedded proteins. Fluid Mosaic Model (Singer & Nicolson). Functions: Protection, transport, cell signaling, cell recognition. Made of lipids, proteins, carbohydrates.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is diffusion?",
+    "answer": "Diffusion is the passive movement of molecules from higher to lower concentration until equilibrium. No energy required. Rate depends on concentration gradient, temperature, particle size. Examples: O₂/CO₂ exchange in lungs, nutrient absorption.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is osmosis?",
+    "answer": "Osmosis is the passive movement of water molecules through a semi-permeable membrane from higher to lower water concentration (lower to higher solute concentration). Types of solutions: Hypotonic (cell swells), Isotonic (no change), Hypertonic (cell shrinks).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is active transport?",
+    "answer": "Active transport moves molecules against concentration gradient using energy (ATP). Requires carrier proteins (pumps). Example: Na⁺/K⁺ pump (3 Na⁺ out, 2 K⁺ in). Important for nerve impulse, nutrient absorption, maintaining cell potential.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is mitosis?",
+    "answer": "Mitosis is equational cell division producing two genetically identical diploid daughter cells (2n→2n). Occurs in somatic cells for growth, repair. Phases: Prophase, Metaphase, Anaphase, Telophase (PMAT). Cytokinesis follows, dividing cytoplasm.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is meiosis?",
+    "answer": "Meiosis is reductional division producing four genetically different haploid gametes (2n→n). Two divisions: Meiosis I (reductional, crossing over in Prophase I) and Meiosis II (equational). Essential for sexual reproduction, genetic variation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is DNA?",
+    "answer": "DNA (Deoxyribonucleic Acid) is the hereditary material. Double helix structure (Watson & Crick, 1953). Made of nucleotides: Deoxyribose sugar + Phosphate + Nitrogenous bases (Adenine-Thymine, Guanine-Cytosine). A=T (2 H-bonds), G≡C (3 H-bonds).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is RNA?",
+    "answer": "RNA (Ribonucleic Acid) is single-stranded nucleic acid. Contains ribose sugar and uracil (U) instead of thymine. Types: mRNA (carries genetic code), tRNA (transfers amino acids), rRNA (ribosome component). Involved in protein synthesis.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is DNA replication?",
+    "answer": "DNA replication is semi-conservative process producing identical DNA copies. Enzymes: Helicase (unwinds), DNA polymerase (adds nucleotides), Primase (RNA primer), Ligase (joins fragments). Occurs during S-phase. Meselson & Stahl proved semi-conservative.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is transcription?",
+    "answer": "Transcription is synthesis of mRNA from DNA template by RNA polymerase. Occurs in nucleus (eukaryotes). Steps: Initiation (promoter binding), Elongation, Termination. mRNA carries genetic code from DNA to ribosomes for protein synthesis.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is translation?",
+    "answer": "Translation is protein synthesis at ribosomes using mRNA code. tRNA brings amino acids matching codons. Occurs in cytoplasm. Steps: Initiation (start codon AUG), Elongation (peptide bonds), Termination (stop codon: UAA, UAG, UGA).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a gene?",
+    "answer": "A gene is a segment of DNA that codes for a specific protein or RNA molecule. It is the basic unit of heredity. Located on chromosomes at specific loci. Alleles are alternative forms of a gene. Human genome: ~20,000-25,000 genes.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a chromosome?",
+    "answer": "Chromosomes are thread-like structures of DNA and proteins (histones) in nucleus. Humans: 23 pairs (46 total), 22 autosomes + 1 pair sex chromosomes (XX female, XY male). Visible during cell division. Carry genes in linear order.",
+    "subject": "biology"
+  },
+  {
+    "question": "What are Mendel's laws?",
+    "answer": "Mendel's Laws of Inheritance: (1) Law of Dominance - Dominant allele masks recessive in heterozygote. (2) Law of Segregation - Alleles separate during gamete formation. (3) Law of Independent Assortment - Genes on different chromosomes assort independently. Monohybrid ratio 3:1, Dihybrid 9:3:3:1.",
+    "subject": "biology"
+  },
+  {
+    "question": "Who is the father of genetics?",
+    "answer": "Gregor Johann Mendel (1822-1884) is known as the Father of Genetics. He was an Austrian monk who discovered fundamental laws of inheritance through experiments on pea plants (Pisum sativum). His work was published in 1866 but recognized in 1900.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is photosynthesis?",
+    "answer": "Photosynthesis converts light energy to chemical energy (glucose): 6CO₂ + 12H₂O + Light → C₆H₁₂O₆ + 6O₂ + 6H₂O. Occurs in chloroplasts. Light reaction (thylakoid): ATP + NADPH produced. Dark reaction/Calvin cycle (stroma): CO₂ fixed into glucose. Chlorophyll a is primary pigment.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is respiration?",
+    "answer": "Respiration breaks down glucose to release ATP energy. Aerobic: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP (in mitochondria). Anaerobic: In muscles, glucose → lactic acid + 2 ATP. In yeast, glucose → ethanol + CO₂ + 2 ATP (fermentation). Glycolysis is common to both.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the human heart?",
+    "answer": "The human heart is a muscular organ (~300g) with 4 chambers: Right Atrium & Ventricle (deoxygenated blood to lungs), Left Atrium & Ventricle (oxygenated blood to body). Valves prevent backflow. SA node is pacemaker (72 beats/min). Double circulation: Pulmonary and Systemic.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the nervous system?",
+    "answer": "The nervous system coordinates body functions through electrical and chemical signals. CNS: Brain and Spinal Cord. PNS: Nerves. Neuron: structural unit (cell body, dendrites, axon, synapse). Neurotransmitters: Acetylcholine, Dopamine, Serotonin. Reflex arc: rapid involuntary response.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a hormone?",
+    "answer": "Hormones are chemical messengers secreted by endocrine glands into blood, affecting target organs. Examples: Insulin (pancreas, lowers glucose), Thyroxine (thyroid, metabolism), Adrenaline (adrenal, fight/flight), Growth hormone (pituitary), Testosterone, Estrogen.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is an ecosystem?",
+    "answer": "An ecosystem is a functional unit where biotic (living) and abiotic (non-living) components interact. Components: Producers (plants), Consumers (herbivores, carnivores), Decomposers (bacteria, fungi). Energy flows unidirectionally (food chain). Matter cycles (C, N, P cycles).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biodiversity?",
+    "answer": "Biodiversity is variety of life at genetic, species, and ecosystem levels. India: megadiverse (2.4% land, 8% species). Hotspots: Western Ghats, Himalayas. Threats: Habitat loss, pollution, climate change. Conservation: In-situ (parks), Ex-situ (zoos, seed banks).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is evolution?",
+    "answer": "Evolution is gradual change in species over generations through natural selection (Darwin). Evidence: Fossils, comparative anatomy, embryology, molecular biology (DNA). Mechanisms: Mutation, gene flow, genetic drift, natural selection. Speciation leads to new species.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is natural selection?",
+    "answer": "Natural selection (Darwin) is differential survival and reproduction of organisms with favorable traits. Key ideas: Overproduction, Variation, Struggle for existence, Survival of fittest, Inheritance. Example: Industrial melanism in peppered moths, antibiotic resistance.",
+    "subject": "biology"
+  },
+  ,
+  {
+    "question": "What is the principle of superposition of waves?",
+    "answer": "When two or more waves overlap, the resultant displacement at any point is the algebraic sum of individual displacements. y = y₁ + y₂ + y₃ + ... This leads to interference, beats, and standing waves.",
+    "subject": "physics"
+  },
+  {
+    "question": "What are beats in sound waves?",
+    "answer": "Beats are periodic variations in amplitude when two sound waves of slightly different frequencies (f₁ and f₂) interfere. Beat frequency = |f₁ - f₂|. Used for tuning musical instruments. If difference > 10 Hz, beats become indistinguishable.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a standing wave?",
+    "answer": "A standing (stationary) wave is formed by superposition of two identical waves traveling in opposite directions. Has nodes (zero displacement) and antinodes (maximum displacement). In strings: λ = 2L/n. In pipes: open λ = 2L/n, closed λ = 4L/(2n-1).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is resonance in physics?",
+    "answer": "Resonance occurs when driving frequency matches natural frequency of a system, causing maximum amplitude oscillation. Examples: Breaking glass with voice, Tacoma Narrows Bridge collapse, tuning radio. Resonance frequency = natural frequency.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is simple harmonic motion?",
+    "answer": "SHM is oscillatory motion where restoring force is directly proportional to displacement and opposite in direction. F = -kx. a = -ω²x. Examples: Simple pendulum (T = 2π√(L/g)), Spring-mass system (T = 2π√(m/k)). Energy alternates between KE and PE.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the time period of a simple pendulum?",
+    "answer": "Time period of simple pendulum: T = 2π√(L/g), where L = length, g = acceleration due to gravity. Independent of mass and amplitude (for small angles < 15°). Second's pendulum has T = 2s, L ≈ 1m. Varies with g (altitude, latitude).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is damping in oscillations?",
+    "answer": "Damping is gradual decrease in amplitude of oscillations due to energy loss (friction, air resistance). Types: Under-damped (oscillates), Critically damped (returns quickest, no oscillation), Over-damped (slow return, no oscillation). Applications: Shock absorbers.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the kinetic theory of gases?",
+    "answer": "Kinetic theory explains gas behavior based on molecular motion. Assumptions: Gas molecules are in constant random motion, negligible volume, elastic collisions. Pressure: P = (1/3)ρv²rms. KEavg = (3/2)kT. Explains gas laws (Boyle's, Charles', Avogadro's).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is mean free path?",
+    "answer": "Mean free path (λ) is the average distance traveled by a molecule between successive collisions. λ = 1/(√2 πd²n), where d = molecular diameter, n = number density. Increases with temperature, decreases with pressure. In air at STP: ~68 nm.",
+    "subject": "physics"
+  },
+  {
+    "question": "What are degrees of freedom?",
+    "answer": "Degrees of freedom are independent ways a molecule can store energy. Monatomic: 3 (translational). Diatomic: 5 (3 translational + 2 rotational) at room temp, 7 at high temp. Polyatomic: 6 (3+3). Law of equipartition: Energy per degree = (1/2)kT.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is specific heat capacity of gases?",
+    "answer": "For gases: Cp - Cv = R (Mayer's relation). γ = Cp/Cv. Monatomic: Cv = (3/2)R, γ = 5/3 ≈ 1.67. Diatomic: Cv = (5/2)R, γ = 7/5 = 1.4. Polyatomic: Cv = 3R, γ = 4/3 ≈ 1.33. Cp and Cv depend on degrees of freedom.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a Carnot engine?",
+    "answer": "Carnot engine is an ideal reversible heat engine operating between two temperatures. Efficiency: η = 1 - T₂/T₁ (T in Kelvin). Maximum possible efficiency for given temperatures. No real engine can exceed Carnot efficiency. Four stages: Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is entropy?",
+    "answer": "Entropy (S) measures disorder or randomness of a system. ΔS = Qrev/T. SI unit: J/K. Second law: Entropy of isolated system always increases (ΔS ≥ 0). At absolute zero, entropy of perfect crystal is zero (Third law). Explains why processes are irreversible.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is the photoelectric effect?",
+    "answer": "Photoelectric effect: Emission of electrons from metal surface when light of suitable frequency falls on it. Einstein's equation: hν = φ + KEmax = hν₀ + eV₀. Threshold frequency (ν₀): minimum frequency. Stopping potential (V₀) ∝ frequency. Proves particle nature of light.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is de Broglie wavelength?",
+    "answer": "de Broglie proposed matter has wave nature: λ = h/p = h/mv. Wavelength significant for microscopic particles (electrons: λ ≈ 0.1 nm). Davisson-Germer experiment confirmed electron diffraction. Explains Bohr's quantization: 2πr = nλ.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Heisenberg's uncertainty principle?",
+    "answer": "Heisenberg's Uncertainty Principle: Δx·Δp ≥ h/4π. Position and momentum cannot be simultaneously measured with arbitrary precision. Also: ΔE·Δt ≥ h/4π. Fundamental limit, not due to measurement errors. Explains why electrons don't fall into nucleus.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Bohr's model of atom?",
+    "answer": "Bohr's model: Electrons orbit nucleus in stationary states without radiating. Angular momentum quantized: mvr = nh/2π. Energy: En = -13.6Z²/n² eV. Radius: rn = n²a₀/Z (a₀ = 0.529 Å). Explains hydrogen spectrum (Lyman, Balmer, Paschen series).",
+    "subject": "physics"
+  },
+  {
+    "question": "What are X-rays?",
+    "answer": "X-rays are electromagnetic waves of very short wavelength (0.01-10 nm). Produced when high-energy electrons strike metal target. Two types: Continuous (Bremsstrahlung) and Characteristic X-rays. λmin = hc/eV. Used in medical imaging, crystallography, security scanning.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is radioactivity?",
+    "answer": "Radioactivity is spontaneous emission of particles/radiation from unstable atomic nuclei. Types: α-decay (⁴₂He nucleus), β-decay (electron/positron + neutrino), γ-decay (high-energy photons). Rate: N = N₀e^(-λt). Half-life: T₁/₂ = ln2/λ. Discovered by Becquerel.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is nuclear fission?",
+    "answer": "Nuclear fission: Heavy nucleus splits into lighter nuclei + neutrons + energy. Example: ²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + 3n + 200 MeV. Chain reaction possible. Used in nuclear reactors and atomic bombs. Critical mass needed for sustained reaction.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is nuclear fusion?",
+    "answer": "Nuclear fusion: Light nuclei combine to form heavier nucleus + energy. Example: ²H + ³H → ⁴He + n + 17.6 MeV. Requires extremely high temperature (~10⁷ K) to overcome Coulomb repulsion. Powers Sun and stars. Future clean energy source (ITER project).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a semiconductor?",
+    "answer": "Semiconductors have conductivity between conductors and insulators (resistivity: 10⁻⁴ to 10⁴ Ω·m). Examples: Silicon (Si), Germanium (Ge). Band gap: ~1.1 eV (Si). Types: Intrinsic (pure) and Extrinsic (doped: n-type with pentavalent, p-type with trivalent impurities).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a p-n junction diode?",
+    "answer": "A p-n junction forms when p-type and n-type semiconductors are joined. Has depletion region with potential barrier (~0.7V for Si). Forward bias: Current flows. Reverse bias: No current (rectification). Used as rectifier, LED, photodiode, solar cell.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is a transistor?",
+    "answer": "A transistor is a semiconductor device with three terminals: Emitter, Base, Collector. Types: NPN and PNP. Works as amplifier (small base current controls large collector current: Ic = βIb) and switch. Basis of all modern electronics and computers.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is electromagnetic spectrum?",
+    "answer": "EM spectrum arranges EM waves by frequency/wavelength: Radio (λ>0.1m), Microwave (0.1m-1mm), Infrared (1mm-700nm), Visible (700-400nm), Ultraviolet (400-10nm), X-rays (10-0.01nm), Gamma rays (λ<0.01nm). All travel at c=3×10⁸ m/s in vacuum.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is polarization of light?",
+    "answer": "Polarization restricts light vibrations to a single plane. Only transverse waves can be polarized. Methods: Reflection (Brewster's angle: tanθp = n), Scattering, Dichroism (Polaroid filters), Double refraction. Applications: LCD screens, 3D glasses, stress analysis.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is diffraction of light?",
+    "answer": "Diffraction is bending of light around obstacles or through slits. Single slit: Central maximum width = 2λD/a, minima at a sinθ = nλ. Double slit (Young's): Bright fringe: d sinθ = nλ, Fringe width β = λD/d. Grating: d sinθ = nλ (sharp maxima).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is interference of light?",
+    "answer": "Interference is redistribution of light intensity when two coherent waves superpose. Constructive: Path difference = nλ (bright). Destructive: Path difference = (2n+1)λ/2 (dark). Requires coherent sources. Young's double slit experiment proved wave nature of light.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is Huygens' principle?",
+    "answer": "Huygens' Principle: Every point on a wavefront acts as a source of secondary spherical wavelets. The new wavefront is the envelope of these wavelets. Explains reflection, refraction, diffraction. Could not explain polarization (corrected by Fresnel).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is relative velocity?",
+    "answer": "Relative velocity is velocity of one object with respect to another. vAB = vA - vB. For same direction: vAB = vA - vB. For opposite direction: vAB = vA + vB. Used in collision problems, river boat problems, rain-man problems.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is projectile motion?",
+    "answer": "Projectile motion is 2D motion under constant gravity. Horizontal: uniform velocity (ux = u cosθ). Vertical: uniform acceleration (uy = u sinθ - gt). Time of flight: T = 2u sinθ/g. Range: R = u²sin2θ/g. Maximum range at θ=45°. Trajectory is parabola.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is circular motion?",
+    "answer": "Uniform circular motion: Speed constant, velocity changes (direction). Centripetal acceleration: ac = v²/r = ω²r. Centripetal force: Fc = mv²/r = mω²r. Time period: T = 2π/ω = 2πr/v. Banking of roads: tanθ = v²/rg (no friction).",
+    "subject": "physics"
+  },
+  {
+    "question": "What is moment of inertia?",
+    "answer": "Moment of inertia (I) is rotational analog of mass. I = Σmiri². SI unit: kg·m². Depends on mass distribution and axis. For rod: I = ML²/12 (center), ML²/3 (end). Disc: MR²/2. Ring: MR². Solid sphere: 2MR²/5. Torque: τ = Iα.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is angular momentum?",
+    "answer": "Angular momentum: L = Iω = r × p. SI unit: kg·m²/s. Conserved when net external torque is zero (why ice skater spins faster when pulling arms in). Relation: τ = dL/dt. Gyroscope uses conservation of angular momentum.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is quantum mechanics?",
+    "answer": "Quantum mechanics describes physics at atomic scale. Key ideas: Wave-particle duality, Quantization of energy, Uncertainty principle, Probability interpretation (Born). Schrödinger equation: Hψ = Eψ. Wavefunction ψ gives probability density |ψ|². Revolutionized physics.",
+    "subject": "physics"
+  },
+  {
+    "question": "What is hybridization in chemistry?",
+    "answer": "Hybridization is mixing of atomic orbitals to form equivalent hybrid orbitals. sp (linear, 180°, BeCl₂), sp² (trigonal planar, 120°, BF₃), sp³ (tetrahedral, 109.5°, CH₄), sp³d (trigonal bipyramidal, PCl₅), sp³d² (octahedral, SF₆), dsp² (square planar, [Ni(CN)₄]²⁻).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is molecular orbital theory?",
+    "answer": "MOT describes bonding using molecular orbitals formed by linear combination of atomic orbitals (LCAO). Bonding MOs (lower energy) and Antibonding MOs (higher energy). Bond order = (Nb-Na)/2. Predicts magnetic properties. O₂ is paramagnetic (bond order 2).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is bond order?",
+    "answer": "Bond order = (Number of bonding electrons - Number of antibonding electrons)/2. Higher bond order = stronger, shorter bond. O₂: 2 (double bond), N₂: 3 (triple bond). Fractional bond orders possible in resonance (O₃: 1.5, CO₃²⁻: 1.33).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the first law of thermodynamics?",
+    "answer": "First law: ΔU = Q + W (or ΔU = Q - W, sign convention matters). Energy is conserved. Internal energy (U) is state function. Q and W are path functions. For isothermal process: ΔU = 0, Q = W. Adiabatic: Q = 0, ΔU = -W.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Hess's law?",
+    "answer": "Hess's Law: Enthalpy change of a reaction is same whether it occurs in one step or multiple steps. ΔHtotal = ΣΔHsteps. Because H is state function. Used to calculate enthalpy changes for reactions difficult to measure directly. ΔH°f values used.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is entropy in chemistry?",
+    "answer": "Entropy (S) measures randomness/disorder. ΔSuniverse = ΔSsystem + ΔSsurroundings > 0 for spontaneous process. ΔS = Qrev/T. Gases have higher entropy than liquids > solids. Entropy increases with temperature, number of particles, molecular complexity.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Gibbs free energy?",
+    "answer": "Gibbs free energy: ΔG = ΔH - TΔS. Spontaneous: ΔG < 0. Equilibrium: ΔG = 0. Non-spontaneous: ΔG > 0. ΔG° = -RT ln K. Used to predict reaction feasibility. Standard free energy of formation ΔG°f of elements is zero.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is chemical equilibrium?",
+    "answer": "Chemical equilibrium: Rate of forward reaction = Rate of reverse reaction. Concentrations remain constant. Law of mass action: Kc = [Products]/[Reactants] (with stoichiometric coefficients as exponents). Kp = Kc(RT)^Δn. Catalyst doesn't affect K, only speeds attainment.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the equilibrium constant?",
+    "answer": "Equilibrium constant (K) measures extent of reaction. K >> 1: products favored. K << 1: reactants favored. K depends only on temperature. Kc (concentration), Kp (pressure). For reaction aA+bB ⇌ cC+dD: Kc = [C]^c[D]^d/[A]^a[B]^b.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the common ion effect?",
+    "answer": "Common ion effect: Solubility of a salt decreases when a soluble salt containing a common ion is added. Due to Le Chatelier's principle. Example: Adding NaCl to saturated AgCl decreases AgCl solubility. Used in qualitative analysis and soap making.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is solubility product?",
+    "answer": "Solubility product (Ksp) is equilibrium constant for dissolution of sparingly soluble salt. For AgCl(s) ⇌ Ag⁺ + Cl⁻: Ksp = [Ag⁺][Cl⁻]. Lower Ksp = less soluble. Precipitation occurs when ionic product > Ksp. Used in qualitative analysis.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is oxidation number?",
+    "answer": "Oxidation number is charge an atom would have if electrons were completely transferred. Rules: Free element = 0, Group 1 = +1, Group 2 = +2, Oxygen usually -2, Hydrogen usually +1, Fluorine always -1. Sum in neutral compound = 0, in ion = charge.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a galvanic cell?",
+    "answer": "Galvanic (voltaic) cell converts chemical energy to electrical energy spontaneously. Components: Anode (oxidation, -), Cathode (reduction, +), Salt bridge, Electrolyte. EMF: E°cell = E°cathode - E°anode. Example: Daniell cell (Zn|Zn²⁺||Cu²⁺|Cu), E° = 1.1V.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Nernst equation?",
+    "answer": "Nernst equation relates electrode potential to concentration: E = E° - (RT/nF)lnQ = E° - (0.0591/n)logQ at 25°C. For cell: Ecell = E°cell - (0.0591/n)logQ. At equilibrium: Ecell = 0, E°cell = (0.0591/n)logK.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Faraday's law of electrolysis?",
+    "answer": "First law: Mass deposited (m) ∝ charge passed (Q). m = ZQ, Z = electrochemical equivalent. Second law: Same charge deposits masses proportional to equivalent weights. m₁/m₂ = E₁/E₂. 1 Faraday = 96500 C = charge of 1 mole electrons.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is rate of reaction?",
+    "answer": "Rate of reaction = Change in concentration/Time. Units: mol L⁻¹ s⁻¹. Rate law: r = k[A]^m[B]^n (m, n are orders). Order = m+n (can be fractional). Molecularity = number of molecules colliding (always integer). Rate constant k depends on temperature.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is order of reaction?",
+    "answer": "Order is sum of exponents in rate law. Zero order: rate = k (independent of concentration). First order: rate = k[A], t₁/₂ = 0.693/k (constant). Second order: rate = k[A]², t₁/₂ = 1/k[A]₀. Determined experimentally, not from stoichiometry.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is Arrhenius equation?",
+    "answer": "Arrhenius equation: k = Ae^(-Ea/RT). ln k = ln A - Ea/RT. Two-point form: ln(k₂/k₁) = (Ea/R)(1/T₁ - 1/T₂). Higher temperature or lower Ea increases rate. A = frequency factor. Plot of ln k vs 1/T gives slope = -Ea/R.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is adsorption?",
+    "answer": "Adsorption is accumulation of molecules on surface. Adsorbent: surface, Adsorbate: substance. Physical adsorption (physisorption): van der Waals forces, reversible, low temperature. Chemical adsorption (chemisorption): chemical bonds, irreversible, high temperature. Freundlich isotherm: x/m = kP^(1/n).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a colloid?",
+    "answer": "Colloids are heterogeneous mixtures with particle size 1-1000 nm. Dispersed phase + Dispersion medium. Types: Sol, Gel, Emulsion, Foam, Aerosol. Properties: Tyndall effect (scattering of light), Brownian movement, Electrophoresis. Milk, blood, fog are colloids.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the Tyndall effect?",
+    "answer": "Tyndall effect is scattering of light by colloidal particles making the beam visible. True solutions don't show Tyndall effect. Used to distinguish colloids from true solutions. Blue sky is due to Tyndall scattering of sunlight by dust particles.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What are transition elements?",
+    "answer": "Transition elements (d-block) have partially filled d-orbitals. General configuration: (n-1)d¹⁻¹⁰ ns¹⁻². Properties: Variable oxidation states, colored compounds (d-d transitions), paramagnetism, catalytic activity, complex formation. Examples: Fe, Cu, Mn, Cr, Ni.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is lanthanoid contraction?",
+    "answer": "Lanthanoid contraction: Steady decrease in atomic/ionic size across lanthanide series (La to Lu) due to poor shielding by 4f electrons. Consequences: 5d transition metals have similar sizes to 4d, Zr and Hf have nearly identical radii.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is coordination number?",
+    "answer": "Coordination number is number of atoms/ions immediately surrounding a central atom in a complex or crystal. In complexes: [Fe(CN)₆]⁴⁻ CN=6, [Cu(NH₃)₄]²⁺ CN=4. In crystals: NaCl CN=6:6, CsCl CN=8:8. Determines geometry.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is crystal field theory?",
+    "answer": "CFT explains bonding in complexes: Ligands create electrostatic field splitting d-orbitals. Octahedral: t₂g (lower) and eg (higher). Crystal field splitting energy Δ₀ determines properties. Strong field ligands (CN⁻, CO): low spin. Weak field (F⁻, H₂O): high spin.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is isomerism in coordination compounds?",
+    "answer": "Types: (1) Structural: Ionization, Hydrate, Linkage, Coordination isomerism. (2) Stereoisomerism: Geometrical (cis-trans, fac-mer) and Optical (non-superimposable mirror images, chiral). Example: [Pt(NH₃)₂Cl₂] has cis (anticancer) and trans isomers.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an aldehyde?",
+    "answer": "Aldehydes contain -CHO group. Suffix: -al. Examples: Formaldehyde (HCHO), Acetaldehyde (CH₃CHO), Benzaldehyde (C₆H₅CHO). Tests: Tollens test (silver mirror), Fehling's test (red ppt). Oxidation gives carboxylic acid. Reduction gives primary alcohol.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a ketone?",
+    "answer": "Ketones contain >C=O group between two carbon atoms. Suffix: -one. Examples: Acetone (CH₃COCH₃), Acetophenone. Tests: No Tollens/Fehling's (unlike aldehydes). Iodoform test (methyl ketones). Reduction gives secondary alcohol. Less reactive than aldehydes.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is an amine?",
+    "answer": "Amines are derivatives of NH₃. Primary (RNH₂), Secondary (R₂NH), Tertiary (R₃N). Basic nature due to lone pair on N. Aliphatic amines are stronger bases than NH₃. Aromatic amines (aniline) are weaker bases. Hinsberg test distinguishes 1°, 2°, 3° amines.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is a polymer?",
+    "answer": "Polymers are large molecules (macromolecules) made of repeating units (monomers). Types: Addition (polyethylene, PVC, Teflon) and Condensation (nylon, polyester, Bakelite). Natural: Proteins, cellulose, rubber. Synthetic: Plastics, fibers, elastomers.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is DNA structure?",
+    "answer": "DNA is double helix with antiparallel strands. Backbone: Sugar-phosphate. Bases: A-T (2 H-bonds), G-C (3 H-bonds). Major and minor grooves. B-DNA: Right-handed, 10 base pairs per turn, diameter 2 nm. Stores genetic information in sequence of bases.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "What is the cell cycle?",
+    "answer": "Cell cycle: Sequence of events from one division to next. Phases: G1 (growth, protein synthesis), S (DNA replication, chromosomes duplicate), G2 (preparation for division), M (mitosis/meiosis). G0: Quiescent stage (cells not dividing). Checkpoints regulate cycle.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is crossing over?",
+    "answer": "Crossing over is exchange of genetic material between homologous chromosomes during Prophase I of meiosis. Occurs at chiasmata. Creates new combination of alleles (recombination). Increases genetic variation. Frequency used for gene mapping (1% crossing over = 1 map unit).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a mutation?",
+    "answer": "Mutation is a sudden heritable change in DNA sequence. Types: Point mutation (substitution, insertion, deletion), Chromosomal (deletion, duplication, inversion, translocation). Causes: Mutagens (UV, X-rays, chemicals). Can be harmful, neutral, or beneficial (evolution).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is genetic code?",
+    "answer": "Genetic code is set of rules translating nucleotide sequence to amino acids. Triplet code (codon = 3 bases). 64 codons (61 for amino acids, 3 stop). Degenerate (multiple codons for one amino acid). Universal (across organisms). AUG = start (Methionine).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is operon model?",
+    "answer": "Operon: Group of genes regulated together. Lac operon (E. coli): Regulatory gene (i), Promoter (p), Operator (o), Structural genes (z, y, a). Inducible (lactose turns on). Tryptophan operon: Repressible. Proposed by Jacob and Monod (Nobel Prize 1965).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is DNA fingerprinting?",
+    "answer": "DNA fingerprinting identifies individuals using unique DNA patterns. Steps: DNA extraction → Restriction digestion → Gel electrophoresis → Southern blotting → Hybridization with VNTR probes → Autoradiography. Applications: Forensics, paternity testing, biodiversity studies.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is PCR?",
+    "answer": "Polymerase Chain Reaction (PCR) amplifies specific DNA sequences in vitro. Requires: DNA template, Primers, Taq polymerase, dNTPs, Buffer. Steps (cycle): Denaturation (94°C), Annealing (55°C), Extension (72°C). 30 cycles produce billions of copies. Invented by Kary Mullis.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a restriction enzyme?",
+    "answer": "Restriction enzymes (restriction endonucleases) cut DNA at specific recognition sequences (palindromic). Example: EcoRI cuts at GAATTC. Natural function: Defense against viruses in bacteria. Used in genetic engineering, cloning, DNA fingerprinting. Sticky or blunt ends.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is recombinant DNA technology?",
+    "answer": "rDNA technology combines DNA from different sources. Steps: Isolation of DNA, Cutting with restriction enzymes, Ligation into vector (plasmid), Transformation into host (E. coli), Selection/Screening. Applications: Insulin production, GM crops, gene therapy, vaccines.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is ELISA?",
+    "answer": "ELISA (Enzyme-Linked Immunosorbent Assay) detects antigens or antibodies using enzyme-linked antibodies. Types: Direct, Indirect, Sandwich, Competitive. Enzyme converts colorless substrate to colored product. Applications: HIV testing, pregnancy test, food allergen detection.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a vaccine?",
+    "answer": "Vaccines stimulate immune system to develop immunity against pathogens. Types: Live attenuated (MMR, OPV), Inactivated/Killed (IPV, rabies), Subunit (Hepatitis B), Toxoid (Tetanus), mRNA (COVID-19). Contain antigens that trigger antibody production and memory cells.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is immunity?",
+    "answer": "Immunity is body's defense against pathogens. Innate: Non-specific, present from birth (skin, mucus, phagocytes, NK cells, complement). Acquired: Specific, develops after exposure. Humoral (B cells → antibodies) and Cell-mediated (T cells). Active (natural infection/vaccine) and Passive (maternal antibodies/antiserum).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is an antibody?",
+    "answer": "Antibody (immunoglobulin) is Y-shaped protein produced by B cells/plasma cells. Structure: 2 heavy chains + 2 light chains, Variable region (antigen binding) + Constant region. Classes: IgG, IgA, IgM, IgE, IgD. Functions: Neutralization, Opsonization, Complement activation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is AIDS?",
+    "answer": "AIDS (Acquired Immunodeficiency Syndrome) caused by HIV (Human Immunodeficiency Virus). HIV attacks CD4+ T helper cells, weakening immune system. Transmission: Blood, sexual contact, mother-to-child. No cure, but ART (Antiretroviral Therapy) controls virus. Prevention: Safe sex, sterile needles.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is cancer?",
+    "answer": "Cancer is uncontrolled cell division due to genetic mutations. Oncogenes (promote cancer) and Tumor suppressor genes (inhibit cancer, e.g., p53). Types: Benign (non-spreading) and Malignant (metastatic). Causes: Carcinogens (tobacco, UV, asbestos). Treatment: Surgery, Chemotherapy, Radiation, Immunotherapy.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a stem cell?",
+    "answer": "Stem cells are undifferentiated cells capable of self-renewal and differentiation. Types: Embryonic (pluripotent, can form all cell types) and Adult/Somatic (multipotent, limited). Induced Pluripotent Stem Cells (iPSCs) reprogrammed from adult cells. Applications: Regenerative medicine, disease modeling.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is gene therapy?",
+    "answer": "Gene therapy treats diseases by introducing functional genes into cells. Types: Somatic (body cells, not inherited) and Germline (reproductive cells, inherited). Vectors: Viral (adenovirus, retrovirus) and Non-viral (liposomes). Applications: SCID, cystic fibrosis, hemophilia.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is CRISPR-Cas9?",
+    "answer": "CRISPR-Cas9 is a gene-editing tool adapted from bacterial immune system. Cas9 protein cuts DNA at specific location guided by RNA. Cell repairs cut by NHEJ (disrupts gene) or HDR (inserts new DNA). Applications: Gene knockout, correction of mutations, crop improvement. Nobel Prize 2020 (Charpentier & Doudna).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a transgenic organism?",
+    "answer": "Transgenic organism carries foreign gene (transgene) stably integrated into its genome. Examples: Bt cotton (Bacillus thuringiensis toxin gene for insect resistance), Golden rice (beta-carotene genes for Vitamin A), GM salmon (faster growth), Insulin-producing E. coli.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is human genome project?",
+    "answer": "Human Genome Project (1990-2003) sequenced entire human genome (3.2 billion base pairs). Findings: ~20,000-25,000 genes (less than expected), 99.9% DNA identical among humans, large portion is non-coding DNA. Applications: Personalized medicine, disease gene identification, evolutionary studies.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is bioinformatics?",
+    "answer": "Bioinformatics combines biology, computer science, and statistics to analyze biological data. Tools: BLAST (sequence alignment), GenBank, Protein Data Bank. Applications: Genome annotation, Drug design, Phylogenetic analysis, Protein structure prediction, Systems biology.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a food chain?",
+    "answer": "Food chain is linear sequence of organisms where each is food for the next. Trophic levels: Producers → Primary consumers (herbivores) → Secondary consumers → Tertiary consumers. Energy transfer: ~10% (Lindeman's law). Types: Grazing (starts with plants) and Detritus (starts with dead matter).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a food web?",
+    "answer": "Food web is interconnected network of food chains in an ecosystem. Shows multiple feeding relationships. More realistic than food chain. Provides ecosystem stability (if one species declines, alternatives exist). Complexity increases with biodiversity.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is ecological pyramid?",
+    "answer": "Ecological pyramids graphically represent trophic structure. Types: Pyramid of numbers (can be inverted), Biomass (inverted in aquatic), Energy (always upright, 10% transfer). Limitations: No seasonal variations, No decomposer inclusion, Simple food chains only.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is ecological succession?",
+    "answer": "Ecological succession is gradual change in species composition over time. Primary succession: Newly formed habitat (bare rock → lichen → moss → grass → shrubs → trees). Secondary succession: Disturbed habitat (faster, soil present). Climax community: Stable end stage.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biogeochemical cycle?",
+    "answer": "Biogeochemical cycles circulate nutrients through biotic and abiotic components. Carbon cycle: Photosynthesis (CO₂→organic), Respiration/Combustion (organic→CO₂). Nitrogen cycle: Fixation→Nitrification→Assimilation→Ammonification→Denitrification. Phosphorus cycle (no gaseous phase). Water cycle: Evaporation→Condensation→Precipitation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is global warming?",
+    "answer": "Global warming is long-term increase in Earth's average surface temperature due to greenhouse gases (CO₂, CH₄, N₂O, CFCs). Enhanced greenhouse effect from human activities. Effects: Sea level rise, Glacier melting, Extreme weather, Species extinction. Mitigation: Reduce emissions, Renewable energy, Afforestation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is ozone depletion?",
+    "answer": "Ozone depletion is thinning of stratospheric ozone layer (absorbs UV radiation). Caused by CFCs (chlorofluorocarbons), halons. Cl atoms catalytically destroy O₃: Cl + O₃ → ClO + O₂. Ozone hole over Antarctica. Montreal Protocol (1987) phased out CFCs. Recovery expected by 2060s.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biomagnification?",
+    "answer": "Biomagnification is increasing concentration of non-biodegradable substances (DDT, heavy metals) at successive trophic levels. Top predators most affected. Example: DDT in water (0.003 ppb) → zooplankton (0.04 ppm) → fish (0.5 ppm) → birds (25 ppm). Causes eggshell thinning.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is eutrophication?",
+    "answer": "Eutrophication is excessive nutrient enrichment (nitrates, phosphates) in water bodies causing algal bloom. Algae deplete dissolved oxygen (hypoxia) killing fish. Sources: Agricultural runoff, sewage, detergents. Cultural eutrophication accelerated by humans. Leads to dead zones.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biodiversity hotspot?",
+    "answer": "Biodiversity hotspot has high species richness and endemism (>1500 endemic plant species) with significant habitat loss (>70% original area lost). 36 global hotspots. India: Western Ghats & Sri Lanka, Indo-Burma, Eastern Himalayas, Sundaland. Cover 2.3% land, 50% plant species.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Red Data Book?",
+    "answer": "Red Data Book (IUCN Red List) catalogs threatened species. Categories: Extinct, Extinct in Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern. Examples: Bengal tiger (Endangered), One-horned rhino (Vulnerable), Pink-headed duck (Critically Endangered).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is in-situ conservation?",
+    "answer": "In-situ conservation protects species in their natural habitat. Methods: National parks (103 in India), Wildlife sanctuaries (544), Biosphere reserves (18), Tiger reserves (53). Advantages: Maintains ecosystem, genetic diversity preserved, cost-effective. Example: Jim Corbett NP, Sundarbans.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is ex-situ conservation?",
+    "answer": "Ex-situ conservation protects species outside natural habitat. Methods: Botanical gardens, Zoos, Seed banks, Gene banks, Cryopreservation, Tissue culture. Advantages: Protection from extinction, breeding programs, research. Disadvantage: Cannot replicate natural habitat fully. Example: Svalbard Global Seed Vault.",
+    "subject": "biology"
+  },
+  ,
+  {
+    "question": "What is the difference between mitosis and meiosis?",
+    "answer": "Mitosis produces 2 identical diploid cells for growth; Meiosis produces 4 genetically different haploid gametes for reproduction. Mitosis has one division; Meiosis has two. Crossing over occurs only in meiosis. Mitosis maintains chromosome number; meiosis halves it.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the fluid mosaic model of cell membrane?",
+    "answer": "Fluid Mosaic Model (Singer & Nicolson, 1972): Phospholipid bilayer with fluid consistency. Proteins float like icebergs (intrinsic/integral and extrinsic/peripheral). Cholesterol maintains fluidity. Carbohydrates form glycocalyx on outer surface. Selectively permeable.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the endomembrane system?",
+    "answer": "Endomembrane system includes ER, Golgi, lysosomes, vacuoles, and nuclear membrane. Functions in synthesis, packaging, and transport of proteins/lipids. Works together through vesicle transport. Mitochondria and chloroplasts are NOT part of endomembrane system.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is glycolysis?",
+    "answer": "Glycolysis (EMP pathway) breaks down glucose (6C) to 2 pyruvate (3C). Occurs in cytoplasm. Net gain: 2 ATP (substrate-level phosphorylation) + 2 NADH. Steps: Energy investment phase (uses 2 ATP) and Energy payoff phase (produces 4 ATP). Anaerobic process (no O₂ needed).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Krebs cycle?",
+    "answer": "Krebs cycle (TCA cycle) occurs in mitochondrial matrix. Acetyl-CoA (2C) + Oxaloacetate (4C) → Citrate (6C). Products per cycle: 3 NADH, 1 FADH₂, 1 GTP (ATP), 2 CO₂. Turns twice per glucose (2 pyruvate → 2 Acetyl-CoA). Requires O₂ indirectly.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is electron transport chain?",
+    "answer": "ETC is in inner mitochondrial membrane. NADH and FADH₂ donate electrons to complexes I-IV. Electrons flow creating proton gradient across membrane. ATP synthase uses gradient (chemiosmosis) to make ATP. O₂ is final electron acceptor → H₂O. Produces ~34 ATP per glucose.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the Calvin cycle?",
+    "answer": "Calvin cycle (C3 pathway, dark reaction) occurs in stroma of chloroplasts. Three stages: (1) Carbon fixation (RuBisCO fixes CO₂ to RuBP → 3-PGA), (2) Reduction (3-PGA → G3P using ATP & NADPH), (3) Regeneration (G3P → RuBP). 3 turns produce 1 G3P. 6 turns for 1 glucose.",
+    "subject": "biology"
+  },
+  {
+    "question": "What are C4 plants?",
+    "answer": "C4 plants (maize, sugarcane, sorghum) have Kranz anatomy. CO₂ fixed to oxaloacetate (4C) by PEP carboxylase in mesophyll cells. Transported to bundle sheath cells where CO₂ released for Calvin cycle. Photorespiration minimized. More efficient in hot, dry climates.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is photorespiration?",
+    "answer": "Photorespiration: RuBisCO fixes O₂ instead of CO₂ when CO₂ is low, producing phosphoglycolate. Wastes energy (no ATP/NADPH produced). Occurs in C3 plants under hot, dry conditions when stomata close. C4 and CAM plants have mechanisms to avoid photorespiration.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is transpiration?",
+    "answer": "Transpiration is loss of water vapor from plant aerial parts, mainly through stomata. Creates transpirational pull (cohesion-tension theory) for water movement in xylem. Factors: Temperature↑, light↑, wind↑, humidity↓ increase transpiration. Regulated by guard cells.",
+    "subject": "biology"
+  },
+  {
+    "question": "What are plant hormones?",
+    "answer": "Phytohormones: Auxins (apical dominance, cell elongation - IAA), Gibberellins (stem elongation, seed germination), Cytokinins (cell division, delay senescence), Abscisic acid/ABA (stress hormone, stomatal closure, dormancy), Ethylene (fruit ripening, senescence, abscission).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is photoperiodism?",
+    "answer": "Photoperiodism is plant response to day/night length. Long-day plants (flower when day > critical length, e.g., spinach, wheat). Short-day plants (flower when day < critical length, e.g., rice, soybean). Day-neutral plants (no photoperiod requirement, e.g., tomato). Phytochrome pigment detects light.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is vernalization?",
+    "answer": "Vernalization is promotion of flowering by cold treatment. Required by biennial plants (sugarbeet, cabbage) and winter cereals (wheat). Cold period converts winter variety to spring variety. Mediated by hormone vernalin. Allows plants to flower in spring after winter.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the human digestive system?",
+    "answer": "Alimentary canal (~9m): Mouth (salivary amylase) → Esophagus (peristalsis) → Stomach (HCl pH~2, pepsin→proteins, mucus) → Small intestine (duodenum receives bile & pancreatic juice; jejunum & ileum absorb via villi/microvilli) → Large intestine (water absorption) → Rectum → Anus.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the role of liver in digestion?",
+    "answer": "Liver produces bile (stored in gallbladder) for emulsification of fats. Also: Detoxification, Glycogen storage, Plasma protein synthesis (albumin, clotting factors), Deamination of amino acids, Cholesterol metabolism. Largest internal organ (~1.5 kg). Kupffer cells are liver macrophages.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the nephron structure?",
+    "answer": "Nephron is functional unit of kidney (~1 million per kidney). Parts: Bowman's capsule (glomerular filtration), Proximal convoluted tubule (reabsorption of glucose, amino acids, Na⁺), Loop of Henle (concentration of urine, countercurrent mechanism), Distal convoluted tubule (secretion), Collecting duct (ADH acts).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is urine formation?",
+    "answer": "Three processes: (1) Glomerular filtration (180 L/day filtrate, GFR~125 mL/min). (2) Tubular reabsorption (99% water, all glucose, amino acids reabsorbed). (3) Tubular secretion (H⁺, K⁺, drugs, toxins actively secreted). Final urine: ~1.5 L/day. Countercurrent multiplier system concentrates urine.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the countercurrent mechanism?",
+    "answer": "Countercurrent multiplier (Loop of Henle) creates osmotic gradient in kidney medulla (300→1200 mOsm/L). Countercurrent exchanger (vasa recta) maintains gradient. Allows production of concentrated urine (up to 1200 mOsm/L). Controlled by ADH (antidiuretic hormone/vasopressin).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the conduction system of heart?",
+    "answer": "SA node (pacemaker, 72/min) → AV node (delay 0.1s) → Bundle of His → Right and Left bundle branches → Purkinje fibers. Autorhythmicity: Heart beats without external stimulation. ECG waves: P (atrial depolarization), QRS (ventricular depolarization), T (ventricular repolarization).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is cardiac cycle?",
+    "answer": "Cardiac cycle (0.8s at 75 bpm): (1) Atrial systole (0.1s) - atria contract, AV valves open. (2) Ventricular systole (0.3s) - ventricles contract, AV close (lub), semilunar open. (3) Joint diastole (0.4s) - all chambers relaxed, semilunar close (dub). Stroke volume ~70 mL. Cardiac output ~5 L/min.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is blood pressure?",
+    "answer": "Blood pressure is force of blood against artery walls. Normal: 120/80 mmHg (systolic/diastolic). Hypertension: >140/90. Hypotension: <90/60. Measured by sphygmomanometer. Regulated by: Baroreceptors, Renin-angiotensin-aldosterone system (RAAS), ADH, ANF (atrial natriuretic factor).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the structure of hemoglobin?",
+    "answer": "Hemoglobin (Hb) is a tetrameric protein (2α + 2β chains). Each chain has a heme group with Fe²⁺ binding one O₂. One Hb binds 4 O₂ molecules. Cooperative binding (sigmoid curve). Bohr effect: CO₂↑/pH↓ decreases O₂ affinity. Fetal hemoglobin (HbF, 2α+2γ) has higher O₂ affinity.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the oxygen-hemoglobin dissociation curve?",
+    "answer": "Sigmoid curve due to cooperative binding. P₅₀: PO₂ at 50% saturation (~27 mmHg). Right shift (Bohr effect): CO₂↑, pH↓, temperature↑, 2,3-BPG↑ → O₂ released more readily (tissues). Left shift: CO₂↓, pH↑, temperature↓, CO → O₂ held tighter (lungs affected by CO poisoning).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the synapse?",
+    "answer": "Synapse is junction between two neurons. Types: Electrical (gap junctions, fast, bidirectional) and Chemical (neurotransmitters, slow, unidirectional). Structure: Presynaptic terminal (vesicles with neurotransmitter), Synaptic cleft (~20 nm), Postsynaptic membrane (receptors). Neurotransmitters: Acetylcholine, GABA, Dopamine, Serotonin.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is action potential?",
+    "answer": "Action potential is rapid change in membrane potential (+30 to -70 mV). Phases: (1) Resting (-70mV, Na⁺/K⁺ pump), (2) Depolarization (Na⁺ channels open, Na⁺ influx), (3) Repolarization (K⁺ channels open, K⁺ efflux), (4) Hyperpolarization. All-or-none principle. Propagates along axon.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the structure of human brain?",
+    "answer": "Forebrain: Cerebrum (cortex, lobes: frontal, parietal, temporal, occipital), Thalamus (relay center), Hypothalamus (homeostasis, hormones). Midbrain: Tectum, Tegmentum. Hindbrain: Cerebellum (coordination), Pons (sleep), Medulla oblongata (vital centers: breathing, heart rate). Brain protected by meninges and CSF.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the endocrine system?",
+    "answer": "Endocrine glands: Pituitary (master gland: GH, TSH, ACTH, FSH, LH, ADH, Oxytocin), Thyroid (T3, T4, Calcitonin), Parathyroid (PTH, raises Ca²⁺), Adrenal (Cortex: Cortisol, Aldosterone; Medulla: Adrenaline, Noradrenaline), Pancreas (Insulin↓glucose, Glucagon↑glucose), Testes (Testosterone), Ovaries (Estrogen, Progesterone).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the menstrual cycle?",
+    "answer": "Menstrual cycle (~28 days): (1) Menstrual phase (1-5 days, endometrium shed). (2) Follicular phase (6-13 days, FSH→follicle development, estrogen↑). (3) Ovulation (day 14, LH surge). (4) Luteal phase (15-28 days, corpus luteum secretes progesterone). If no fertilization, corpus luteum degenerates → menstruation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is fertilization?",
+    "answer": "Fertilization is fusion of sperm (n) and egg/ovum (n) forming zygote (2n). Occurs in ampulla of fallopian tube. Steps: Capacitation → Acrosomal reaction (enzymes digest zona pellucida) → Fusion of membranes → Cortical reaction (blocks polyspermy) → Karyogamy (nuclei fuse).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is parturition?",
+    "answer": "Parturition (childbirth) involves three stages: (1) Dilation stage (cervix dilates, membrane ruptures), (2) Expulsion stage (baby delivered by strong contractions, head first), (3) Placental stage (placenta/afterbirth expelled). Fetal ejection reflex triggers oxytocin release. Colostrum: First milk rich in antibodies.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is contraception?",
+    "answer": "Contraceptive methods: (1) Natural (rhythm, withdrawal), (2) Barrier (condom, diaphragm, cervical cap), (3) Hormonal (oral pills, injectables, implants, emergency pill), (4) IUDs (Copper-T, hormonal IUD), (5) Surgical (vasectomy♂, tubectomy♀). Condoms also prevent STDs. Oral pills prevent ovulation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What are sexually transmitted diseases?",
+    "answer": "STDs: Bacterial (Gonorrhea-Neisseria, Syphilis-Treponema, Chlamydia), Viral (HIV/AIDS, Herpes, HPV-cervical cancer, Hepatitis B), Protozoan (Trichomoniasis), Fungal (Candidiasis). Symptoms: Sores, discharge, itching, pain. Prevention: Safe sex practices, vaccination (HPV, HBV). Treatment: Antibiotics for bacterial; antivirals for viral (no cure).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Mendelian disorder?",
+    "answer": "Mendelian (monogenic) disorders follow Mendel's laws. Types: Autosomal dominant (Huntington's disease, polydactyly), Autosomal recessive (Sickle cell anemia, Cystic fibrosis, Phenylketonuria), X-linked recessive (Hemophilia, Color blindness, Duchenne muscular dystrophy), X-linked dominant (Vitamin D-resistant rickets).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is sickle cell anemia?",
+    "answer": "Sickle cell anemia: Autosomal recessive disorder. Point mutation in β-globin gene (GAG→GUG, Glu→Val at 6th position) producing HbS. RBCs sickle under low O₂ tension. Symptoms: Anemia, pain crises, organ damage. Heterozygotes (HbA/HbS) resistant to malaria (heterozygote advantage). Diagnosed by electrophoresis.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Down syndrome?",
+    "answer": "Down syndrome (Trisomy 21): Chromosomal disorder (47,XX+21 or 47,XY+21). Most common chromosomal aneuploidy. Features: Intellectual disability, flat facial profile, epicanthal folds, single palmar crease (simian crease), congenital heart defects. Risk increases with maternal age (>35 years).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Klinefelter syndrome?",
+    "answer": "Klinefelter syndrome (47,XXY): Male with extra X chromosome. Features: Tall stature, gynecomastia, reduced facial/body hair, small testes, infertility (azoospermia), learning difficulties. Lacks Barr body (or minimal). Hormone therapy (testosterone) helps. Most common sex chromosome aneuploidy.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Turner syndrome?",
+    "answer": "Turner syndrome (45,XO): Female with only one X chromosome. Features: Short stature, webbed neck, broad chest with widely spaced nipples, streak gonads (infertility), primary amenorrhea. No Barr body. Intelligence usually normal. Growth hormone and estrogen therapy help. Only viable monosomy in humans.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is pedigree analysis?",
+    "answer": "Pedigree is family tree showing inheritance pattern of a trait. Symbols: Square=male, Circle=female, Filled=affected, Crossed=deceased. Types: Autosomal dominant (vertical transmission, every generation), Autosomal recessive (horizontal, skips generations), X-linked recessive (males affected, female carriers). Proband is first identified patient.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Hardy-Weinberg principle?",
+    "answer": "Hardy-Weinberg principle: In a large, randomly mating population without mutation, migration, or selection, allele frequencies remain constant across generations. p² + 2pq + q² = 1, where p+q=1. Real populations rarely meet conditions. Used to calculate carrier frequencies (e.g., cystic fibrosis carrier: 2pq).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is convergent evolution?",
+    "answer": "Convergent evolution: Unrelated species evolve similar features due to similar environmental pressures. Leads to analogous structures (different origin, same function). Examples: Wings of birds, bats, insects; Streamlined bodies of shark, dolphin, ichthyosaur; Cactus and Euphorbia (spines). Not evidence of common ancestry.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is divergent evolution?",
+    "answer": "Divergent evolution: Related species evolve different features from common ancestor. Leads to homologous structures (same origin, different function). Examples: Vertebrate forelimbs (human arm, whale flipper, bat wing, horse leg); Darwin's finches (different beak shapes). Evidence for adaptive radiation.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is adaptive radiation?",
+    "answer": "Adaptive radiation: Rapid diversification of a single ancestral species into many species filling different ecological niches. Examples: Darwin's finches (14 species on Galapagos Islands, beaks adapted to food), Marsupials in Australia (kangaroo, koala, Tasmanian wolf), Cichlid fishes in African rift lakes.",
+    "subject": "biology"
+  },
+  {
+    "question": "What are fossils?",
+    "answer": "Fossils are preserved remains or traces of ancient organisms. Types: Body fossils (bones, shells, teeth), Trace fossils (footprints, burrows, coprolites), Mold and Cast, Petrified, Amber-preserved, Frozen (mammoths). Found in sedimentary rocks. Used for studying evolution, dating rocks, reconstructing paleoenvironments.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is speciation?",
+    "answer": "Speciation is formation of new species from existing ones. Types: Allopatric (geographic barrier), Sympatric (reproductive isolation within same area), Parapatric (adjacent populations, partial barrier), Peripatric (small isolated population). Reproductive isolation mechanisms: Prezygotic (habitat, temporal, behavioral) and Postzygotic (hybrid inviability, sterility).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the origin of life?",
+    "answer": "Oparin-Haldane hypothesis: Life originated from inorganic molecules in primitive reducing atmosphere (CH₄, NH₃, H₂O, H₂). Miller-Urey experiment (1953) produced amino acids from simulated primitive atmosphere by electric discharge. First life forms: Prokaryotes (~3.5 billion years ago, stromatolites). RNA world hypothesis: RNA first genetic material.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biotechnology?",
+    "answer": "Biotechnology uses living organisms or their products for human benefit. Ancient: Yogurt, bread, cheese making. Modern: Genetic engineering, PCR, gene therapy. Tools: Restriction enzymes, Ligases, Vectors (plasmids, BACs), Host organisms (E. coli, yeast). Applications: Medicine (insulin), Agriculture (Bt cotton), Industry (enzymes).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a plasmid?",
+    "answer": "Plasmid: Small circular extrachromosomal DNA in bacteria. Self-replicating. Carries antibiotic resistance genes. pBR322: First artificial cloning vector with ampicillin and tetracycline resistance genes, multiple cloning sites. Used as vector in genetic engineering (can carry foreign DNA up to 10 kb). pUC series has lacZ for blue-white screening.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is gel electrophoresis?",
+    "answer": "Gel electrophoresis separates DNA fragments by size. Agarose gel (0.8-2%) for DNA. DNA (negative) moves toward anode (+). Smaller fragments move faster. Separated bands stained with ethidium bromide and viewed under UV. Used in DNA fingerprinting, restriction mapping, PCR product analysis. SDS-PAGE used for proteins.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is blotting technique?",
+    "answer": "Blotting transfers molecules to membrane for detection. Southern blotting: DNA detection using labeled DNA probes. Northern blotting: RNA detection. Western blotting: Protein detection using antibodies. Steps: Gel electrophoresis → Transfer to membrane → Hybridization with probe/antibody → Detection (autoradiography/chemiluminescence).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is Bt cotton?",
+    "answer": "Bt cotton: Transgenic cotton expressing Cry protein genes from Bacillus thuringiensis. Cry proteins (crystal proteins) are insecticidal to bollworms (Lepidoptera) but safe for humans. Active in alkaline insect gut (not human stomach). Reduces pesticide use. Approved in India (2002). Brinjal, maize also genetically modified with Bt.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is golden rice?",
+    "answer": "Golden rice: Genetically modified rice producing beta-carotene (provitamin A) in endosperm. Created by adding phytoene synthase (from daffodil) and phytoene desaturase (from bacteria) genes. Yellow color due to beta-carotene. Addresses Vitamin A deficiency (prevents blindness). GR2E variety (2018): Approved in several countries.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is insulin production by rDNA technology?",
+    "answer": "Recombinant human insulin (Humulin) produced by inserting human insulin gene into E. coli. Earlier insulin from cattle/pig pancreas (allergic reactions). Two chains (A and B) produced separately and combined chemically. Proinsulin (with C-peptide) also produced. First FDA-approved recombinant drug (1982, Genentech).",
+    "subject": "biology"
+  },
+  {
+    "question": "What are monoclonal antibodies?",
+    "answer": "Monoclonal antibodies (mAbs) are identical antibodies from single B cell clone. Produced by hybridoma technology (Köhler & Milstein, 1975, Nobel Prize 1984): Fusion of B cell (produces antibody) with myeloma cell (immortal). Applications: Cancer therapy (trastuzumab/Herceptin), Autoimmune diseases (infliximab/Remicade), Diagnostics (pregnancy test).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is gene cloning?",
+    "answer": "Gene cloning produces multiple copies of a gene. Steps: (1) Isolation of gene of interest (restriction digestion, PCR), (2) Insertion into vector (ligation), (3) Transformation into host (E. coli), (4) Selection of recombinants (antibiotic resistance, blue-white screening), (5) Amplification (bacterial culture). Creates recombinant DNA molecules.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a genomic library?",
+    "answer": "Genomic library contains entire genome of organism fragmented and cloned into vectors. Uses BAC, YAC, or cosmid vectors (carry large inserts). Contains both coding (exons) and non-coding (introns, regulatory) sequences. Screened using labeled probes. cDNA library (complementary DNA) contains only expressed genes (no introns).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is the lac operon?",
+    "answer": "Lac operon (E. coli) regulates lactose metabolism. Structure: Promoter (P), Operator (O), Structural genes: lacZ (β-galactosidase splits lactose), lacY (permease transports lactose), lacA (transacetylase). Inducer: Allolactose (from lactose) binds repressor→transcription ON. Catabolite repression: Glucose present→low cAMP→CAP inactive→transcription OFF.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is RNA interference?",
+    "answer": "RNAi (RNA interference): Post-transcriptional gene silencing by small RNA molecules. siRNA (small interfering RNA) and miRNA (microRNA) guide RISC (RNA-induced silencing complex) to complementary mRNA → mRNA degradation or translation inhibition. Nobel Prize 2006 (Fire & Mello). Applications: Gene function studies, therapeutics (cancer, viral infections).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is bioremediation?",
+    "answer": "Bioremediation uses microorganisms to degrade environmental pollutants. Types: In-situ (on site) and Ex-situ (off site). Examples: Pseudomonas putida (oil spills), Deinococcus radiodurans (radioactive waste), Anaerobic bacteria (chlorinated solvents). Phytoremediation uses plants (water hyacinth absorbs heavy metals). Cheap, eco-friendly, but slow.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is a biosensor?",
+    "answer": "Biosensor combines biological component (enzyme, antibody, DNA, cell) with electronic transducer to detect analytes. Components: Bioreceptor (recognizes analyte) + Transducer (converts signal to electrical) + Detector. Applications: Glucose monitoring (diabetes), Pregnancy test (hCG), Environmental monitoring (BOD sensor), Food safety (pathogen detection).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is bioethics?",
+    "answer": "Bioethics addresses ethical issues in biology/medicine. Principles: Autonomy (patient's right), Beneficence (do good), Non-maleficence (do no harm), Justice (fair treatment). Issues: Genetic modification, Cloning, Stem cell research, Gene therapy, Animal testing, Euthanasia, Assisted reproduction, Genetic privacy. UNESCO Universal Declaration on Bioethics (2005).",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biopiracy?",
+    "answer": "Biopiracy is unauthorized commercial use of biological resources or traditional knowledge without compensation to indigenous communities. Examples: Neem patent (Indian traditional use of neem oil), Turmeric wound-healing patent, Basmati rice patent. CBD (Convention on Biological Diversity) and Nagoya Protocol ensure benefit sharing. India's Traditional Knowledge Digital Library (TKDL) prevents biopiracy.",
+    "subject": "biology"
+  },
+  {
+    "question": "What is biopatent?",
+    "answer": "Biopatent protects inventions related to biological materials/processes. Requirements: Novelty, Inventive step (non-obvious), Industrial application. Patentable: Genetically modified organisms, Isolated genes (controversial), Biotechnological processes, Vaccines. Not patentable: Natural substances without modification, Methods of treatment (in many countries). TRIPS agreement governs international patent law.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is not a property of electromagnetic waves?",
+    "answer": "They require a medium to propagate. EM waves do NOT require a medium; they can travel through vacuum. Other properties: They are transverse, travel at c=3×10⁸ m/s, carry energy and momentum, show reflection/refraction/diffraction/interference/polarization.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The half-life of a radioactive substance is 30 minutes. The time taken for 7/8th of the original mass to disintegrate is?",
+    "answer": "After n half-lives, remaining fraction = (1/2)ⁿ. For 7/8th disintegrated, 1/8th remains. (1/2)ⁿ = 1/8, n = 3. Time = 3 × 30 = 90 minutes.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A body of mass m is moving in a circle of radius r with constant speed v. The work done by centripetal force in half revolution is?",
+    "answer": "Zero. Centripetal force is always perpendicular to displacement (directed toward center, displacement is tangential). W = F·s·cos90° = 0. Centripetal force does no work.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Two bodies of masses m and 4m are placed at distance r. The gravitational potential at a point on the line joining them where gravitational field is zero is?",
+    "answer": "Field zero at distance x from m: Gm/x² = G(4m)/(r-x)², x = r/3. Potential V = -Gm/x - G(4m)/(r-x) = -Gm/(r/3) - 4Gm/(2r/3) = -3Gm/r - 6Gm/r = -9Gm/r.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A parallel plate capacitor has capacitance C. If the distance between plates is halved and a dielectric of K=4 is introduced, new capacitance is?",
+    "answer": "C = ε₀A/d. New C' = Kε₀A/(d/2) = 4ε₀A/(d/2) = 8ε₀A/d = 8C. Capacitance becomes 8 times.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: In Young's double slit experiment, the fringe width is β. If the distance between slits is doubled and screen distance is halved, new fringe width is?",
+    "answer": "β = λD/d. New β' = λ(D/2)/(2d) = λD/4d = β/4. Fringe width becomes one-fourth.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The de Broglie wavelength of an electron accelerated through a potential difference of 100V is?",
+    "answer": "λ = h/√(2meV) = 12.27/√V Å = 12.27/√100 = 12.27/10 = 1.227 Å ≈ 0.122 nm. Electron wavelength decreases with increasing voltage.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A convex lens of focal length 20cm is placed in contact with a concave lens of focal length 10cm. The equivalent focal length is?",
+    "answer": "1/F = 1/f₁ + 1/f₂ = 1/20 + (-1/10) = 1/20 - 2/20 = -1/20. F = -20 cm. The combination acts as a concave lens of focal length 20cm.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The threshold frequency for a metal is ν₀. When light of frequency 2ν₀ is incident, the photoelectrons emitted have maximum kinetic energy?",
+    "answer": "KEₘₐₓ = hν - hν₀ = h(2ν₀) - hν₀ = hν₀. Also equals stopping potential energy: eV₀ = hν₀. So V₀ = hν₀/e.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A Carnot engine working between 300K and 600K has work output of 800J per cycle. The amount of heat rejected to the sink per cycle is?",
+    "answer": "Efficiency η = 1 - T₂/T₁ = 1 - 300/600 = 0.5 (50%). η = W/Q₁, so Q₁ = 800/0.5 = 1600J. Heat rejected Q₂ = Q₁ - W = 1600 - 800 = 800J.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A simple pendulum has time period T. If the point of suspension moves vertically upward with acceleration a, new time period is?",
+    "answer": "T = 2π√(L/g). Effective g' = g + a (upward acceleration adds to g). T' = 2π√(L/(g+a)) = T√(g/(g+a)). Time period decreases.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The equation of a wave is y = 5sin(π/2)(100t - x) where x and y are in meters and t in seconds. The wave velocity is?",
+    "answer": "Compare with y = A sin(ωt - kx): ω = 50π, k = π/2. v = ω/k = 50π/(π/2) = 100 m/s. Direction: Positive x-axis (minus sign between t and x terms).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A ball is thrown vertically upward with speed u. The distance covered in the last second of its ascent is?",
+    "answer": "Time of ascent: t = u/g. In the last second (t to t-1), s = u - (g/2)(2t-1). Since v at t is 0, u = gt. s = g/2 = 4.9m (half of g). Actually s = u(1) - (1/2)g(1)² = u - g/2. Since u=gt and this is instant between (t-1) and t, distance = g/2 ≈ 5m.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A transformer has 1000 turns in primary and 50 turns in secondary. Primary is connected to 220V AC. Secondary voltage is?",
+    "answer": "Vs/Vp = Ns/Np, Vs = 220 × 50/1000 = 11V. This is a step-down transformer. Secondary current will be more (Is/Ip = Np/Ns = 20).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The binding energy per nucleon is maximum for?",
+    "answer": "Iron (⁵⁶Fe). Binding energy per nucleon peaks around mass number 56 (8.8 MeV/nucleon). Lighter nuclei release energy by fusion; heavier nuclei release energy by fission. Iron is most stable nucleus.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A charged particle moves through a magnetic field perpendicular to its direction. Which of its properties changes?",
+    "answer": "Velocity (direction changes, speed remains constant) and momentum (direction changes). Kinetic energy remains constant (magnetic force does no work as F ⊥ v). The particle moves in a circular path: r = mv/qB.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Two resistors R and 2R are connected in series. The ratio of heat produced in them when connected to a source is?",
+    "answer": "In series, current (I) is same. H = I²Rt. H₁/H₂ = R₁/R₂ = R/2R = 1/2. More heat is produced in larger resistor in series connection. In parallel, voltage same: H₁/H₂ = R₂/R₁ = 2/1.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The angle of minimum deviation for a prism is equal to its prism angle A. The refractive index of prism material is?",
+    "answer": "δm = A. n = sin((A+δm)/2)/sin(A/2) = sin((A+A)/2)/sin(A/2) = sinA/sin(A/2) = 2sin(A/2)cos(A/2)/sin(A/2) = 2cos(A/2). If A=60°, n = 2cos30° = 2(√3/2) = √3 ≈ 1.73.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A p-n junction diode is connected in forward bias. The width of depletion layer?",
+    "answer": "Decreases. In forward bias, positive terminal of battery repels holes in p-side and negative repels electrons in n-side toward junction. This reduces depletion region width and potential barrier, allowing current flow.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The dimensional formula of Planck's constant is?",
+    "answer": "[ML²T⁻¹]. E = hν, h = E/ν. Energy [ML²T⁻²], Frequency [T⁻¹]. h = [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹]. Same as angular momentum (L = mvr = [M][LT⁻¹][L] = [ML²T⁻¹]).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Which of the following has maximum number of unpaired electrons?",
+    "answer": "Fe²⁺ ([Ar]3d⁶) has 4 unpaired electrons (high spin). Mn²⁺ (3d⁵) has 5 unpaired. Cr³⁺ (3d³) has 3. Ti³⁺ (3d¹) has 1. Mn²⁺ has maximum (5 unpaired electrons, half-filled d-subshell is stable).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The correct order of electronegativity is?",
+    "answer": "F > O > N > Cl > Br > C > H. Fluorine (4.0) > Oxygen (3.5) > Nitrogen (3.0) > Chlorine (3.0) > Bromine (2.8) > Carbon (2.5) > Hydrogen (2.1). Electronegativity increases across period, decreases down group.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is paramagnetic?",
+    "answer": "O₂ is paramagnetic (2 unpaired electrons in π*2p orbitals, bond order 2). N₂ diamagnetic (all paired), F₂ diamagnetic, CO diamagnetic (isoelectronic with N₂). B₂ is also paramagnetic (2 unpaired, bond order 1).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The hybridization of carbon in CO₂ is?",
+    "answer": "sp (linear, 180°). Carbon forms two double bonds with oxygen: O=C=O. Two sigma bonds require 2 hybrid orbitals → sp hybridization. Two p orbitals form two π bonds. CO₃²⁻ is sp², CH₄ is sp³.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: For the reaction N₂ + 3H₂ ⇌ 2NH₃, the unit of Kp is?",
+    "answer": "Kp = (PNH₃)²/(PN₂)(PH₂)³. Units: (atm)²/(atm)(atm)³ = atm⁻². If Δn = 2-4 = -2, Kp = Kc(RT)^(-2). When Δn ≠ 0, Kp has units of (atm)^Δn.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The pH of 0.001M HCl solution is?",
+    "answer": "HCl is strong acid, completely dissociates. [H⁺] = 0.001M = 10⁻³ M. pH = -log[H⁺] = -log(10⁻³) = 3. For 0.001M NaOH: pOH=3, pH=11.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a redox reaction?",
+    "answer": "Zn + CuSO₄ → ZnSO₄ + Cu. Zn→Zn²⁺+2e⁻ (oxidation, O.N. 0→+2). Cu²⁺+2e⁻→Cu (reduction, O.N. +2→0). Neutralization (NaOH+HCl), precipitation (AgNO₃+NaCl) are not redox (no oxidation number change).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The IUPAC name of CH₃-CO-CH₂-CH₃ is?",
+    "answer": "Butan-2-one (or Butanone). Four carbon chain with ketone group at position 2. Common name: Ethyl methyl ketone. Suffix '-one' for ketones, '-al' for aldehydes.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following has the highest boiling point?",
+    "answer": "Ethanol (C₂H₅OH) > Propanone (CH₃COCH₃) > Ethoxyethane (C₂H₅OC₂H₅) > Propane (C₃H₈). Ethanol has hydrogen bonding (strongest IMF), ketone has dipole-dipole, ether has weaker dipole, alkane only London forces.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The product formed when ethanol is heated with conc. H₂SO₄ at 170°C is?",
+    "answer": "Ethene (C₂H₄). CH₃CH₂OH → CH₂=CH₂ + H₂O (dehydration, elimination). At 140°C, diethyl ether (C₂H₅OC₂H₅) forms. Conc. H₂SO₄ acts as dehydrating agent and catalyst.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Lucas test is used to distinguish between?",
+    "answer": "Primary, secondary, and tertiary alcohols. Lucas reagent: ZnCl₂ + conc. HCl. 3° alcohol: Immediate turbidity. 2° alcohol: Turbidity after 5-10 min. 1° alcohol: No turbidity at room temperature. Based on rate of formation of alkyl chloride.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following does not give Fehling's test?",
+    "answer": "Ketones (like acetone CH₃COCH₃) do not give Fehling's test. Aldehydes reduce Cu²⁺ (blue) to Cu₂O (red precipitate). Aromatic aldehydes (benzaldehyde) also do not give Fehling's test but give Tollens test.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The type of isomerism exhibited by [Pt(NH₃)₂Cl₂] is?",
+    "answer": "Geometrical isomerism (cis-trans). Cis isomer (cisplatin) is square planar with adjacent identical ligands; used as anticancer drug. Trans isomer has opposite identical ligands. Square planar complexes (CN=4, dsp²) show cis-trans isomerism.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an example of thermoplastic?",
+    "answer": "Polyethylene (polythene), PVC, polystyrene, nylon are thermoplastics (soften on heating, can be remolded). Bakelite is thermosetting (hardens permanently on heating, cannot be reshaped). Thermoplastics have linear/cross-linked structure.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The number of sigma and pi bonds in but-1-ene-3-yne (CH₂=CH-C≡CH) is?",
+    "answer": "Sigma (σ) bonds: 7 (C-H: 3, C-C: 3 single equivalent, C=C contains 1σ, C≡C contains 1σ). Pi (π) bonds: 3 (C=C has 1π, C≡C has 2π). Total: 10 bonds. Each double bond = 1σ+1π, triple bond = 1σ+2π.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The oxidation number of Cr in K₂Cr₂O₇ is?",
+    "answer": "+6. K: +1 (×2=+2), O: -2 (×7=-14). Sum = 0. 2(+1) + 2(x) + 7(-2) = 0, x = +6. Cr in CrO₄²⁻ is also +6. Dichromate is orange; chromate (CrO₄²⁻) is yellow.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is not a colligative property?",
+    "answer": "Optical activity is not a colligative property. Colligative properties depend on number of solute particles: Relative lowering of vapor pressure, Elevation in boiling point (ΔTb = Kb·m), Depression in freezing point (ΔTf = Kf·m), Osmotic pressure (π = CRT).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The compound that will react most readily with NaOH to form methanol is?",
+    "answer": "CH₃I (methyl iodide) undergoes SN2 hydrolysis: CH₃I + NaOH → CH₃OH + NaI. Reactivity order: RI > RBr > RCl > RF (due to bond strength). SN2 rate: 1° > 2° > 3° (steric hindrance). Iodide is best leaving group.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: In the reaction 2FeCl₃ + H₂S → 2FeCl₂ + 2HCl + S, the reducing agent is?",
+    "answer": "H₂S is reducing agent (gets oxidized: S²⁻ → S⁰ + 2e⁻). FeCl₃ is oxidizing agent (Fe³⁺ → Fe²⁺ + e⁻). Reducing agent itself gets oxidized. Oxidation number of S in H₂S: -2, in S: 0.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The structure of XeF₆ according to VSEPR theory is?",
+    "answer": "Distorted octahedral (pentagonal pyramidal). Central Xe: 8 valence e⁻ + 6F = 14e⁻ (7 pairs). 6 bond pairs + 1 lone pair. Geometry: Pentagonal bipyramidal with one lone pair → distorted octahedral. XeF₂ (linear), XeF₄ (square planar).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is the correct sequence of cell cycle?",
+    "answer": "G1 → S → G2 → M. G1 (cell growth, protein synthesis), S (DNA replication), G2 (preparation for mitosis), M (mitosis: prophase→metaphase→anaphase→telophase). Interphase = G1 + S + G2 (~95% of cycle). G0 is quiescent stage.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: In meiosis, crossing over occurs in which stage?",
+    "answer": "Pachytene stage of Prophase I. Prophase I stages: Leptotene (condensation), Zygotene (synapsis, bivalents form), Pachytene (crossing over at chiasmata), Diplotene (desynapsis, chiasmata visible), Diakinesis (terminalization of chiasmata). Recombination increases genetic diversity.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is not a stop codon?",
+    "answer": "UGA, UAA, UAG are stop codons. AUG is start codon (codes for Methionine). UGG codes for Tryptophan. Mitochondria use slightly different genetic code (UGA→Trp). Stop codons do not code for any amino acid.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The enzyme that joins Okazaki fragments is?",
+    "answer": "DNA ligase. On lagging strand, DNA is synthesized discontinuously as Okazaki fragments (100-200 nucleotides in eukaryotes). DNA ligase seals the nicks between fragments. DNA polymerase I removes RNA primers (exonuclease activity) and fills gaps.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a pentose sugar?",
+    "answer": "Ribose and Deoxyribose are pentose (5-carbon) sugars. Ribose in RNA (has -OH at 2'), Deoxyribose in DNA (has -H at 2'). Glucose, fructose, galactose are hexose (6-carbon) sugars. Pentoses are components of nucleic acids and coenzymes (NAD, FAD, ATP).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The number of ATP produced from one glucose molecule in aerobic respiration is?",
+    "answer": "38 ATP (theoretical), 36 ATP (actual). Glycolysis: 2 ATP + 2 NADH. Pyruvate oxidation: 2 NADH. Krebs cycle: 2 ATP/GTP + 6 NADH + 2 FADH₂. ETC: NADH→3 ATP, FADH₂→2 ATP. Total: 4 + 34 = 38. Shuttle system uses 2 less (36).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which hormone is responsible for apical dominance?",
+    "answer": "Auxin (IAA - Indole-3-acetic acid). Synthesized in shoot apex, promotes apical bud growth while inhibiting lateral buds. Removal of shoot apex (decapitation) releases lateral buds from inhibition. Cytokinins counteract apical dominance, promote lateral bud growth.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The oxygen evolved during photosynthesis comes from?",
+    "answer": "Water (H₂O), not CO₂. Photolysis of water: 2H₂O → 4H⁺ + 4e⁻ + O₂. This occurs in photosystem II (PSII) during light reaction. Proved by Ruben & Kamen using ¹⁸O isotope. CO₂ is reduced to carbohydrate; O₂ comes from water oxidation.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Kranz anatomy is characteristic of?",
+    "answer": "C4 plants (maize, sugarcane, sorghum, Amaranthus). Features: Bundle sheath cells around vascular bundles with large chloroplasts (site of Calvin cycle), Mesophyll cells with small chloroplasts (fix CO₂ via PEP carboxylase). Dimorphic chloroplasts. PEP carboxylase has higher CO₂ affinity, no photorespiration.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a nitrogen-fixing bacterium?",
+    "answer": "Rhizobium leguminosarum (symbiotic, in root nodules of legumes), Azotobacter (free-living aerobic), Azospirillum (associative), Anabaena/Nostoc (cyanobacteria, in Azolla and coralloid roots of Cycas), Frankia (actinorhizal in non-legumes). Nitrogenase enzyme fixes N₂→NH₃.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The pacemaker of human heart is?",
+    "answer": "SA node (Sinoatrial node). Located in right atrium near opening of superior vena cava. Generates impulses at rate 72/min (sinus rhythm). Modified cardiac muscle with unstable resting potential. AV node (40-60/min), Purkinje fibers (20-40/min) are latent pacemakers if SA fails.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which part of nephron is impermeable to water?",
+    "answer": "Ascending limb of Loop of Henle. It actively transports NaCl out but is impermeable to water (no aquaporins). This creates dilute tubular fluid (100 mOsm) and hyperosmotic medullary interstitium. Descending limb is permeable to water.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an autoimmune disease?",
+    "answer": "Rheumatoid arthritis (immune system attacks joint synovial membrane). Other autoimmune diseases: Type 1 diabetes (β cells), Multiple sclerosis (myelin), Systemic lupus erythematosus/SLE (DNA, organs), Myasthenia gravis (acetylcholine receptors), Hashimoto's thyroiditis (thyroid).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The vector used for introduction of nematode-specific genes in tobacco is?",
+    "answer": "Agrobacterium tumefaciens (Ti plasmid). Ti (Tumor-inducing) plasmid transfers T-DNA region into plant genome. Disarmed Ti plasmid (oncogenes removed) used as vector. Also Agrobacterium rhizogenes (Ri plasmid). Used for creating transgenic plants (Bt cotton, golden rice).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: ELISA test is used to detect?",
+    "answer": "HIV antibodies (AIDS diagnosis), also used for hepatitis, pregnancy test (hCG), food allergens, drug testing. ELISA (Enzyme-Linked Immunosorbent Assay) is highly sensitive serological test detecting antigens or antibodies using enzyme-linked antibodies producing color change.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is correctly matched?",
+    "answer": "Ligase - Joins DNA fragments. DNA polymerase - Synthesizes new DNA strand (5'→3'). Helicase - Unwinds DNA helix. Primase - Synthesizes RNA primer. Restriction endonuclease - Cuts DNA at specific sequences. Reverse transcriptase - Synthesizes DNA from RNA (retroviruses).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: In a monohybrid cross, the F2 phenotypic ratio is?",
+    "answer": "3:1 (Dominant : Recessive). Genotypic ratio: 1:2:1 (Homozygous dominant : Heterozygous : Homozygous recessive). In incomplete dominance (snapdragon flower color), phenotypic ratio equals genotypic ratio 1:2:1. Test cross (heterozygote × recessive) gives 1:1.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following contributes to the formation of carbon skeleton of amino acids during photorespiration?",
+    "answer": "Glycolate pathway. Photorespiration involves chloroplast, peroxisome, and mitochondria. RuBisCO oxygenase activity produces phosphoglycolate → glycolate → glyoxylate → glycine → serine (in mitochondria, CO₂ released). This wastes energy with no ATP/NADPH production.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The genetic material of Tobacco Mosaic Virus is?",
+    "answer": "RNA (single-stranded). TMV is a helical virus with RNA genome (6400 nucleotides) surrounded by protein coat (capsid, 2130 identical capsomeres). First virus discovered (Dmitri Ivanovsky, 1892). First virus crystallized (Wendell Stanley, 1935, Nobel Prize 1946). Causes mosaic pattern on tobacco leaves.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is NOT an endocrine gland?",
+    "answer": "Salivary gland is exocrine (has ducts, secretes saliva into mouth). Liver is both exocrine (bile) and endocrine (somatomedins). True endocrine glands: Pituitary, Thyroid, Parathyroid, Adrenal, Pineal, Thymus. Pancreas is both endocrine (islets of Langerhans) and exocrine (digestive enzymes).",
+    "subject": "biology"
+  },
+  ,
+  {
+    "question": "NEET PYQ: The power of a lens is +2D. Its focal length is?",
+    "answer": "P = 1/f (in meters). f = 1/P = 1/2 = 0.5 m = 50 cm. Positive power means convex/converging lens. Negative power means concave/diverging lens. SI unit of power is Diopter (D).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A wire of resistance R is stretched to twice its length. New resistance is?",
+    "answer": "R = ρL/A. Volume constant: A₁L₁ = A₂L₂. L₂ = 2L₁, A₂ = A₁/2. R₂ = ρ(2L₁)/(A₁/2) = 4ρL₁/A₁ = 4R. Resistance becomes 4 times. When stretched to n times length, R' = n²R.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The energy equivalent of 1 amu is?",
+    "answer": "E = mc². 1 amu = 1.66×10⁻²⁷ kg. E = 1.66×10⁻²⁷ × (3×10⁸)² = 1.49×10⁻¹⁰ J = 931.5 MeV. This is the binding energy released when 1 amu mass is converted to energy.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: In an AC circuit, the voltage and current are V = V₀sinωt and I = I₀sin(ωt-π/2). The circuit contains?",
+    "answer": "Pure inductor only. In pure inductor, current lags voltage by 90° (π/2). In pure capacitor, current leads voltage by 90°. In pure resistor, current and voltage are in phase (0°). Phase difference = -π/2 means I lags V.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A body is projected with velocity u making angle θ with horizontal. Its speed at highest point is?",
+    "answer": "u cosθ. At highest point, vertical velocity = 0, only horizontal component remains (constant throughout as no horizontal acceleration). Speed = u cosθ (minimum speed during trajectory). Maximum speed = u (at launch and landing).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The ratio of radii of two nuclei of mass numbers 27 and 125 is?",
+    "answer": "R ∝ A^(1/3). R₁/R₂ = (A₁/A₂)^(1/3) = (27/125)^(1/3) = 3/5 = 0.6. Nuclear radius: R = R₀A^(1/3), where R₀ = 1.2 fm (1.2×10⁻¹⁵ m).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The work function of a metal is 2eV. The maximum wavelength of light that can eject photoelectrons is?",
+    "answer": "λ₀ = hc/φ = 12400/φ(eV) Å = 12400/2 = 6200 Å = 620 nm. This is threshold wavelength. Light with λ > λ₀ cannot eject photoelectrons regardless of intensity. Red light (700nm) will not work; green light (550nm) will.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Two capacitors of 3μF and 6μF are connected in series. Equivalent capacitance is?",
+    "answer": "Series: 1/Ceq = 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2. Ceq = 2μF. In parallel: Ceq = 3+6 = 9μF. Series Ceq is less than smallest individual capacitor.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The moment of inertia of a disc about an axis passing through its center and perpendicular to its plane is?",
+    "answer": "I = MR²/2. For ring (axis through center, perpendicular): MR². For solid sphere (diameter): 2MR²/5. For hollow sphere (diameter): 2MR²/3. For rod (center, perpendicular): ML²/12.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A galvanometer can be converted into ammeter by connecting?",
+    "answer": "Low resistance (shunt) in parallel. Shunt resistance: S = IgG/(I-Ig), where Ig=full scale deflection current of galvanometer, G=galvanometer resistance. Most current bypasses through shunt, protecting galvanometer. For voltmeter: High resistance in series.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The escape velocity from Earth's surface is 11.2 km/s. Escape velocity from a planet having twice the radius and same density is?",
+    "answer": "ve = √(2GM/R) = √(2Gρ(4/3)πR³/R) = R√(8πGρ/3). ve ∝ R. New R' = 2R, so v'e = 2ve = 22.4 km/s. If mass doubled and radius same: v'e = √2 ve.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The angle between electric field and equipotential surface is?",
+    "answer": "90° (perpendicular). No work is done moving charge along equipotential surface (ΔV=0, W=qΔV=0). Electric field lines are always perpendicular to equipotential surfaces. Conductors in electrostatic equilibrium are equipotential.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A radioactive sample has half-life of 5 years. The fraction decayed after 15 years is?",
+    "answer": "Number of half-lives n = 15/5 = 3. Remaining fraction = (1/2)³ = 1/8. Decayed fraction = 1 - 1/8 = 7/8 = 87.5%. For n half-lives: Remaining = (1/2)ⁿ.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The dimensional formula of magnetic flux is?",
+    "answer": "[ML²T⁻²A⁻¹]. Φ = BA. B has dimensions [MT⁻²A⁻¹], A is [L²]. Φ = [MT⁻²A⁻¹][L²] = [ML²T⁻²A⁻¹]. Also equal to [M²L²T⁻²A⁻¹]? No: check: EMF = dΦ/dt, so Φ has same dimensions as EMF×time = [ML²T⁻³A⁻¹][T] = [ML²T⁻²A⁻¹].",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is used in optical fibers?",
+    "answer": "Total Internal Reflection (TIR). Light signals travel through fiber by repeated TIR at core-cladding interface. Core has higher refractive index than cladding. Critical angle: sinθc = n₂/n₁. Used in telecommunications, endoscopy, internet cables.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A body of mass 2kg is moving with velocity 4m/s. Its kinetic energy is?",
+    "answer": "KE = ½mv² = ½ × 2 × 4² = ½ × 2 × 16 = 16 Joules. If velocity doubled to 8m/s, KE = ½×2×64 = 64J (quadruples, not doubles). KE ∝ v².",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The temperature coefficient of resistance of a wire is 0.00125/°C. At 300K its resistance is 1Ω. At what temperature will its resistance be 2Ω?",
+    "answer": "Rt = R₀[1 + α(t - t₀)]. 2 = 1[1 + 0.00125(T - 300)]. 1 = 0.00125(T - 300). T - 300 = 800. T = 1100K = 827°C. For semiconductor, resistance decreases with temperature (negative α).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The SI unit of electric field intensity is?",
+    "answer": "N/C (Newton per Coulomb) or V/m (Volt per meter). E = F/q (N/C). Also E = -dV/dr (V/m). Both are equivalent: 1 N/C = 1 V/m. Electric field is vector quantity.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A stone tied to a string is whirled in a circle. If the string breaks, the stone?",
+    "answer": "Flies off tangentially. When centripetal force (string tension) is removed, the stone continues in a straight line along the tangent (inertia). Newton's first law: Body continues in its state of motion unless acted by external force.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The wavelength of matter wave is independent of?",
+    "answer": "Charge. λ = h/p = h/mv. Depends on mass and velocity (momentum). Independent of charge. For same KE: λ ∝ 1/√m. Electron has larger λ than proton (same KE) because mₑ << mp. For same velocity: λ ∝ 1/m.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a polar molecule?",
+    "answer": "H₂O (bent shape, μ=1.85D). NH₃ (pyramidal, μ=1.47D). CO₂, CH₄, CCl₄, BF₃ are non-polar due to symmetrical structure (dipoles cancel). Polarity depends on electronegativity difference AND molecular geometry.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The bond order of O₂²⁻ is?",
+    "answer": "Total electrons: 18 (8+8+2). Configuration: σ1s² σ*1s² σ2s² σ*2s² σ2pz² π2px²=π2py² π*2px²=π*2py². Bond order = (10-8)/2 = 1. O₂: BO=2. O₂⁺: BO=2.5. O₂⁻: BO=1.5. O₂²⁻: BO=1 (peroxide ion).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following has the highest dipole moment?",
+    "answer": "NH₃ has higher dipole moment than NF₃. In NH₃, dipole of N-H bonds and lone pair add up (same direction). In NF₃, N-F dipole opposes lone pair, reducing net moment. H₂O (1.85D) > NH₃ (1.47D) > NF₃ (0.23D).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The shape of IF₇ molecule is?",
+    "answer": "Pentagonal bipyramidal. Iodine: 7 valence e⁻ + 7F = 14e⁻ (7 pairs). All 7 pairs are bond pairs (no lone pairs). Hybridization: sp³d³. Geometry: Pentagonal bipyramidal (5 equatorial F, 2 axial F).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an electrophile?",
+    "answer": "NO₂⁺ (nitronium ion) is electrophile (electron-deficient). Other electrophiles: H⁺, Cl⁺, Br⁺, SO₃, BF₃, AlCl₃, carbocations (R₃C⁺). Nucleophiles are electron-rich: OH⁻, CN⁻, NH₃, H₂O, carbanions. Electrophiles attack electron-rich centers.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The reaction of benzene with CH₃Cl in presence of anhydrous AlCl₃ gives?",
+    "answer": "Toluene (methylbenzene, C₆H₅CH₃). This is Friedel-Crafts alkylation (electrophilic substitution). CH₃⁺ (methyl carbocation) attacks benzene ring. AlCl₃ is Lewis acid catalyst generating electrophile: CH₃Cl + AlCl₃ → CH₃⁺ + AlCl₄⁻.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a secondary alcohol?",
+    "answer": "CH₃CHOHCH₃ (isopropyl alcohol/propan-2-ol). -OH attached to carbon that is attached to 2 other carbons. 1° alcohol: -OH on terminal carbon (CH₃CH₂OH). 3° alcohol: -OH on carbon attached to 3 other carbons ((CH₃)₃COH).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Tollens reagent is?",
+    "answer": "Ammoniacal silver nitrate [Ag(NH₃)₂]⁺OH⁻. It oxidizes aldehydes to carboxylic acids, reducing Ag⁺ to metallic silver (silver mirror test). Ketones do not react. Used to distinguish aldehydes from ketones. Contains AgNO₃ + NH₄OH.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The functional group present in aspirin is?",
+    "answer": "Carboxylic acid (-COOH) and Ester (-COO-). Aspirin (acetylsalicylic acid) is a prodrug; in body, ester hydrolyzes to salicylic acid. Used as analgesic, antipyretic, anti-inflammatory, antiplatelet (prevents blood clotting).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following undergoes nucleophilic substitution most readily?",
+    "answer": "CH₃Cl > CH₃Br > CH₃F? Actually: RI > RBr > RCl > RF (bond strength). But for SN2: 1° > 2° > 3° (steric hindrance). So CH₃Br reacts faster than (CH₃)₃CBr in SN2. In SN1: 3° > 2° > 1° (carbocation stability).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The metal present in vitamin B12 is?",
+    "answer": "Cobalt (Co). Vitamin B12 (cobalamin) is the only vitamin containing a metal. Central Co³⁺ ion coordinated to corrin ring (similar to porphyrin). Deficiency causes pernicious anemia. Intrinsic factor needed for absorption. Synthesized only by microorganisms.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an example of coordination isomerism?",
+    "answer": "[Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆]. Coordination isomerism: Exchange of ligands between cationic and anionic complex ions. Requires both cation and anion to be complex ions with different metal centers.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The color of KMnO₄ is due to?",
+    "answer": "Ligand-to-metal charge transfer (LMCT) transition. O²⁻(2p) → Mn⁷⁺(3d) electron transfer. KMnO₄ is purple. In alkaline medium, MnO₄⁻ reduces to MnO₄²⁻ (green manganate). The color is intense because transitions are Laporte-allowed (not d-d transitions).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a biodegradable polymer?",
+    "answer": "PHBV (Poly-β-hydroxybutyrate-co-β-hydroxyvalerate), PLA (Polylactic acid), PGA (Polyglycolic acid). PHBV is produced by bacteria as storage material. Used in medical sutures, drug delivery. Non-biodegradable: Nylon, Polythene, PVC, Bakelite.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The number of optical isomers of glucose is?",
+    "answer": "16 (2⁴). Glucose has 4 chiral carbons (C2, C3, C4, C5). Number of optical isomers = 2ⁿ = 2⁴ = 16 (8 D-sugars + 8 L-sugars). Naturally occurring glucose is D(+) glucose. Epimers differ at one chiral carbon (glucose vs galactose at C4).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Gabriel phthalimide synthesis is used to prepare?",
+    "answer": "Primary amines (without secondary/tertiary contamination). Phthalimide + KOH → Potassium phthalimide + R-X → N-alkylphthalimide + H₂N-NH₂ → RNH₂ (1° amine). Used to prepare pure primary amines like glycine, alanine.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The reagent used for distinguishing between methanol and ethanol is?",
+    "answer": "Iodoform test. Ethanol gives positive iodoform test (yellow precipitate of CHI₃) because it has CH₃-CHOH- group (methyl attached to carbinol carbon). Methanol (CH₃OH) does not have this group, test negative. Secondary alcohols with CH₃-CHOH-R also give iodoform test.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is not aromatic?",
+    "answer": "Cyclooctatetraene (C₈H₈) is non-aromatic (tub-shaped, 8π electrons, 4n where n=2, should be antiaromatic but adopts non-planar conformation). Benzene (6π), Naphthalene (10π), Pyridine (6π) are aromatic. Hückel rule: 4n+2 π electrons in planar, cyclic, conjugated system.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The monomer of Teflon is?",
+    "answer": "Tetrafluoroethylene (CF₂=CF₂). Teflon (polytetrafluoroethylene/PTFE) is addition polymer. Properties: Non-stick coating, chemically inert, high temperature resistance (-260°C to 327°C). Used in cookware, electrical insulation, bearings.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a natural antacid?",
+    "answer": "Cimetidine and ranitidine are synthetic antihistamines that reduce stomach acid. Sodium bicarbonate (NaHCO₃) and calcium carbonate (CaCO₃) are simple antacids. Aluminum hydroxide and magnesium hydroxide are also used. They neutralize excess HCl in stomach.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The site of EMP pathway in cell is?",
+    "answer": "Cytoplasm (cytosol). Glycolysis occurs in cytoplasm of all cells. It does not require oxygen (anaerobic) or mitochondria. Krebs cycle: Mitochondrial matrix. ETC: Inner mitochondrial membrane. This is why RBCs (no mitochondria) rely solely on glycolysis for energy.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which enzyme converts glucose to glucose-6-phosphate?",
+    "answer": "Hexokinase (or Glucokinase in liver). First step of glycolysis: Glucose + ATP → Glucose-6-phosphate + ADP. Irreversible step. Hexokinase has high glucose affinity (low Km), inhibited by G6P. Glucokinase has low affinity (high Km), induced by insulin.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The chemiosmotic hypothesis was proposed by?",
+    "answer": "Peter Mitchell (1961, Nobel Prize 1978). Proton gradient across inner mitochondrial membrane drives ATP synthesis by ATP synthase (Complex V). H⁺ pumped out during ETC creates electrochemical gradient; H⁺ flows back through ATP synthase (chemiosmosis).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a C4 plant?",
+    "answer": "Sugarcane (Saccharum officinarum), Maize (Zea mays), Sorghum, Amaranthus, Atriplex. C4 plants have Kranz anatomy, PEP carboxylase (no oxygenase activity), high CO₂ compensation point. More water-efficient and heat-tolerant than C3 plants.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The first stable product of CO₂ fixation in C3 plants is?",
+    "answer": "3-Phosphoglyceric acid (3-PGA), a 3-carbon compound. Reaction: RuBP (5C) + CO₂ → 2 × 3-PGA (catalyzed by RuBisCO). In C4 plants, first stable product is oxaloacetate (4C). In CAM plants, oxaloacetate at night, 3-PGA during day.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Abscisic acid (ABA) is also known as?",
+    "answer": "Stress hormone or Dormin. Functions: Stomatal closure during drought, Seed dormancy, Abscission of leaves and fruits, Inhibits growth (antagonist to gibberellins). Synthesized from carotenoids in chloroplasts and plastids. Also found in animal tissues.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which pigment is involved in photoperiodism?",
+    "answer": "Phytochrome. Phytochrome exists in two forms: Pr (absorbs red light, 660nm, inactive) and Pfr (absorbs far-red light, 730nm, active). Pr ⇌ Pfr conversion regulates flowering. Pfr is active form that triggers flowering in long-day plants.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The function of HCl in stomach is?",
+    "answer": "(1) Kills bacteria in food, (2) Converts inactive pepsinogen to active pepsin, (3) Provides acidic pH (pH ~2) for pepsin activity, (4) Denatures proteins, making peptide bonds accessible. Secreted by parietal (oxyntic) cells. Intrinsic factor also secreted by parietal cells (B12 absorption).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which part of small intestine receives bile and pancreatic juice?",
+    "answer": "Duodenum (first part of small intestine, ~25 cm). Common hepatopancreatic duct opens at duodenum through sphincter of Oddi. Bile from liver/gallbladder emulsifies fats. Pancreatic juice contains trypsinogen, chymotrypsinogen, lipase, amylase, nucleases (all in inactive forms).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The functional unit of kidney is?",
+    "answer": "Nephron (~1 million per kidney). Types: Cortical (85%, short loop of Henle) and Juxtamedullary (15%, long loop, involved in concentrating urine). Components: Renal corpuscle (glomerulus + Bowman's capsule), PCT, Loop of Henle, DCT, Collecting duct.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which hormone regulates water reabsorption in kidney?",
+    "answer": "ADH (Antidiuretic Hormone/Vasopressin) from posterior pituitary. Acts on collecting ducts and DCT, inserting aquaporin-2 channels, increasing water reabsorption. Also constricts blood vessels (vasopressor). Deficiency: Diabetes insipidus (large urine volume). Alcohol inhibits ADH secretion.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The bundle of His is located in?",
+    "answer": "Interventricular septum of heart. Bundle of His originates from AV node, passes through fibrous trigone, divides into right and left bundle branches, then Purkinje fibers. Conducts impulse from atria to ventricles. Only electrical connection between atria and ventricles.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which blood group is universal donor?",
+    "answer": "O negative (O⁻). O group has no A or B antigens on RBCs (no agglutination when transfused into any group). Rh negative prevents anti-D antibody formation in recipients. Universal recipient: AB positive (has both antigens, no anti-A/B antibodies).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The neurotransmitter released at neuromuscular junction is?",
+    "answer": "Acetylcholine (ACh). Released from motor neuron terminal, binds to nicotinic receptors on muscle fiber, causing depolarization (end plate potential). Then acetylcholinesterase breaks down ACh to terminate signal. Botulinum toxin blocks ACh release; organophosphates inhibit AChE.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which hormone is called 'fight or flight' hormone?",
+    "answer": "Adrenaline (Epinephrine) from adrenal medulla. Also Noradrenaline. Effects: Increased heart rate, blood pressure, blood glucose, pupil dilation, bronchodilation, decreased digestion. Sympathetic nervous system stimulates release. Short-term stress response; cortisol handles long-term stress.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The number of autosomes in human male is?",
+    "answer": "44 (22 pairs). Human karyotype: 46 chromosomes total - 44 autosomes + 2 sex chromosomes (XY in male, XX in female). Autosomes determine somatic characteristics; sex chromosomes determine sex and some sex-linked traits.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Sickle cell anemia is caused by?",
+    "answer": "Point mutation in β-globin gene on chromosome 11. GAG (Glutamic acid) → GUG (Valine) at 6th codon. Mutant hemoglobin HbS polymerizes under low oxygen, causing RBC sickling. Autosomal recessive. Heterozygotes (trait) have malaria resistance. Diagnosed by Hb electrophoresis.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a sex-linked disease?",
+    "answer": "Hemophilia A (Factor VIII deficiency) - X-linked recessive. Color blindness (red-green, X-linked recessive). Duchenne muscular dystrophy (X-linked recessive). Males more affected (only one X). Females are carriers (heterozygous). Fragile X syndrome (X-linked dominant).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The technique used for separating DNA fragments is?",
+    "answer": "Gel electrophoresis (usually agarose). DNA (negatively charged due to phosphate groups) moves toward anode (+). Smaller fragments move faster through gel pores. Separated bands visualized by ethidium bromide staining under UV light. SDS-PAGE used for proteins.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which enzyme is used to join DNA fragments?",
+    "answer": "DNA ligase. Forms phosphodiester bond between 3'-OH and 5'-phosphate of adjacent nucleotides. T4 DNA ligase commonly used in genetic engineering (from bacteriophage T4). Requires ATP. Also seals nicks in DNA replication and repair.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The Ti plasmid is obtained from?",
+    "answer": "Agrobacterium tumefaciens (soil bacterium causing crown gall disease in dicot plants). Ti (Tumor-inducing) plasmid has T-DNA region that integrates into plant genome. Vir (virulence) genes help transfer. Used as vector for creating transgenic dicot plants.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Bt toxin is produced by?",
+    "answer": "Bacillus thuringiensis (Gram-positive soil bacterium). Produces Cry proteins (crystalline protein/δ-endotoxin) during sporulation. Activated by alkaline pH (insect gut), binds to specific receptors on midgut epithelium, forms pores, causes osmotic lysis of cells. Specific to Lepidoptera, Coleoptera, Diptera.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The first transgenic crop approved in India was?",
+    "answer": "Bt cotton (2002). Cry1Ac gene from Bacillus thuringiensis was introduced into cotton to control bollworm (Helicoverpa armigera). Mahyco-Monsanto collaboration. Other GM crops: Bt brinjal (moratorium), GM mustard (Dhara Mustard Hybrid-11). Golden rice not yet approved in India.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: PCR technique was developed by?",
+    "answer": "Kary Mullis (1983, Nobel Prize 1993). PCR (Polymerase Chain Reaction) amplifies specific DNA sequences exponentially. Components: DNA template, Taq DNA polymerase (from Thermus aquaticus), Primers (forward & reverse), dNTPs (dATP, dGTP, dCTP, dTTP), Mg²⁺ buffer.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a test cross?",
+    "answer": "F1 hybrid (heterozygous, e.g., Tt) crossed with homozygous recessive parent (e.g., tt). Progeny ratio: 1:1 (heterozygous: homozygous recessive). Used to determine genotype of dominant phenotype individual. If individual is TT (homozygous) × tt → all Tt (no recessive).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The genetic material of HIV is?",
+    "answer": "Single-stranded RNA (two copies). HIV is a retrovirus (family Retroviridae). Contains reverse transcriptase enzyme that converts RNA → DNA → integrates into host genome (provirus). Attacks CD4+ T lymphocytes. Anti-HIV drugs target reverse transcriptase, protease, integrase.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Restriction endonucleases cut DNA at?",
+    "answer": "Specific palindromic sequences (usually 4-8 bp). Examples: EcoRI (GAATTC, 5' overhang/sticky end), HindIII (AAGCTT, sticky end), SmaI (CCCGGG, blunt end). Naturally protect bacteria from bacteriophages by cutting foreign DNA. Methylation protects bacterial own DNA.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is NOT a greenhouse gas?",
+    "answer": "Nitrogen (N₂) is not a greenhouse gas. GHG absorb and re-emit infrared radiation. Main GHGs: CO₂, CH₄ (methane), N₂O (nitrous oxide), H₂O vapor, CFCs (chlorofluorocarbons), O₃ (tropospheric ozone). CO₂ contributes ~60% of anthropogenic global warming.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Chipko movement was started for?",
+    "answer": "Forest conservation. Started in 1973 in Uttarakhand (then Uttar Pradesh) by Sunderlal Bahuguna and Chandi Prasad Bhatt. Villagers (mainly women) hugged trees to prevent cutting. Non-violent grassroots environmental movement. Led to 15-year ban on commercial tree felling in Uttarakhand.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The Montreal Protocol (1987) dealt with?",
+    "answer": "Protection of ozone layer by phasing out ozone-depleting substances (CFCs, halons, carbon tetrachloride, methyl chloroform). Considered most successful international environmental agreement. Universal ratification (197 countries). Kigali Amendment (2016) extended to phase out HFCs.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: An example of ex-situ conservation is?",
+    "answer": "Seed banks (Svalbard Global Seed Vault), Botanical gardens (Kew Gardens, Indian Botanical Garden Howrah), Zoos, Gene banks, Cryopreservation of gametes/embryos, Tissue culture of endangered plants. Ex-situ conserves species outside their natural habitat. In-situ: National parks, Sanctuaries, Biosphere reserves.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an invasive species in India?",
+    "answer": "Lantana camara (shrub, from South America), Parthenium hysterophorus (Congress grass, from Mexico), Water hyacinth (Eichhornia crassipes, from Amazon), Prosopis juliflora (Vilayati kikar). Invasive species outcompete native species, disrupt ecosystem balance. Second largest cause of biodiversity loss.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The term 'biodiversity' was coined by?",
+    "answer": "Walter G. Rosen (1985). Later popularized by Edward O. Wilson (father of biodiversity) in his book 'Biodiversity' (1988). Biodiversity encompasses genetic, species, and ecosystem diversity. 2010 was declared International Year of Biodiversity by UN.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a secondary pollutant?",
+    "answer": "PAN (Peroxyacetyl Nitrate) - formed by photochemical reaction between hydrocarbons and NOx in sunlight. Other secondary pollutants: Ozone (tropospheric), Sulfuric acid (from SO₂), Nitric acid (from NOx). Primary pollutants emitted directly: CO, SO₂, NOx, particulate matter, VOCs.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The main cause of Minamata disease is?",
+    "answer": "Methylmercury poisoning. First discovered in Minamata, Japan (1956). Industrial wastewater containing mercury discharged into Minamata Bay → methylmercury bioaccumulated in fish → consumed by humans. Neurological disorder: numbness, muscle weakness, paralysis, coma, death. Also caused congenital Minamata disease.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The equivalent resistance of three resistors each of 3Ω connected in parallel is?",
+    "answer": "1/R = 1/3 + 1/3 + 1/3 = 3/3 = 1. R = 1Ω. For n identical resistors R in parallel: Req = R/n. In series: Req = nR.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A particle executes SHM with amplitude A. The distance from mean position where its kinetic energy equals potential energy is?",
+    "answer": "x = A/√2. KE = ½mω²(A²-x²), PE = ½mω²x². Equating: ½mω²(A²-x²) = ½mω²x² → A²-x² = x² → x² = A²/2 → x = A/√2 ≈ 0.707A.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A ball is dropped from height h. The velocity when it reaches ground is?",
+    "answer": "v = √(2gh). Using v² = u² + 2as, u=0, a=g, s=h. v = √(2gh). If rebounding to height h/4, coefficient of restitution e = √(h₂/h₁) = √(h/4/h) = 1/2.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Two charges +q and -q are placed at distance d apart. The electric field at midpoint is?",
+    "answer": "E = 8kq/d² (directed from +q to -q). Both fields add up (same direction from + to -). E₁ = kq/(d/2)² = 4kq/d² (from +q). E₂ = kq/(d/2)² = 4kq/d² (toward -q, same direction). Etotal = 8kq/d².",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The SI unit of magnetic moment is?",
+    "answer": "A·m² (Ampere-square meter) or J/T (Joule per Tesla). Magnetic moment m = NIA (current × area × turns). For bar magnet: m = pole strength × magnetic length. Bohr magneton μB = eh/4πm = 9.27×10⁻²⁴ A·m².",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A transformer has efficiency 80%. If input power is 1000W, output power is?",
+    "answer": "Pout = η × Pin = 0.8 × 1000 = 800W. Losses: Copper loss (I²R in windings), Eddy current loss (reduced by laminated core), Hysteresis loss (reduced by soft iron core), Flux leakage. Ideal transformer η=100%.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The time period of a satellite in circular orbit depends on?",
+    "answer": "T² ∝ r³ (Kepler's third law). T = 2π√(r³/GM). Depends on orbital radius and mass of central body. Independent of satellite's mass. Geostationary satellite: T = 24 hours, r ≈ 42,164 km from Earth's center.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Which waves are used in radar?",
+    "answer": "Microwaves (λ: 1mm to 1m). Radar (Radio Detection and Ranging) uses microwave pulses. Reflected waves detect objects' distance (d = ct/2), speed (Doppler shift). Applications: Aircraft navigation, weather forecasting, speed guns, military surveillance.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A concave mirror forms a real image twice the size of object. If object distance is 20cm, focal length is?",
+    "answer": "m = -v/u = -2, v = 2u = 40cm. Mirror formula: 1/f = 1/v + 1/u = 1/40 + 1/20 = 1/40 + 2/40 = 3/40. f = 40/3 ≈ 13.33 cm. f is positive for concave mirror.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The bulk modulus of an ideal gas in isothermal process is?",
+    "answer": "B = P (equal to pressure). Isothermal: PV = constant, dP/P = -dV/V. B = -dP/(dV/V) = P. Adiabatic: B = γP. Isothermal bulk modulus is lower than adiabatic (γ > 1).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The energy of electron in nth orbit of hydrogen atom is?",
+    "answer": "En = -13.6/n² eV. Ground state (n=1): -13.6 eV. n=2: -3.4 eV. n=3: -1.51 eV. Zero energy at n=∞ (ionization). Energy difference between levels: ΔE = 13.6(1/n₁² - 1/n₂²) eV.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Two wires of same material have lengths in ratio 2:1 and radii in ratio 1:2. Ratio of their resistances is?",
+    "answer": "R = ρL/A = ρL/πr². R₁/R₂ = (L₁/L₂) × (r₂²/r₁²) = (2/1) × (2²/1²) = 2 × 4 = 8:1. Longer, thinner wire has more resistance.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The contact force between two blocks kept on frictionless surface is?",
+    "answer": "For blocks of masses m₁ and m₂ pushed by force F on m₁: Contact force = m₂F/(m₁+m₂). If F is on m₁, the contact force accelerates m₂. From free body diagram: F - Fcontact = m₁a, Fcontact = m₂a. Solving: Fcontact = m₂F/(m₁+m₂).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A tuning fork of frequency 256 Hz produces 4 beats per second with another fork. Frequency of other fork is?",
+    "answer": "260 Hz or 252 Hz. Beat frequency = |f₁ - f₂| = 4. f₂ = 256 ± 4 = 260 Hz or 252 Hz. Loading the fork (attaching wax) decreases its frequency; if beat frequency increases after loading, f₂ = 252 Hz.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The value of angle of dip at magnetic equator is?",
+    "answer": "0°. Angle of dip (inclination) is the angle Earth's magnetic field makes with horizontal. At equator: horizontal (0°). At poles: vertical (90°). In India: ~25° to 45°. Measured by dip circle.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: Which of the following obeys inverse square law?",
+    "answer": "Gravitational force (F ∝ 1/r²), Coulomb force (F ∝ 1/r²), Electric field of point charge (E ∝ 1/r²), Intensity of light from point source (I ∝ 1/r²). Magnetic field of long straight wire: B ∝ 1/r (inverse, not square).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A proton and α-particle are accelerated through same potential difference. Ratio of their de Broglie wavelengths is?",
+    "answer": "λ = h/√(2mqV). λp/λα = √(mαVα/mpVp) = √(4mp/mp) = 2. Proton wavelength is twice that of α-particle (same V). For same momentum, λ is same for both.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The RC circuit time constant is?",
+    "answer": "τ = RC (seconds). In charging: q = q₀(1-e^(-t/RC)). In discharging: q = q₀e^(-t/RC). After one time constant: 63% charged, 37% discharged. After 5τ: 99.3% charged (practically fully charged).",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: A convex lens is immersed in water. Its focal length?",
+    "answer": "Increases. Lens maker formula: 1/f = (μ_lens/μ_medium - 1)(1/R₁ - 1/R₂). In water, μ_rel = μ_lens/μ_water < μ_lens/μ_air (1.5/1.33=1.13 < 1.5). So 1/f decreases, f increases. Focal length in water > focal length in air.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The rms value of AC is related to peak value by?",
+    "answer": "Irms = I₀/√2 ≈ 0.707I₀. Vrms = V₀/√2. Also called virtual or effective value. AC ammeter/voltmeter measure rms values. In India: Vrms = 220V, so Vpeak = 220√2 ≈ 311V. For sinusoidal AC only; different for other waveforms.",
+    "subject": "physics"
+  },
+  {
+    "question": "NEET PYQ: The hybridization of nitrogen in NH₃ is?",
+    "answer": "sp³ (tetrahedral electron geometry, pyramidal molecular shape). Bond angle: 107° (less than 109.5° due to lone pair repulsion). N: 1s²2s²2p³, 5 valence e⁻. In NH₃: 3 bond pairs + 1 lone pair = 4 electron pairs → sp³.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a Lewis acid?",
+    "answer": "BF₃, AlCl₃, FeCl₃, SO₃, H⁺, Zn²⁺ are Lewis acids (electron pair acceptors). BF₃ has incomplete octet (6 electrons around B), easily accepts electron pair. Lewis bases donate electron pairs: NH₃, H₂O, OH⁻, F⁻, CN⁻.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The number of pi bonds in benzene is?",
+    "answer": "3 π bonds (delocalized). Benzene (C₆H₆) has 12 σ bonds (6 C-C + 6 C-H) and 3 π bonds forming delocalized π electron cloud above and below ring. All C-C bonds equal length (139 pm, between single 154 pm and double 134 pm).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following has the highest lattice energy?",
+    "answer": "MgO > CaO > SrO > BaO. Lattice energy ∝ (q₁q₂)/r. Mg²⁺ has smallest size among group 2, highest charge density, strongest attraction to O²⁻. Also MgO has rock salt structure with high lattice energy (~3795 kJ/mol).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The oxidation state of Mn in KMnO₄ is?",
+    "answer": "+7. K: +1, O: -2 × 4 = -8. Sum = 0: +1 + x + (-8) = 0, x = +7. Mn(VII) has d⁰ configuration (colorless MnO₄⁻ ion; purple color due to LMCT, not d-d). In acidic medium: MnO₄⁻ + 5e⁻ → Mn²⁺ (+2).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a nucleophile?",
+    "answer": "NH₃, OH⁻, CN⁻, H₂O, ROH are nucleophiles (electron-rich, nucleus-loving). NH₃ has a lone pair of electrons, attacks electron-deficient centers. Electrophiles: NO₂⁺, H⁺, Br⁺, SO₃, carbocations (electron-deficient).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Kolbe's electrolysis of sodium acetate produces?",
+    "answer": "Ethane (C₂H₆). 2CH₃COONa + 2H₂O → C₂H₆ + 2CO₂ + H₂ + 2NaOH. At anode: 2CH₃COO⁻ → C₂H₆ + 2CO₂ + 2e⁻. At cathode: 2H₂O + 2e⁻ → H₂ + 2OH⁻. Used to prepare alkanes with even number of carbons.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Baeyer's reagent is?",
+    "answer": "Cold dilute alkaline KMnO₄ solution (pink/purple color). Used to test unsaturation (C=C or C≡C). Alkene oxidizes to diol (glycol), KMnO₄ decolorizes. Syn addition (cis diol). Also mildly oxidizes aldehydes but not ketones.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The IUPAC name of CH₃-CHO is?",
+    "answer": "Ethanal (acetaldehyde). CH₃CHO: two carbons (eth-), aldehyde (-al). Common name: Acetaldehyde. Propanal: CH₃CH₂CHO. Butanal: CH₃CH₂CH₂CHO. Ketones end with '-one': Propanone (acetone): CH₃COCH₃.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following undergoes aldol condensation?",
+    "answer": "CH₃CHO (acetaldehyde, has α-hydrogens). Aldol condensation requires α-hydrogen atoms on carbonyl compound. In base, carbanion attacks another carbonyl → β-hydroxy carbonyl (aldol) → α,β-unsaturated carbonyl (heating). Formaldehyde (HCHO) and benzaldehyde (C₆H₅CHO) lack α-H, cannot self-condense.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Cannizzaro reaction is given by?",
+    "answer": "Aldehydes without α-hydrogen (formaldehyde HCHO, benzaldehyde C₆H₅CHO, trimethylacetaldehyde). In conc. KOH, one molecule oxidized to acid, another reduced to alcohol (disproportionation). HCHO → HCOOK + CH₃OH. Not given by ketones (except α-diketones).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an antibiotic?",
+    "answer": "Penicillin (discovered by Alexander Fleming, 1928). Produced by Penicillium notatum/chrysogenum fungus. β-lactam ring inhibits bacterial cell wall synthesis (transpeptidase enzyme). Bactericidal. Amoxicillin, Ampicillin are semi-synthetic penicillins. Others: Streptomycin, Tetracycline, Chloramphenicol.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The chemical name of aspirin is?",
+    "answer": "2-Acetoxybenzoic acid (Acetylsalicylic acid). Ester derivative of salicylic acid. Synthesized by reacting salicylic acid with acetic anhydride. Used as analgesic (pain relief), antipyretic (fever), anti-inflammatory, antiplatelet (low dose prevents heart attacks).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a soap?",
+    "answer": "Sodium or potassium salt of long-chain fatty acids (RCOONa). Example: Sodium stearate (C₁₇H₃₅COONa). Made by saponification: Fat/oil + NaOH → Glycerol + Soap. Hard soap (NaOH), Soft soap (KOH). Soaps don't work well in hard water (Ca²⁺/Mg²⁺ form scum).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The monomer of nylon-6,6 is?",
+    "answer": "Hexamethylenediamine (H₂N(CH₂)₆NH₂) + Adipic acid (HOOC(CH₂)₄COOH). Nylon-6,6 (two 6-carbon monomers). Condensation polymerization (amide bonds). Used in textiles, carpets, ropes. Nylon-6 monomer: Caprolactam. Nylon is thermoplastic polyamide.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an artificial sweetener?",
+    "answer": "Saccharin (ortho-sulfobenzimide, 550× sweeter than sucrose). Aspartame (200×, dipeptide methyl ester), Sucralose (600×, chlorinated sugar), Alitame (2000×). Saccharin excreted unchanged, calorie-free. Used in diabetic foods. Cyclamate banned (suspected carcinogen).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Chloropicrin is obtained by reaction of?",
+    "answer": "Picric acid (2,4,6-trinitrophenol) with bleaching powder (CaOCl₂). Chloropicrin: CCl₃NO₂ (trichloronitromethane). Used as soil fumigant and insecticide. Also used as chemical warfare agent in WWI (tear gas, vomiting agent).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The structure of XeF₂ is?",
+    "answer": "Linear (180°). Xenon: 8 valence e⁻ + 2F = 10e⁻ (5 pairs). 2 bond pairs + 3 lone pairs. Lone pairs occupy equatorial positions (trigonal bipyramidal electron geometry), bonds axial → linear molecular shape. Hybridization: sp³d. XeF₄: square planar (2 lone pairs).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The reagent used in Etard reaction is?",
+    "answer": "Chromyl chloride (CrO₂Cl₂) in CS₂ or CCl₄. Oxidizes methyl group of toluene to aldehyde (benzaldehyde). Toluene → Benzaldehyde. Mild oxidation. CrO₂Cl₂ selectively oxidizes methyl group without affecting ring. Similar: Stephen reaction (SnCl₂/HCl → aldehyde from nitrile).",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: The order of reactivity of alkyl halides towards SN1 reaction is?",
+    "answer": "3° > 2° > 1° > CH₃X. SN1 proceeds via carbocation intermediate. Stability of carbocation: 3° > 2° > 1° > methyl (hyperconjugation and inductive effect). Rate ∝ stability of carbocation formed. Polar protic solvents favor SN1.",
+    "subject": "chemistry"
+  },
+  {
+    "question": "NEET PYQ: Which part of the human brain controls body temperature?",
+    "answer": "Hypothalamus (thermostat of body). Located in forebrain below thalamus. Functions: Thermoregulation (sweating, shivering), Hunger/thirst centers, Sleep-wake cycle (circadian rhythm), Hormone regulation (releasing factors for pituitary), Autonomic nervous system control, Emotional responses.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The enzyme that catalyzes conversion of pyruvate to acetyl-CoA is?",
+    "answer": "Pyruvate dehydrogenase complex (PDC). Occurs in mitochondrial matrix. Pyruvate (3C) + CoA + NAD⁺ → Acetyl-CoA (2C) + CO₂ + NADH + H⁺. Irreversible step, requires 5 coenzymes: TPP, Lipoic acid, CoA, FAD, NAD⁺. Link reaction between glycolysis and Krebs cycle.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The number of ATP produced from one NADH in ETC is?",
+    "answer": "3 ATP (theoretical), 2.5 ATP (actual). NADH → Complex I → UQ → Complex III → Cyt c → Complex IV → O₂, pumps 10 H⁺, synthetizes ~3 ATP. FADH₂ → Complex II → UQ → Complex III → Complex IV, pumps 6 H⁺, ~2 ATP. Cytosolic NADH yields 1.5-2.5 ATP depending on shuttle (glycerol-phosphate vs malate-aspartate).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is not a component of chlorophyll?",
+    "answer": "Iron (Fe) is not in chlorophyll; magnesium (Mg²⁺) is central metal. Chlorophyll a: C₅₅H₇₂O₅N₄Mg. Structure: Porphyrin head (with Mg) + Phytol tail (long hydrocarbon chain, hydrophobic). Chlorophyll b: -CHO instead of -CH₃. Accessory pigments: Carotenoids, Xanthophylls.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The hormone that promotes seed germination is?",
+    "answer": "Gibberellins (GA). Functions: Stem elongation (bolting in rosette plants), Seed germination (activates α-amylase→starch breakdown), Fruit growth (seedless grapes), Flowering in long-day plants. Over 130 gibberellins identified (GA₃ most studied). Produced in young leaves, roots, seeds.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an essential amino acid?",
+    "answer": "Lysine, Leucine, Isoleucine, Valine, Threonine, Methionine, Phenylalanine, Tryptophan, Histidine (9 essential amino acids for adult humans). Not synthesized by body; must be in diet. Mnemonic: PVT TIM HALL (Phe, Val, Thr, Trp, Ile, Met, His, Arg, Leu, Lys). Non-essential: Alanine, Glycine, Serine, Tyrosine, etc.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The type of muscle found in heart is?",
+    "answer": "Cardiac muscle (striated, involuntary, branched, uninucleate). Has intercalated discs (gap junctions for rapid impulse conduction). Autorhythmic (self-excitable). Not under voluntary control. Smooth muscle: Non-striated, involuntary, spindle-shaped (blood vessels, gut). Skeletal: Striated, voluntary, multinucleate.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a fat-soluble vitamin?",
+    "answer": "Vitamin A (retinol), D (calciferol), E (tocopherol), K (phylloquinone) are fat-soluble. Absorbed with dietary fats, stored in liver and adipose tissue. Water-soluble: Vitamin B complex (B1-B12) and C. Hypervitaminosis possible with fat-soluble vitamins (A, D).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The deficiency of which vitamin causes pernicious anemia?",
+    "answer": "Vitamin B12 (Cobalamin). Required for DNA synthesis and myelin formation. Deficiency: Megaloblastic anemia (large immature RBCs), neurological problems. B12 absorption requires Intrinsic Factor (from gastric parietal cells). Autoimmune destruction of parietal cells → pernicious anemia.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which hormone is responsible for ovulation?",
+    "answer": "LH (Luteinizing Hormone) surge from anterior pituitary triggers ovulation (release of mature ovum from Graafian follicle) around day 14 of menstrual cycle. LH also stimulates corpus luteum formation and progesterone secretion. FSH stimulates follicle development and estrogen secretion.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The site of fertilization in human female is?",
+    "answer": "Ampulla of fallopian tube (oviduct). Sperm meets ovum in ampulla (widest part of tube). Fertilized zygote travels to uterus for implantation (takes ~7 days). Ectopic pregnancy: Implantation in tube (dangerous). Vas deferens transports sperm; not site of fertilization.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The number of chromosomes in human zygote is?",
+    "answer": "46 (diploid, 2n). Ovum (n=23) + Sperm (n=23) → Zygote (2n=46). 22 pairs autosomes + 1 pair sex chromosomes. XX: Female, XY: Male (sex determined by sperm). Meiosis reduces chromosome number; fertilization restores diploid number.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a contraceptive method that prevents ovulation?",
+    "answer": "Oral contraceptive pills (contain estrogen + progesterone). They inhibit FSH and LH secretion (negative feedback on pituitary) → no ovulation. Other hormonal methods: Injectables (Depo-Provera), Implants (Norplant), Emergency contraceptive pill (I-pill, levonorgestrel), Vaginal ring, Patch.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The law of segregation is also known as?",
+    "answer": "Law of purity of gametes. During gamete formation, the two alleles of a gene separate so each gamete receives only one allele. This explains 3:1 ratio in F2 of monohybrid cross. Homozygous: TT or tt; Heterozygous: Tt (produces T and t gametes in equal ratio).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an example of codominance?",
+    "answer": "AB blood group (both A and B alleles expressed equally, IᴬIᴮ). Roan coat in cattle (red and white hairs both appear). Incomplete dominance: Pink flowers in snapdragon (Rr, blend). Codominance: Both parental traits fully expressed; no blending.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The technique used to separate proteins based on size is?",
+    "answer": "SDS-PAGE (Sodium Dodecyl Sulfate Polyacrylamide Gel Electrophoresis). SDS denatures proteins and gives uniform negative charge. Migration rate depends on molecular weight (smaller = faster). Separated proteins visualized by Coomassie blue or silver staining. Also used in Western blotting.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a palindromic sequence?",
+    "answer": "GAATTC (EcoRI recognition site). Palindrome: Sequence reads same on both strands in 5'→3' direction. 5'-GAATTC-3' / 3'-CTTAAG-5'. Other examples: AAGCTT (HindIII), GGATCC (BamHI), CTGCAG (PstI). Restriction enzymes recognize specific palindromes.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The enzyme reverse transcriptase is found in?",
+    "answer": "Retroviruses (e.g., HIV, Rous sarcoma virus). Synthesizes DNA from RNA template (RNA-dependent DNA polymerase). Key enzyme in central dogma reversal. Used in cDNA library construction, RT-PCR. Inhibitors: AZT (zidovudine), used as anti-HIV drugs.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is used as vector in gene therapy?",
+    "answer": "Adenovirus, Retrovirus, Adeno-associated virus (AAV), Lentivirus. Engineered to be replication-defective and carry therapeutic gene. Viral vectors more efficient than non-viral (liposomes). Risks: Immune response, insertional mutagenesis (may activate oncogenes), short-lived expression.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Golden rice is rich in?",
+    "answer": "Beta-carotene (provitamin A). Two genes introduced: Phytoene synthase (psy, from daffodil/maize) and Phytoene desaturase (crtI, from bacterium Erwinia). Beta-carotene gives golden color. Aims to combat Vitamin A deficiency (xerophthalmia, night blindness). Developed by Ingo Potrykus and Peter Beyer (1999).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a biofertilizer?",
+    "answer": "Rhizobium (symbiotic N₂ fixer in legume root nodules), Azotobacter (free-living N₂ fixer), Azospirillum, Cyanobacteria (Anabaena in Azolla, used in rice fields), Mycorrhiza (fungal-root symbiosis, phosphate absorption). Reduce chemical fertilizer use, eco-friendly, sustainable agriculture.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The main cause of global warming is?",
+    "answer": "Increased greenhouse gas emissions (CO₂ from fossil fuel burning ~60% contribution, deforestation, industrial processes, agriculture CH₄ and N₂O). Enhanced greenhouse effect: More heat trapped → global temperature rise (~1.1°C since pre-industrial era). IPCC reports document anthropogenic climate change. Paris Agreement aims to limit warming to 1.5-2°C.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a Ramsar site in India?",
+    "answer": "Chilika Lake (Odisha) - largest Ramsar site in India. Keoladeo National Park (Rajasthan), Loktak Lake (Manipur), Wular Lake (J&K), Sundarbans (West Bengal). Ramsar Convention (1971, Iran) protects wetlands of international importance. India has 75 Ramsar sites (as of 2023).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Project Tiger was launched in India in?",
+    "answer": "1973 (April 1, from Jim Corbett National Park). Aims to conserve Bengal tigers and their habitats. National Tiger Conservation Authority (NTCA) oversees. India has 53 tiger reserves. Tiger census: 3167 tigers in India (2022, ~75% of global wild tigers). Successful conservation story but challenges remain (poaching, habitat loss).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The term 'Ecosystem' was coined by?",
+    "answer": "Arthur G. Tansley (1935). British ecologist who defined ecosystem as 'the whole system including organisms and physical factors of environment'. Raymond Lindeman (1942) pioneered ecosystem energetics (10% law). Eugene Odum is father of modern ecology (book: Fundamentals of Ecology, 1953).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a primary consumer?",
+    "answer": "Rabbit, Deer, Grasshopper, Cow (herbivores feeding directly on producers/plants). Primary consumers occupy second trophic level. Secondary consumers (carnivores feeding on herbivores): Frog, Lizard. Tertiary consumers: Snake, Hawk. Each higher level has ~10% energy of lower level.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The pyramid of energy in an ecosystem is always?",
+    "answer": "Upright (never inverted). Energy decreases at each successive trophic level (10% rule). Pyramid of numbers can be inverted (tree ecosystem: one tree supports many insects). Pyramid of biomass can be inverted (aquatic ecosystem: phytoplankton biomass < zooplankton). But energy pyramid always upright (2nd law of thermodynamics).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is an example of secondary succession?",
+    "answer": "Abandoned agricultural field returning to forest. Secondary succession occurs where soil already exists (previous vegetation removed). Faster than primary succession (bare rock). Pioneer species: Grasses, weeds. Intermediate: Shrubs, pines. Climax: Hardwood forest (oak, hickory). Takes 50-200 years to reach climax.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Biological Oxygen Demand (BOD) is a measure of?",
+    "answer": "Organic pollution in water. Higher BOD = more organic matter = more oxygen consumed by microorganisms (bacteria) to decompose waste. Clean water BOD: <5 mg/L. Polluted water BOD: >10 mg/L. Sewage BOD: 100-400 mg/L. Low DO (dissolved oxygen, <5 mg/L) kills aquatic life.",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: Which of the following is a consequence of ozone depletion?",
+    "answer": "Increased UV-B radiation reaching Earth. Effects: Skin cancer (melanoma, non-melanoma), Cataract (eye damage), Immune system suppression, Reduced crop yields, Damage to marine phytoplankton, Degradation of materials (plastics, paints). Antarctica ozone hole discovered in 1985 (Farman et al.).",
+    "subject": "biology"
+  },
+  {
+    "question": "NEET PYQ: The term 'biosphere' was coined by?",
+    "answer": "Eduard Suess (1875, Austrian geologist). Later popularized by Vladimir Vernadsky (1926, book: 'Biosphere'). Biosphere is the global sum of all ecosystems - zone of life on Earth extending from deep ocean trenches to upper atmosphere. Narrow zone where lithosphere, hydrosphere, and atmosphere interact.",
+    "subject": "biology"
+}
+  ]
+

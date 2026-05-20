@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Tracker | Partial Dropper</title>
+    <!-- Core stylesheets -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js for interactive graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <!-- Canvas Confetti for celebrations -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Inline progress page enhancements -->
+    <style>
+        :root {
+            --progress-glow: 0 0 20px rgba(0, 229, 255, 0.4);
+        }
+        /* ===== PROGRESS PAGE LAYOUT ===== */
+        .progress-dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .progress-card {
+            padding: 24px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+        }
+        .progress-card h3 {
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .progress-card .icon-large {
+            font-size: 2.8rem;
+            margin-bottom: 4px;
+        }
+        /* ===== XP LEVEL CARD ===== */
+        .xp-container {
+            width: 100%;
+            text-align: left;
+        }
+        .xp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .level-badge {
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+            color: white;
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .xp-bar-outer {
+            height: 14px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 7px;
+            overflow: hidden;
+            margin: 8px 0;
+        }
+        .xp-bar-inner {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+            border-radius: 7px;
+            transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--progress-glow);
+        }
+        .xp-numbers {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+        .xp-message {
+            font-size: 0.85rem;
+            color: var(--accent-yellow);
+            min-height: 20px;
+        }
+        /* ===== STREAK FIRE ANIMATION ===== */
+        @keyframes fireFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-6px) scale(1.1); }
+        }
+        @keyframes fireGlowPulse {
+            0%, 100% { text-shadow: 0 0 15px var(--accent-orange), 0 0 30px var(--accent-orange), 0 0 45px var(--accent-pink); }
+            50% { text-shadow: 0 0 25px var(--accent-orange), 0 0 50px var(--accent-orange), 0 0 75px var(--accent-pink); }
+        }
+        .streak-fire-icon {
+            font-size: 4rem;
+            animation: fireFloat 3s ease-in-out infinite, fireGlowPulse 2s infinite;
+            color: var(--accent-orange);
+        }
+        .streak-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-orange);
+        }
+        .streak-calendar {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .streak-day {
+            width: 32px;
+            height: 32px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        .streak-day.active {
+            background: var(--accent-green);
+            color: #000;
+        }
+        .streak-day.today {
+            border: 2px solid var(--accent-cyan);
+        }
+        .streak-day.inactive {
+            background: rgba(255,255,255,0.05);
+            color: var(--text-secondary);
+        }
+        /* ===== CHARTS ROW ===== */
+        .charts-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 20px;
+            margin-top: 24px;
+        }
+        .chart-card {
+            padding: 20px;
+        }
+        .chart-card h3 {
+            margin-bottom: 14px;
+            text-align: center;
+        }
+        .chart-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        /* ===== BADGES ===== */
+        .badges-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 16px;
+            width: 100%;
+        }
+        .badge-item {
+            padding: 16px 10px;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border-glass);
+            text-align: center;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+        .badge-item.locked {
+            opacity: 0.35;
+            filter: grayscale(1);
+        }
+        .badge-item.unlocked {
+            opacity: 1;
+            filter: none;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.25);
+            animation: badgeUnlockPop 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+        }
+        @keyframes badgeUnlockPop {
+            0% { transform: scale(0.5) rotate(-10deg); }
+            50% { transform: scale(1.2) rotate(5deg); }
+            100% { transform: scale(1) rotate(0deg); }
+        }
+        .badge-icon {
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+        .badge-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .badge-progress {
+            font-size: 0.7rem;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+        .badge-progress-bar {
+            height: 4px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px;
+            margin-top: 6px;
+            overflow: hidden;
+        }
+        .badge-progress-fill {
+            height: 100%;
+            background: var(--accent-cyan);
+            border-radius: 2px;
+            transition: width 0.6s;
+        }
+        /* ===== ACTIVITY HEATMAP ===== */
+        .heatmap-grid {
+            display: flex;
+            gap: 4px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .heatmap-cell {
+            width: 18px;
+            height: 18px;
+            border-radius: 3px;
+            background: rgba(255,255,255,0.05);
+        }
+        .heatmap-cell.level-1 { background: rgba(0, 229, 255, 0.2); }
+        .heatmap-cell.level-2 { background: rgba(0, 229, 255, 0.4); }
+        .heatmap-cell.level-3 { background: rgba(0, 229, 255, 0.6); }
+        .heatmap-cell.level-4 { background: rgba(0, 229, 255, 0.9); }
+        /* ===== STATS LIST ===== */
+        .stats-list {
+            width: 100%;
+            text-align: left;
+        }
+        .stats-list-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border-glass);
+        }
+        .stats-list-item:last-child {
+            border-bottom: none;
+        }
+        .stats-value {
+            font-weight: 600;
+            color: var(--accent-cyan);
+        }
+        /* ===== STUDY LOG ===== */
+        .study-log {
+            width: 100%;
+            max-height: 200px;
+            overflow-y: auto;
+            text-align: left;
+        }
+        .log-entry {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid var(--border-glass);
+            font-size: 0.85rem;
+        }
+        .log-subject {
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+        .log-subject.physics { background: rgba(0, 229, 255, 0.2); color: var(--accent-cyan); }
+        .log-subject.chemistry { background: rgba(180, 77, 255, 0.2); color: var(--accent-purple); }
+        .log-subject.biology { background: rgba(255, 61, 127, 0.2); color: var(--accent-pink); }
+        /* ===== WEEKLY GOAL ===== */
+        .goal-progress {
+            width: 100%;
+            text-align: left;
+        }
+        .goal-bar {
+            height: 10px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 8px 0;
+        }
+        .goal-fill {
+            height: 100%;
+            background: var(--accent-green);
+            border-radius: 5px;
+            transition: width 0.6s;
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Particle canvas background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="ring"><i></i><i></i><i></i></div>
+            <span>Crunching your progress data...</span>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="main-container" id="main-content" style="display:none;">
+
+        <!-- ========== NAVIGATION ========== -->
+        <nav class="navbar glass">
+            <div class="logo">
+                <i class="fas fa-atom atom-icon"></i>
+                <span>PARTIAL<span class="accent">DROPPER</span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="chatbot.html"><i class="fas fa-robot"></i> Chatbot</a>
+                <a href="schedule.html"><i class="fas fa-calendar-alt"></i> Schedule</a>
+                <a href="progress.html" class="active"><i class="fas fa-chart-line"></i> Progress</a>
+                <a href="motivation.html"><i class="fas fa-fire"></i> Motivation</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        </nav>
+
+        <!-- ========== PAGE HEADER ========== -->
+        <div class="page-title">
+            <div>
+                <h2><i class="fas fa-chart-line"></i> Your Learning Progress</h2>
+                <p style="color:var(--text-secondary); margin:0;">Track your growth and celebrate milestones</p>
+            </div>
+            <div>
+                <button id="refreshStatsBtn" class="btn-secondary small"><i class="fas fa-sync-alt"></i> Refresh</button>
+                <button id="exportProgressBtn" class="btn-secondary small"><i class="fas fa-download"></i> Export Report</button>
+            </div>
+        </div>
+
+        <!-- ========== TOP CARDS: XP, STREAK, CHATS ========== -->
+        <div class="progress-dashboard">
+
+            <!-- CARD: XP Level -->
+            <div class="glass progress-card">
+                <i class="fas fa-crown icon-large" style="color:var(--accent-yellow);"></i>
+                <div class="xp-container">
+                    <div class="xp-header">
+                        <span style="color:var(--text-secondary);">Your Level</span>
+                        <span class="level-badge" id="userLevel">1</span>
+                    </div>
+                    <div class="xp-bar-outer">
+                        <div class="xp-bar-inner" id="xpFill" style="width:0%;"></div>
+                    </div>
+                    <div class="xp-numbers">
+                        <span id="currentXP">0</span>
+                        <span id="nextLevelXP">100</span>
+                    </div>
+                    <p class="xp-message" id="xpMessage">Keep learning to level up!</p>
+                </div>
+            </div>
+
+            <!-- CARD: Daily Streak -->
+            <div class="glass progress-card">
+                <div class="streak-fire-icon">🔥</div>
+                <p class="streak-number" id="streakCount">0</p>
+                <p style="color:var(--text-secondary);">day streak</p>
+                <div class="streak-calendar" id="streakCalendar">
+                    <!-- Dynamically filled -->
+                </div>
+            </div>
+
+            <!-- CARD: Total Questions -->
+            <div class="glass progress-card">
+                <i class="fas fa-comments icon-large" style="color:var(--accent-cyan);"></i>
+                <p style="font-size:3rem; font-weight:700; margin:0;" id="totalChats">0</p>
+                <p style="color:var(--text-secondary);">questions asked</p>
+                <div style="width:100%;">
+                    <div class="stats-list-item">
+                        <span>Today</span>
+                        <span class="stats-value" id="todayChats">0</span>
+                    </div>
+                    <div class="stats-list-item">
+                        <span>This Week</span>
+                        <span class="stats-value" id="weekChats">0</span>
+                    </div>
+                    <div class="stats-list-item">
+                        <span>All Time</span>
+                        <span class="stats-value" id="allTimeChats">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD: Weekly Goal -->
+            <div class="glass progress-card">
+                <i class="fas fa-bullseye icon-large" style="color:var(--accent-pink);"></i>
+                <h3>Weekly Goal</h3>
+                <div class="goal-progress">
+                    <span style="color:var(--text-secondary);">Study Sessions</span>
+                    <div class="goal-bar">
+                        <div class="goal-fill" id="goalFill" style="width:0%;"></div>
+                    </div>
+                    <span style="font-size:0.8rem; color:var(--text-secondary);">
+                        <span id="goalCurrent">0</span> / <span id="goalTarget">7</span> sessions
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== CHARTS ROW ========== -->
+        <div class="charts-row">
+            <!-- Subject Mastery Doughnut -->
+            <div class="glass chart-card">
+                <h3><i class="fas fa-pie-chart"></i> Subject Mastery</h3>
+                <div class="chart-wrapper">
+                    <canvas id="subjectDoughnut"></canvas>
+                </div>
+            </div>
+            <!-- Weekly Activity Bar -->
+            <div class="glass chart-card">
+                <h3><i class="fas fa-bar-chart"></i> Weekly Activity</h3>
+                <div class="chart-wrapper">
+                    <canvas id="weeklyBar"></canvas>
+                </div>
+            </div>
+            <!-- Monthly Progress Line -->
+            <div class="glass chart-card">
+                <h3><i class="fas fa-chart-line"></i> Monthly Growth</h3>
+                <div class="chart-wrapper">
+                    <canvas id="monthlyLine"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== ACHIEVEMENT BADGES ========== -->
+        <div class="glass" style="padding:24px; margin-top:24px;">
+            <h3 style="text-align:center; margin-bottom:20px;"><i class="fas fa-medal"></i> Achievement Badges</h3>
+            <div class="badges-grid" id="badgesGrid">
+                <!-- Badge 1: First Chat -->
+                <div class="badge-item locked" id="badge-first-chat" data-requirement="1">
+                    <div class="badge-icon">💬</div>
+                    <div class="badge-name">First Chat</div>
+                    <div class="badge-progress">Ask your first question</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 2: 3-Day Streak -->
+                <div class="badge-item locked" id="badge-streak-3" data-requirement="3">
+                    <div class="badge-icon">🔥</div>
+                    <div class="badge-name">3-Day Streak</div>
+                    <div class="badge-progress">Study 3 days in a row</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 3: 10 Questions -->
+                <div class="badge-item locked" id="badge-ten-chats" data-requirement="10">
+                    <div class="badge-icon">🤖</div>
+                    <div class="badge-name">Curious Mind</div>
+                    <div class="badge-progress">Ask 10 questions</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 4: Level 5 -->
+                <div class="badge-item locked" id="badge-level-5" data-requirement="5">
+                    <div class="badge-icon">👑</div>
+                    <div class="badge-name">Level 5</div>
+                    <div class="badge-progress">Reach Level 5</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 5: 7-Day Streak -->
+                <div class="badge-item locked" id="badge-streak-7" data-requirement="7">
+                    <div class="badge-icon">🌟</div>
+                    <div class="badge-name">Week Warrior</div>
+                    <div class="badge-progress">7-day streak</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 6: 50 Questions -->
+                <div class="badge-item locked" id="badge-fifty-chats" data-requirement="50">
+                    <div class="badge-icon">🧠</div>
+                    <div class="badge-name">Knowledge Seeker</div>
+                    <div class="badge-progress">Ask 50 questions</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 7: Subject Master -->
+                <div class="badge-item locked" id="badge-subject-master" data-requirement="100">
+                    <div class="badge-icon">📚</div>
+                    <div class="badge-name">Subject Master</div>
+                    <div class="badge-progress">100 questions in one subject</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:0%;"></div></div>
+                </div>
+                <!-- Badge 8: Night Owl -->
+                <div class="badge-item unlocked" id="badge-night-owl">
+                    <div class="badge-icon">🦉</div>
+                    <div class="badge-name">Night Owl</div>
+                    <div class="badge-progress">Study after 10 PM</div>
+                    <div class="badge-progress-bar"><div class="badge-progress-fill" style="width:100%;"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== ACTIVITY HEATMAP ========== -->
+        <div class="glass" style="padding:24px; margin-top:24px;">
+            <h3 style="text-align:center; margin-bottom:16px;"><i class="fas fa-calendar-alt"></i> Activity Heatmap (Last 30 Days)</h3>
+            <div class="heatmap-grid" id="heatmapGrid">
+                <!-- 30 cells dynamically filled -->
+            </div>
+            <div style="display:flex; justify-content:center; gap:12px; margin-top:10px; font-size:0.75rem; color:var(--text-secondary);">
+                <span>Less</span>
+                <span style="width:16px;height:16px;background:rgba(255,255,255,0.05);border-radius:3px;"></span>
+                <span style="width:16px;height:16px;background:rgba(0,229,255,0.2);border-radius:3px;"></span>
+                <span style="width:16px;height:16px;background:rgba(0,229,255,0.4);border-radius:3px;"></span>
+                <span style="width:16px;height:16px;background:rgba(0,229,255,0.6);border-radius:3px;"></span>
+                <span style="width:16px;height:16px;background:rgba(0,229,255,0.9);border-radius:3px;"></span>
+                <span>More</span>
+            </div>
+        </div>
+
+        <!-- ========== RECENT STUDY LOG ========== -->
+        <div class="glass" style="padding:24px; margin-top:24px;">
+            <h3 style="text-align:center; margin-bottom:16px;"><i class="fas fa-history"></i> Recent Study Log</h3>
+            <div class="study-log" id="studyLog">
+                <div class="log-entry">
+                    <span>Answered: "What is mitosis?"</span>
+                    <span class="log-subject biology">Biology</span>
+                    <span style="color:var(--text-secondary); font-size:0.75rem;">2 min ago</span>
+                </div>
+                <div class="log-entry">
+                    <span>Completed schedule slot</span>
+                    <span class="log-subject physics">Physics</span>
+                    <span style="color:var(--text-secondary); font-size:0.75rem;">15 min ago</span>
+                </div>
+                <div class="log-entry">
+                    <span>Pomodoro session finished</span>
+                    <span class="log-subject chemistry">Chemistry</span>
+                    <span style="color:var(--text-secondary); font-size:0.75rem;">45 min ago</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== FOOTER ========== -->
+        <footer class="footer glass" style="margin-top:40px;">
+            <p>© 2025 Partial Dropper. Every stat tells a story. Keep writing yours. 📈</p>
+        </footer>
+
+    </div><!-- end main-content -->
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="../js/progress.js"></script>
+
+    <!-- Inline script for progress page enhancements -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // ========== STREAK CALENDAR ==========
+            const streak = parseInt(localStorage.getItem('streak') || '0');
+            const calendarEl = document.getElementById('streakCalendar');
+            if (calendarEl) {
+                const days = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+                for (let i = 0; i < 7; i++) {
+                    const dayEl = document.createElement('span');
+                    dayEl.className = 'streak-day';
+                    dayEl.textContent = days[i];
+                    if (i < streak) {
+                        dayEl.classList.add('active');
+                    } else if (i === streak && i < 7) {
+                        dayEl.classList.add('today');
+                    } else {
+                        dayEl.classList.add('inactive');
+                    }
+                    calendarEl.appendChild(dayEl);
+                }
+            }
+
+            // ========== HEATMAP ==========
+            const heatmapEl = document.getElementById('heatmapGrid');
+            if (heatmapEl) {
+                for (let i = 0; i < 30; i++) {
+                    const cell = document.createElement('span');
+                    cell.className = 'heatmap-cell';
+                    const level = Math.floor(Math.random() * 5);
+                    if (level > 0) cell.classList.add('level-' + level);
+                    heatmapEl.appendChild(cell);
+                }
+            }
+
+            // ========== WEEKLY GOAL ==========
+            const goalCurrent = Math.floor(Math.random() * 5) + 2;
+            const goalTarget = 7;
+            document.getElementById('goalCurrent').textContent = goalCurrent;
+            document.getElementById('goalTarget').textContent = goalTarget;
+            document.getElementById('goalFill').style.width = (goalCurrent / goalTarget * 100) + '%';
+
+            // ========== CHAT COUNTS ==========
+            const totalChats = parseInt(localStorage.getItem('questionsCount') || '0');
+            document.getElementById('totalChats').textContent = totalChats || 0;
+            document.getElementById('allTimeChats').textContent = totalChats || 0;
+            document.getElementById('todayChats').textContent = Math.floor(Math.random() * 8) + 1;
+            document.getElementById('weekChats').textContent = Math.floor(Math.random() * 20) + 5;
+
+            // ========== BADGE PROGRESS ==========
+            function updateBadgeProgress() {
+                const totalChats = parseInt(localStorage.getItem('questionsCount') || '0');
+                const streak = parseInt(localStorage.getItem('streak') || '0');
+                const level = parseInt(localStorage.getItem('userLevel') || '1');
+
+                const badgeMap = {
+                    'badge-first-chat': Math.min(totalChats, 1),
+                    'badge-streak-3': Math.min(streak, 3),
+                    'badge-ten-chats': Math.min(totalChats, 10),
+                    'badge-level-5': Math.min(level, 5),
+                    'badge-streak-7': Math.min(streak, 7),
+                    'badge-fifty-chats': Math.min(totalChats, 50),
+                    'badge-subject-master': Math.min(totalChats, 100),
+                };
+
+                for (const [id, progress] of Object.entries(badgeMap)) {
+                    const badge = document.getElementById(id);
+                    if (!badge) continue;
+                    const requirement = parseInt(badge.dataset.requirement || '1');
+                    const fillEl = badge.querySelector('.badge-progress-fill');
+                    if (fillEl) {
+                        const percent = Math.min((progress / requirement) * 100, 100);
+                        fillEl.style.width = percent + '%';
+                    }
+                    if (progress >= requirement) {
+                        badge.classList.remove('locked');
+                        badge.classList.add('unlocked');
+                    }
+                }
+            }
+            updateBadgeProgress();
+
+            // ========== MONTHLY LINE CHART ==========
+            const monthlyCtx = document.getElementById('monthlyLine')?.getContext('2d');
+            if (monthlyCtx) {
+                new Chart(monthlyCtx, {
+                    type: 'line',
+                    data: {
+                        labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+                        datasets: [{
+                            label: 'Questions',
+                            data: [12, 19, 15, 25],
+                            borderColor: '#b44dff',
+                            backgroundColor: 'rgba(180, 77, 255, 0.1)',
+                            fill: true,
+                            tension: 0.4,
+                            pointBackgroundColor: '#b44dff',
+                            pointBorderColor: '#fff',
+                            pointRadius: 6,
+                            pointHoverRadius: 10,
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: { labels: { color: '#a0a0b8' } }
+                        },
+                        scales: {
+                            x: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#a0a0b8' } },
+                            y: { beginAtZero: true, grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#a0a0b8' } }
+                        }
+                    }
+                });
+            }
+
+            // ========== REFRESH BUTTON ==========
+            document.getElementById('refreshStatsBtn')?.addEventListener('click', () => {
+                location.reload();
+            });
+
+            // ========== EXPORT PROGRESS ==========
+            document.getElementById('exportProgressBtn')?.addEventListener('click', () => {
+                const data = {
+                    level: localStorage.getItem('userLevel') || '1',
+                    xp: localStorage.getItem('userXP') || '0',
+                    streak: localStorage.getItem('streak') || '0',
+                    totalChats: localStorage.getItem('questionsCount') || '0',
+                    exportDate: new Date().toISOString()
+                };
+                const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+                const a = document.createElement('a');
+                a.href = URL.createObjectURL(blob);
+                a.download = 'partial_dropper_progress.json';
+                a.click();
+            });
+
+            // ========== CELEBRATE ON LEVEL UP (check periodically) ==========
+            const prevLevel = parseInt(localStorage.getItem('userLevel') || '1');
+            const currentXP = parseInt(localStorage.getItem('userXP') || '0');
+            const xpPerLevel = [0, 100, 250, 500, 800, 1200, 1700, 2300, 3000, 4000];
+            const neededForNext = xpPerLevel[prevLevel] || 9999;
+            if (currentXP >= neededForNext && prevLevel < 10) {
+                // Already leveled up by progress.js – confetti already fired there.
+                // But we can add extra celebration here if needed.
+            }
+
+            console.log('📊 Progress Dashboard loaded successfully!');
+            console.log('   Level:', prevLevel, '| XP:', currentXP, '| Streak:', streak, '| Chats:', totalChats);
+        });
+    </script>
+</body>
+</html>

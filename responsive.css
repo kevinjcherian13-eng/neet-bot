@@ -1,0 +1,1365 @@
+/* ============================================
+   PARTIAL DROPPER – ULTIMATE RESPONSIVE STYLES
+   Version 3.0 – 500+ lines of adaptive mastery
+   Covers: 320px → 4K+, all orientations, print
+   ============================================ */
+
+/* ========== ROOT RESPONSIVE VARIABLES ========== */
+:root {
+    --responsive-scale: 1;
+    --container-padding: 20px;
+    --navbar-height: 70px;
+    --sidebar-width: 280px;
+    --chat-max-height: 75vh;
+    --card-min-width: 280px;
+    --grid-gap: 20px;
+    --font-scale: 1;
+}
+
+/* ========== BASE FLUID TYPOGRAPHY ========== */
+@media screen and (min-width: 320px) {
+    html {
+        font-size: calc(14px + (16 - 14) * ((100vw - 320px) / (1920 - 320)));
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+/* ========== 4K+ ULTRAWIDE SCREENS (2560px+) ========== */
+@media screen and (min-width: 2560px) {
+    :root {
+        --container-padding: 60px;
+        --grid-gap: 40px;
+        --font-scale: 1.2;
+    }
+    
+    html {
+        font-size: 20px;
+    }
+    
+    .main-container {
+        max-width: 2400px !important;
+        padding: 50px var(--container-padding);
+    }
+    
+    .navbar {
+        padding: 22px 40px;
+        border-radius: 30px;
+    }
+    
+    .logo {
+        font-size: 2rem !important;
+    }
+    
+    .logo .atom-icon {
+        font-size: 2.5rem !important;
+    }
+    
+    .glitch-text {
+        font-size: 7rem !important;
+    }
+    
+    .subtitle {
+        font-size: 1.8rem !important;
+    }
+    
+    .hero {
+        gap: 80px;
+        padding: 100px 40px;
+    }
+    
+    .hero-visual .floating-icons i {
+        font-size: 4.5rem !important;
+        margin: 0 30px !important;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+    }
+    
+    .stat-card {
+        padding: 50px 30px;
+        border-radius: 30px;
+    }
+    
+    .stat-card i {
+        font-size: 3.5rem !important;
+    }
+    
+    .stat-card h3 {
+        font-size: 2.8rem !important;
+    }
+    
+    .feature-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px;
+    }
+    
+    .feature-card {
+        padding: 40px 30px;
+        border-radius: 28px;
+    }
+    
+    .feature-icon {
+        font-size: 3.5rem !important;
+    }
+    
+    .chat-wrapper {
+        gap: 35px;
+    }
+    
+    .chat-sidebar {
+        flex: 0 0 380px !important;
+        max-height: 80vh !important;
+    }
+    
+    .chat-container {
+        height: 82vh !important;
+    }
+    
+    .chat-messages {
+        padding: 30px !important;
+    }
+    
+    #userInput {
+        padding: 18px 60px 18px 24px !important;
+        font-size: 1.1rem !important;
+    }
+    
+    .schedule-grid {
+        grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+        gap: 28px;
+    }
+    
+    .progress-dashboard {
+        gap: 35px;
+    }
+    
+    .motivation-grid {
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+        gap: 35px;
+    }
+    
+    .timer-display-large {
+        font-size: 4rem !important;
+    }
+    
+    .badges-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 24px;
+    }
+    
+    .footer {
+        padding: 50px;
+        border-radius: 30px;
+    }
+    
+    .footer-grid {
+        gap: 60px;
+    }
+}
+
+/* ========== 2K SCREENS (1920px - 2559px) ========== */
+@media screen and (min-width: 1920px) and (max-width: 2559px) {
+    :root {
+        --container-padding: 40px;
+        --grid-gap: 30px;
+        --font-scale: 1.1;
+    }
+    
+    html {
+        font-size: 18px;
+    }
+    
+    .main-container {
+        max-width: 1800px !important;
+        padding: 40px var(--container-padding);
+    }
+    
+    .glitch-text {
+        font-size: 6rem !important;
+    }
+    
+    .hero {
+        gap: 60px;
+        padding: 80px 30px;
+    }
+    
+    .stats-grid {
+        gap: 30px;
+    }
+    
+    .feature-grid {
+        gap: 28px;
+    }
+    
+    .chat-sidebar {
+        flex: 0 0 320px !important;
+    }
+    
+    .chat-container {
+        height: 78vh !important;
+    }
+    
+    .schedule-grid {
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    }
+    
+    .motivation-grid {
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    }
+    
+    .timer-display-large {
+        font-size: 3.5rem !important;
+    }
+}
+
+/* ========== LARGE DESKTOPS (1600px - 1919px) ========== */
+@media screen and (min-width: 1600px) and (max-width: 1919px) {
+    :root {
+        --container-padding: 30px;
+        --grid-gap: 25px;
+    }
+    
+    .main-container {
+        max-width: 1550px !important;
+        padding: 30px var(--container-padding);
+    }
+    
+    .glitch-text {
+        font-size: 5.5rem !important;
+    }
+    
+    .hero {
+        padding: 70px 25px;
+        gap: 50px;
+    }
+    
+    .chat-sidebar {
+        flex: 0 0 300px !important;
+    }
+    
+    .chat-container {
+        height: 76vh !important;
+    }
+    
+    .schedule-grid {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }
+    
+    .motivation-grid {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+}
+
+/* ========== STANDARD DESKTOPS (1400px - 1599px) ========== */
+@media screen and (max-width: 1599px) {
+    .main-container {
+        max-width: 100%;
+        padding: 25px;
+    }
+    
+    .navbar {
+        padding: 14px 24px;
+    }
+    
+    .glitch-text {
+        font-size: 5rem !important;
+    }
+    
+    .hero {
+        padding: 60px 20px;
+    }
+    
+    .hero-visual .floating-icons i {
+        font-size: 3rem !important;
+        margin: 0 15px !important;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    
+    .feature-grid {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    
+    .chat-wrapper {
+        gap: 18px;
+    }
+    
+    .chat-sidebar {
+        flex: 0 0 270px !important;
+    }
+    
+    .chat-container {
+        height: 74vh !important;
+    }
+}
+
+/* ========== SMALL DESKTOPS / LARGE TABLETS (1200px - 1399px) ========== */
+@media screen and (max-width: 1399px) {
+    :root {
+        --container-padding: 20px;
+        --grid-gap: 18px;
+    }
+    
+    .navbar {
+        padding: 12px 20px;
+        margin-bottom: 20px;
+    }
+    
+    .nav-links {
+        gap: 12px;
+    }
+    
+    .nav-links a {
+        padding: 6px 10px;
+        font-size: 0.88rem;
+    }
+    
+    .glitch-text {
+        font-size: 4.2rem !important;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem !important;
+    }
+    
+    .hero {
+        flex-direction: row;
+        padding: 50px 15px;
+        gap: 30px;
+    }
+    
+    .cta-buttons {
+        gap: 14px;
+    }
+    
+    .btn-primary, .btn-secondary {
+        padding: 12px 24px;
+        font-size: 0.9rem;
+    }
+    
+    .chat-wrapper {
+        flex-direction: column;
+    }
+    
+    .chat-sidebar {
+        flex: none !important;
+        width: 100%;
+        max-height: 220px;
+        margin-bottom: 18px;
+    }
+    
+    .chat-container {
+        height: 68vh !important;
+        min-height: 450px;
+    }
+    
+    .schedule-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 14px;
+    }
+    
+    .progress-dashboard {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    
+    .charts-row {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .motivation-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 18px;
+    }
+}
+
+/* ========== TABLETS LANDSCAPE (1024px - 1199px) ========== */
+@media screen and (max-width: 1199px) {
+    .main-container {
+        padding: 18px;
+    }
+    
+    .navbar {
+        flex-wrap: wrap;
+        padding: 12px 18px;
+    }
+    
+    .logo {
+        font-size: 1.2rem !important;
+    }
+    
+    .nav-links a {
+        font-size: 0.82rem;
+        padding: 5px 8px;
+    }
+    
+    .glitch-text {
+        font-size: 3.8rem !important;
+    }
+    
+    .hero {
+        padding: 40px 10px;
+        gap: 20px;
+    }
+    
+    .hero-visual .floating-icons i {
+        font-size: 2.5rem !important;
+        margin: 0 10px !important;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .chat-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .chat-subjects {
+        gap: 6px;
+    }
+    
+    .subject-tag {
+        padding: 6px 14px;
+        font-size: 0.8rem;
+    }
+    
+    .schedule-header {
+        overflow-x: auto;
+        justify-content: flex-start;
+        gap: 6px;
+        padding-bottom: 8px;
+    }
+    
+    .day-label {
+        padding: 6px 14px;
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+    
+    .schedule-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    
+    .timer-display-large {
+        font-size: 2.8rem !important;
+    }
+    
+    .badges-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 12px;
+    }
+    
+    .footer-grid {
+        gap: 20px;
+    }
+}
+
+/* ========== TABLETS PORTRAIT (768px - 1023px) ========== */
+@media screen and (max-width: 1023px) {
+    :root {
+        --container-padding: 14px;
+        --grid-gap: 14px;
+    }
+    
+    .main-container {
+        padding: 14px;
+    }
+    
+    .navbar {
+        padding: 10px 16px;
+        border-radius: 16px;
+    }
+    
+    .logo {
+        font-size: 1.1rem !important;
+    }
+    
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: var(--navbar-height);
+        left: 0;
+        width: 100%;
+        background: var(--bg-glass);
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        border-radius: 0 0 20px 20px;
+        padding: 20px;
+        z-index: 100;
+        flex-direction: column;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .mobile-menu-btn {
+        display: block !important;
+    }
+    
+    .glitch-text {
+        font-size: 3.2rem !important;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem !important;
+        white-space: normal;
+        animation: none;
+        border-right: none;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 10px;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+    }
+    
+    .cta-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .hero-visual {
+        margin-top: 20px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .chat-wrapper {
+        gap: 14px;
+    }
+    
+    .chat-container {
+        height: 65vh !important;
+        min-height: 400px;
+    }
+    
+    .bot-message .message-wrapper,
+    .user-message .message-wrapper {
+        max-width: 85% !important;
+    }
+    
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .schedule-block {
+        font-size: 0.8rem;
+    }
+    
+    .charts-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .progress-dashboard {
+        grid-template-columns: 1fr;
+    }
+    
+    .motivation-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 180px;
+    }
+    
+    .timer-display-large {
+        font-size: 2.5rem !important;
+    }
+    
+    .page-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .title-actions {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .footer {
+        margin-top: 30px;
+        padding: 20px;
+    }
+    
+    .footer-grid {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+}
+
+/* ========== LARGE PHONES / PHABLETS (600px - 767px) ========== */
+@media screen and (max-width: 767px) {
+    :root {
+        --container-padding: 10px;
+        --grid-gap: 12px;
+        --navbar-height: 60px;
+    }
+    
+    .main-container {
+        padding: 10px;
+    }
+    
+    .navbar {
+        padding: 8px 14px;
+        border-radius: 14px;
+    }
+    
+    .logo .atom-icon {
+        font-size: 1.3rem !important;
+    }
+    
+    .glitch-text {
+        font-size: 2.8rem !important;
+    }
+    
+    .subtitle {
+        font-size: 1rem !important;
+    }
+    
+    .hero {
+        padding: 20px 5px;
+    }
+    
+    .btn-primary, .btn-secondary {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    
+    .stat-card {
+        padding: 20px 14px;
+        border-radius: 16px;
+    }
+    
+    .stat-card i {
+        font-size: 1.8rem !important;
+    }
+    
+    .stat-card h3 {
+        font-size: 1.5rem !important;
+    }
+    
+    .section-title {
+        font-size: 1.5rem !important;
+        margin: 24px 0 14px;
+    }
+    
+    .chat-messages {
+        padding: 12px;
+        gap: 12px;
+    }
+    
+    .bot-message .bot-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 0.8rem;
+    }
+    
+    .bot-message .message-content,
+    .user-message .message-content {
+        padding: 10px 14px;
+        font-size: 0.88rem;
+        border-radius: 14px;
+    }
+    
+    .chat-input-area {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+    
+    #userInput {
+        padding: 12px 40px 12px 14px;
+        font-size: 0.88rem;
+    }
+    
+    #sendBtn {
+        width: 42px;
+        height: 42px;
+        font-size: 1rem;
+    }
+    
+    .quick-suggestions {
+        padding: 8px 12px;
+        gap: 6px;
+    }
+    
+    .suggestion-pill {
+        padding: 5px 12px;
+        font-size: 0.76rem;
+    }
+    
+    .day-tabs {
+        gap: 4px;
+        padding: 8px 12px;
+    }
+    
+    .day-tab {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .schedule-card {
+        padding: 14px;
+    }
+    
+    .schedule-card input {
+        padding: 8px;
+        font-size: 0.82rem;
+    }
+    
+    .card-actions-row {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    
+    .btn-tiny {
+        padding: 4px 8px;
+        font-size: 0.7rem;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 160px;
+    }
+    
+    .timer-display-large {
+        font-size: 2rem !important;
+    }
+    
+    .mode-selector {
+        gap: 4px;
+    }
+    
+    .mode-btn {
+        padding: 5px 10px;
+        font-size: 0.75rem;
+    }
+    
+    .badges-grid {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 8px;
+    }
+    
+    .badge-item {
+        padding: 10px 8px;
+    }
+    
+    .badge-icon {
+        font-size: 1.5rem !important;
+    }
+    
+    .badge-name {
+        font-size: 0.72rem;
+    }
+    
+    .streak-calendar {
+        gap: 4px;
+    }
+    
+    .streak-day {
+        width: 28px;
+        height: 28px;
+        font-size: 0.7rem;
+    }
+}
+
+/* ========== MOBILE PHONES (480px - 599px) ========== */
+@media screen and (max-width: 599px) {
+    .glitch-text {
+        font-size: 2.4rem !important;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .chat-container {
+        height: 60vh !important;
+        min-height: 350px;
+    }
+    
+    .bot-message .message-wrapper,
+    .user-message .message-wrapper {
+        max-width: 90% !important;
+    }
+    
+    .chat-input-area {
+        flex-direction: column;
+    }
+    
+    #sendBtn {
+        width: 100%;
+        border-radius: 20px;
+        height: 40px;
+    }
+    
+    .input-wrapper {
+        width: 100%;
+    }
+    
+    .status-bar {
+        font-size: 0.72rem;
+        padding: 8px 12px;
+    }
+    
+    .schedule-block {
+        font-size: 0.7rem;
+    }
+    
+    .block-subject {
+        font-size: 0.75rem;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 140px;
+    }
+    
+    .timer-controls-row {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .timer-controls-row button {
+        width: 100%;
+    }
+    
+    .mode-selector {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .session-stats {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
+
+/* ========== SMALL PHONES (400px - 479px) ========== */
+@media screen and (max-width: 479px) {
+    .navbar {
+        padding: 6px 10px;
+    }
+    
+    .logo {
+        font-size: 1rem !important;
+    }
+    
+    .glitch-text {
+        font-size: 2rem !important;
+    }
+    
+    .subtitle {
+        font-size: 0.9rem !important;
+    }
+    
+    .page-title h2 {
+        font-size: 1.3rem !important;
+    }
+    
+    .chat-container {
+        height: 55vh !important;
+        min-height: 300px;
+    }
+    
+    .subject-tag {
+        padding: 5px 10px;
+        font-size: 0.72rem;
+    }
+    
+    .schedule-controls {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px 14px;
+    }
+    
+    .view-toggle {
+        width: 100%;
+    }
+    
+    .view-toggle button {
+        flex: 1;
+        text-align: center;
+    }
+    
+    .day-tabs {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+    }
+    
+    .day-tab {
+        flex-shrink: 0;
+    }
+    
+    .card-input-row {
+        flex-direction: column;
+        gap: 6px;
+    }
+    
+    .card-input-row input {
+        width: 100%;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 120px;
+    }
+    
+    .timer-display-large {
+        font-size: 1.8rem !important;
+    }
+    
+    .streak-fire-icon {
+        font-size: 2.5rem !important;
+    }
+    
+    .streak-number {
+        font-size: 2rem !important;
+    }
+    
+    .heatmap-cell {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .badge-item {
+        padding: 8px 6px;
+    }
+    
+    .badge-icon {
+        font-size: 1.2rem !important;
+    }
+}
+
+/* ========== TINY PHONES (360px - 399px) ========== */
+@media screen and (max-width: 399px) {
+    html {
+        font-size: 13px;
+    }
+    
+    .glitch-text {
+        font-size: 1.8rem !important;
+    }
+    
+    .subtitle {
+        font-size: 0.82rem !important;
+    }
+    
+    .stat-card {
+        padding: 16px 10px;
+    }
+    
+    .stat-card i {
+        font-size: 1.5rem !important;
+    }
+    
+    .stat-card h3 {
+        font-size: 1.3rem !important;
+    }
+    
+    .chat-container {
+        height: 50vh !important;
+        min-height: 250px;
+    }
+    
+    .bot-message .message-content,
+    .user-message .message-content {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .schedule-card {
+        padding: 10px;
+    }
+    
+    .card-actions-row {
+        flex-direction: column;
+    }
+    
+    .btn-tiny {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 100px;
+    }
+    
+    .timer-display-large {
+        font-size: 1.5rem !important;
+    }
+    
+    .mode-btn {
+        padding: 4px 8px;
+        font-size: 0.7rem;
+    }
+}
+
+/* ========== MINIMUM SUPPORT (320px - 359px) ========== */
+@media screen and (max-width: 359px) {
+    html {
+        font-size: 12px;
+    }
+    
+    .glitch-text {
+        font-size: 1.5rem !important;
+    }
+    
+    .chat-container {
+        height: 45vh !important;
+        min-height: 220px;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 90px;
+    }
+    
+    .timer-display-large {
+        font-size: 1.3rem !important;
+    }
+}
+
+/* ========== LANDSCAPE ORIENTATION FIXES ========== */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+    .hero {
+        padding: 15px 10px;
+    }
+    
+    .glitch-text {
+        font-size: 2rem !important;
+    }
+    
+    .chat-container {
+        height: 50vh !important;
+        min-height: 250px;
+    }
+    
+    .chat-sidebar {
+        max-height: 150px !important;
+    }
+    
+    .schedule-container {
+        max-height: 55vh;
+        overflow-y: auto;
+    }
+    
+    .timer-ring-container {
+        --timer-size: 100px;
+    }
+    
+    .footer {
+        margin-top: 15px;
+        padding: 10px;
+    }
+}
+
+@media screen and (max-height: 400px) and (orientation: landscape) {
+    .navbar {
+        padding: 6px 12px;
+        margin-bottom: 8px;
+    }
+    
+    .hero {
+        padding: 8px;
+    }
+    
+    .glitch-text {
+        font-size: 1.6rem !important;
+    }
+    
+    .hero-visual {
+        display: none;
+    }
+    
+    .chat-container {
+        height: 40vh !important;
+        min-height: 200px;
+    }
+    
+    .stats-grid {
+        display: none;
+    }
+    
+    .feature-grid {
+        display: none;
+    }
+    
+    .page-title {
+        margin-bottom: 10px;
+    }
+}
+
+/* ========== HIGH-DPI / RETINA DISPLAYS ========== */
+@media screen and (-webkit-min-device-pixel-ratio: 2),
+       screen and (min-resolution: 192dpi) {
+    .glass {
+        border-width: 0.5px;
+    }
+    
+    .custom-cursor {
+        border-width: 1.5px;
+    }
+}
+
+/* ========== DARK MODE PREFERENCE OVERRIDE ========== */
+@media screen and (prefers-color-scheme: light) {
+    /* Handled by theme manager in JS */
+}
+
+/* ========== REDUCED MOTION PREFERENCES ========== */
+@media screen and (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .particle-canvas,
+    .custom-cursor,
+    .custom-cursor-dot,
+    .typing-indicator,
+    .floating-icons i,
+    .atom-icon {
+        display: none !important;
+    }
+    
+    body {
+        cursor: auto !important;
+    }
+}
+
+/* ========== HIGH CONTRAST MODE ========== */
+@media screen and (prefers-contrast: high) {
+    :root {
+        --border-glass: rgba(255, 255, 255, 0.3);
+    }
+    
+    .glass {
+        border: 2px solid rgba(255, 255, 255, 0.4);
+    }
+    
+    .message-content {
+        border: 2px solid rgba(255, 255, 255, 0.4);
+    }
+    
+    .btn-primary, .btn-secondary {
+        border: 2px solid;
+    }
+}
+
+/* ========== TOUCH DEVICE OPTIMIZATIONS ========== */
+@media (hover: none) and (pointer: coarse) {
+    .custom-cursor,
+    .custom-cursor-dot {
+        display: none !important;
+    }
+    
+    body {
+        cursor: auto !important;
+    }
+    
+    a, button, input, select, textarea,
+    .subject-tag, .suggestion-pill, .day-label,
+    .mode-btn, .template-chip, .playlist-item,
+    .affirmation-tag, .badge-item, .schedule-block {
+        cursor: pointer !important;
+    }
+    
+    .btn-primary:hover,
+    .btn-secondary:hover,
+    .subject-tag:hover,
+    .suggestion-pill:hover {
+        transform: none !important;
+    }
+    
+    .schedule-card:hover {
+        transform: none !important;
+    }
+    
+    .feature-card:hover {
+        transform: none !important;
+    }
+    
+    .message-actions {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+    *,
+    *::before,
+    *::after {
+        background: transparent !important;
+        color: #000 !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+    
+    .custom-cursor,
+    .custom-cursor-dot,
+    #particleCanvas,
+    #loading-screen,
+    .navbar,
+    .mobile-menu-btn,
+    .nav-links,
+    .chat-input-area,
+    .chat-sidebar,
+    .quick-suggestions,
+    .chat-header,
+    .status-bar,
+    #sendBtn,
+    .icon-btn,
+    .message-actions,
+    .typing-indicator,
+    .hero-visual,
+    .floating-icons,
+    .btn-primary,
+    .btn-secondary,
+    .btn-tiny,
+    .card-actions-row,
+    .delete-slot,
+    .complete-toggle,
+    .timer-controls-row,
+    .mode-selector,
+    .sound-mixer,
+    .ambient-card,
+    .playlist-item,
+    .footer {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+    }
+    
+    .main-container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    .glass {
+        border: 1px solid #ccc;
+        background: white;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    
+    .chat-messages {
+        overflow: visible;
+        height: auto !important;
+    }
+    
+    .schedule-grid {
+        display: block;
+    }
+    
+    .schedule-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+    }
+    
+    .charts-row {
+        display: block;
+    }
+    
+    .chart-container {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 20px;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+    }
+    
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+    }
+    
+    @page {
+        margin: 2cm;
+    }
+}
+
+/* ========== FIREFOX SPECIFIC FIXES ========== */
+@-moz-document url-prefix() {
+    .glass {
+        background: rgba(22, 22, 37, 0.95);
+    }
+    
+    .chat-messages {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(0, 229, 255, 0.3) transparent;
+    }
+}
+
+/* ========== SAFARI SPECIFIC FIXES ========== */
+@media not all and (min-resolution:.001dpcm) {
+    @supports (-webkit-appearance:none) {
+        .glass {
+            -webkit-backdrop-filter: blur(18px);
+        }
+        
+        input, select, textarea {
+            -webkit-appearance: none;
+        }
+    }
+}
